@@ -1,0 +1,22 @@
+{
+  "name": "rab-generator",
+  "private": true,
+  "version": "1.9.10",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "db:local": "wrangler d1 migrations apply rab-generator-sbm --local && wrangler d1 execute rab-generator-sbm --local --file=seed/2026.sql",
+    "db:remote": "wrangler d1 migrations apply rab-generator-sbm --remote && wrangler d1 execute rab-generator-sbm --remote --file=seed/2026.sql",
+    "deploy": "wrangler pages deploy public --project-name=rab-generator --branch=main",
+    "test": "node tests/test.mjs && node tests/api-security.mjs && node tests/site-quality.mjs && node tests/antislop-quality.mjs && node tests/ui-logic.mjs && node tests/site-ui.mjs",
+    "security:check": "node scripts/security-check.mjs",
+    "security:audit": "npm audit --audit-level=high",
+    "verify": "npm run test && npm run security:check"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "overrides": {
+    "undici": "7.29.1"
+  }
+}

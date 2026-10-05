@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "rab-generator",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-09-29",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rab-generator-sbm",
+      "database_id": "ea5c1a0b-67f5-4833-b108-5eb4de5c913a",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

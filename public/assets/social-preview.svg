@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="RABTOR, dinas ke mana, RAB berapa?">
+  <rect width="1200" height="630" fill="#f4f6f6"/>
+  <rect x="72" y="68" width="1056" height="494" rx="32" fill="#fff" stroke="#dfe7e7" stroke-width="3"/>
+  <text x="138" y="211" fill="#1c292e" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-2">RABTOR</text>
+  <text x="142" y="280" fill="#1f6552" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Dinas ke mana, RAB berapa?</text>
+  <text x="142" y="374" fill="#5b6d71" font-family="Arial, Helvetica, sans-serif" font-size="33">Pilih kota dan peserta.</text>
+  <text x="142" y="420" fill="#5b6d71" font-family="Arial, Helvetica, sans-serif" font-size="33">Biayanya langsung kebaca.</text>
+  <text x="142" y="514" fill="#1f6552" font-family="Arial, Helvetica, sans-serif" font-size="24">SBM TA 2026 · PMK 32/2025</text>
+  <rect x="142" y="470" width="230" height="5" rx="2.5" fill="#1f6552"/>
+</svg>
