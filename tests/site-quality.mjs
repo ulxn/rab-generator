@@ -3,6 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 
 const publicRoot = path.resolve('public');
+const { version } = JSON.parse(fs.readFileSync('package.json', 'utf8'));
 const htmlFiles = [];
 function walk(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -61,11 +62,11 @@ assert(home.includes('id="room-warning-III"') && home.includes('id="room-warning
 assert(!home.includes('id="passenger-label"'));
 const footer = home.match(/<footer\b[^>]*class="site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1];
 assert(footer && footer.includes('RABTOR') && footer.includes('href="/privacy/"') && footer.includes('href="/terms/"'), 'Footer brand and legal links');
-assert(footer.includes('href="/whats-new/"') && footer.includes('RABTOR v1.9.10'));
+assert(footer.includes('href="/whats-new/"') && footer.includes(`RABTOR v${version}`));
 assert(footer.includes('RAB Generator 🦖🦖🦖'));
 assert(footer.includes('© 2026 <a href="https://ulxn.github.io"') && !footer.includes('© ulxn 2026'));
 assert(home.includes('<title>RABTOR | Dinas ke mana, RAB berapa?</title>'));
-assert(fs.readFileSync('public/whats-new/index.html','utf8').includes("What's New in RABTOR v1.9.10"));
+assert(fs.readFileSync('public/whats-new/index.html','utf8').includes(`What's New in RABTOR v${version}`));
 assert(fs.readFileSync('public/sitemap.xml','utf8').includes('/whats-new/'));
 assert(!fs.readFileSync('public/privacy/index.html','utf8').includes('Tentang data kamu'));
 assert(!fs.readFileSync('public/terms/index.html','utf8').includes('Sebelum dipakai'));

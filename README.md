@@ -2,33 +2,51 @@
 
 Target produksi: `https://rab-generator.pages.dev`
 
-## Rilis v1.9.10
+## Rilis v1.9.11
 
-- Ikon info di ponsel dan perangkat sentuh membuka dialog, tanpa tooltip yang terpotong.
-- Judul pratinjau sosial, skip link, dan tata letak pemberitahuan privasi di ponsel diperbaiki.
+- Node.js dipatok ke `24.22.1` melalui `.node-version` dan `.nvmrc`. Batas versi yang diterima mengikuti rilis keamanan 21 Oktober 2026: `22.23.4`, `24.22.1`, atau `26.12.1`, termasuk rilis stabil lebih baru pada major yang sama.
+- Wrangler diperbarui ke `4.151.3`. Override Undici hanya berlaku pada versi 7 yang lebih lama dari `7.30.1`, sehingga tidak mengganti major dependensi lain.
+- Instalasi, pengembangan lokal, dan perintah database memeriksa versi Node.js. Deploy menjalankan verifikasi dan audit npm sebelum mengunggah aplikasi.
+- Pemeriksaan lockfile menolak Undici dan Sharp yang masih berada di bawah batas perbaikan keamanan. Dependabot memeriksa pembaruan setiap minggu.
+
+Catatan perubahan, sumber advisory, hasil pengujian, dan batas verifikasi ada di `SECURITY_UPDATE.md`.
 
 Untuk rilis berikutnya, ubah isi halaman `/whats-new/` ke versi terbaru, bukan menambah riwayat rilis. Samakan versi di `package.json`, footer semua halaman, dan parameter versi aset yang berubah. Perbarui `sitemap.xml` jika halaman publik berubah. Pemeriksaan rujukan tarif tetap dilakukan terhadap PMK dan pengelola keuangan; tooltip hanya memberi konteks singkat.
 
-Untuk update situs yang sudah live, timpa hanya file dari ZIP perubahan ke path yang sama di repo. Jalankan `npm run verify`, lalu `npm run db:remote` agar migrasi kolom hotel Eselon II/I dan seed TA 2026 terpasang **sebelum** `npm run deploy`. Backup D1 sebelum migrasi produksi. Migrasi ini menambah kolom, bukan menghapus tarif lama.
+Untuk update v1.9.11, timpa file dari ZIP perubahan ke path yang sama di repo. Perbarui Node.js terlebih dahulu dan buka terminal baru, lalu jalankan:
+
+```bash
+node --version
+npm install
+npm run verify
+npm run security:audit
+```
+
+`npm install` memperbarui `package-lock.json` yang sudah ada, atau membuatnya jika belum tersedia. Simpan hasil lockfile ke Git. Gunakan `npm ci` untuk instalasi berikutnya dari lockfile yang sudah diselaraskan; jangan menghapus lockfile hanya untuk menghilangkan peringatan audit.
+
+Pada Cloudflare Pages, set `NODE_VERSION` ke `24.22.1` pada environment Production dan Preview jika variabel tersebut sudah diatur. Versi di dashboard dapat mengambil prioritas atas berkas versi di repo. Gunakan `npm run build` sebagai build command dan `public` sebagai output directory. Perintah build menjalankan verifikasi dan audit npm. Untuk deploy melalui terminal, jalankan `npm run deploy`; pemeriksaan yang sama berjalan sebelum upload. Update keamanan ini tidak memerlukan migrasi atau impor ulang D1.
 
 > Saat mengganti source pada project yang sudah terhubung ke D1, pertahankan `database_id` production milikmu di `wrangler.jsonc`. Nilai tersebut bukan secret, tetapi ZIP ini memakai placeholder agar tidak salah menunjuk database.
 
 ## Deploy pertama
 
-1. `npm ci`
-2. `npx wrangler login`
-3. `npx wrangler d1 create rab-generator-sbm`
-4. Salin `database_id` hasil langkah 3 ke `wrangler.jsonc`.
-5. `npm run db:remote`
-6. `npx wrangler pages project create rab-generator --production-branch=main`
-7. `npm run deploy`
+1. Pasang Node.js `24.22.1` atau versi yang memenuhi `engines.node`. Jika memakai nvm, jalankan `nvm install 24.22.1` lalu `nvm use 24.22.1`.
+2. Jalankan `npm ci` jika repo sudah memiliki lockfile yang sesuai. Jika belum, jalankan `npm install` dan commit `package-lock.json`.
+3. `npx wrangler login`
+4. `npx wrangler d1 create rab-generator-sbm`
+5. Salin `database_id` hasil langkah 4 ke `wrangler.jsonc`.
+6. `npm run db:remote`
+7. `npx wrangler pages project create rab-generator --production-branch=main`
+8. `npm run deploy`
 
 ## Security
 
 - Frontend memakai CSP ketat; CSS dan JavaScript tidak lagi inline.
 - Endpoint API hanya menerima `GET`/`HEAD`, memakai query terparameterisasi, validasi tahun, respons error generik, dan tidak membuka CORS lintas origin.
 - Pages mengirim HSTS, anti-frame, `nosniff`, referrer policy, dan permissions policy.
-- Jalankan `npm run verify` sebelum deploy dan `npm run security:audit` setelah `npm install`.
+- `npm run verify` memeriksa runtime, versi penting dalam lockfile, kode, serta perilaku aplikasi. `npm run security:audit` memeriksa seluruh dependensi, termasuk devDependencies, terhadap advisory npm dan gagal jika ada temuan pada tingkat low atau lebih tinggi.
+- Memperbarui paket npm tidak memperbarui executable Node.js atau Undici bawaan Node.js. Perbarui instalasi Node.js pada setiap laptop, runner CI, dan lingkungan build yang dipakai.
+- Frontend berjalan di browser dan API Pages Functions berjalan di runtime Cloudflare Workers. Node.js pada proyek ini digunakan untuk pengembangan, pengujian, dan deployment.
 - Jika project memakai GitHub, Dependabot sudah dikonfigurasi di `.github/dependabot.yml`.
 - Tidak ada autentikasi, cookie aplikasi, password, data pengguna, atau upload file pada aplikasi ini; kontrol untuk fitur-fitur tersebut sengaja tidak ditambahkan.
 
