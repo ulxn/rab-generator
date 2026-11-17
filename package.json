@@ -25,7 +25,7 @@
     "verify": "npm run security:check && npm test"
   },
   "devDependencies": {
-    "wrangler": "4.151.3"
+    "wrangler": "4.162.0"
   },
   "overrides": {
     "undici@>=7.0.0 <7.30.1": "7.30.1"
