@@ -1,0 +1,16 @@
+{
+  "edition": 2027,
+  "framework": "PMK 54 Tahun 2026",
+  "tariffs": "KMK 296 Tahun 2026",
+  "sourceUrl": "https://perencanaan.uin-malang.ac.id/wp-content/uploads/2026/09/KMK-296-Tahun-2026-tentang-Rincian-Besaran-Biaya-Masukan-TA-2027.pdf",
+  "checkedOn": "2026-12-02",
+  "tables": {
+    "daily": "Lampiran I 25.1, halaman 23 (38 provinsi, luar kota)",
+    "hotel": "Lampiran I 27, halaman 28 (38 provinsi, urutan data IV / I-III / Eselon II / Eselon I)",
+    "ground": "Lampiran II 2 dan 3, halaman 69-79",
+    "transport": "Lampiran II 5, halaman 80 (34 provinsi)",
+    "flights": "Lampiran II 6, halaman 81 (35 rute Jakarta PP)"
+  },
+  "validation": "Seluruh nominal dalam cakupan data aplikasi dicocokkan dengan ekstraksi tabel KMK. Nominal sama dengan dataset 2026; metadata dan rujukan berbeda. Rute aplikasi tetap 398; bukan seluruh kabupaten/kota Indonesia.",
+  "datasetSha256": "fe6ed539f410517caad8b90a7ed8bc356ef08e7403348df9f132791970e9ed4d"
+}

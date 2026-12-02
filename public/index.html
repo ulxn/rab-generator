@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f2f4f3">
+  <title>RABTOR | Rencana Anggaran Biaya Perjalanan Dinas</title>
+  <meta name="description" content="Rencana Anggaran Biaya Perjalanan Dinas Susun estimasi biaya perjalanan dinas dari Jakarta. Pakai tarif SBM TA 2027 dari PMK 54/2026.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://rab-generator.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="RABTOR">
+  <meta property="og:title" content="RABTOR | Rencana Anggaran Biaya Perjalanan Dinas">
+  <meta property="og:description" content="Susun estimasi biaya perjalanan dinas dari Jakarta. RAB perjadin pakai SBM TA 2027.">
+  <meta property="og:url" content="https://rab-generator.pages.dev/">
+  <meta property="og:image" content="https://rab-generator.pages.dev/assets/social-preview.png?v=2.0.0-sbm2027">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RABTOR: Rencana Anggaran Biaya Perjalanan Dinas SBM TA 2027">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RABTOR | Rencana Anggaran Biaya Perjalanan Dinas">
+  <meta name="twitter:description" content="Susun estimasi biaya perjalanan dinas dari Jakarta. RAB perjadin pakai SBM TA 2027.">
+  <meta name="twitter:image" content="https://rab-generator.pages.dev/assets/social-preview.png?v=2.0.0-sbm2027">
+  <meta name="twitter:image:alt" content="RABTOR: Rencana Anggaran Biaya Perjalanan Dinas SBM TA 2027">
+  <link rel="icon" href="/favicon.svg?v=2.0.0-sbm2027" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/app.css?v=2.0.0-sbm2027">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>RAB Generator</h1>
+        <p class="subtle" id="edition-label">SBM TA 2027 · PMK 54/2026 · KMK 296/2026</p>
+      </div>
+    </header>
+
+    <noscript><p class="alert">Aktifkan JavaScript untuk menghitung RAB. Tarif dan hasil perhitungan memerlukan JavaScript.</p></noscript>
+    <main class="layout" id="main-content">
+      <section class="panel form-panel" aria-label="Parameter perjalanan">
+        <div class="section">
+          <div class="section-head">
+            <h2>Perjalanan</h2>
+            <div class="clear-actions"><button type="button" class="reset-btn" id="reset" hidden>Kosongkan</button><button type="button" class="reset-btn" id="undo-clear" hidden>Pulihkan</button></div>
+          </div>
+          <div class="trip-fields">
+            <div class="trip-place"><span class="trip-label">Dari</span><strong>Jakarta</strong></div>
+            <div class="trip-place trip-destination">
+              <label class="trip-label" for="destination-search">Ke</label>
+              <div class="combobox">
+                <div class="search-wrap">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+                  <input id="destination-search" class="search-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="destination-list" aria-describedby="warning" aria-required="true" autocomplete="off" placeholder="Kota Tujuan">
+                  <span class="chevron" aria-hidden="true"></span>
+                </div>
+                <div id="destination-list" class="destination-menu" role="listbox" aria-label="Kota atau kabupaten tujuan" hidden></div>
+              </div>
+            </div>
+          </div>
+          <div class="duration-row">
+            <label for="days">Durasi</label>
+            <input id="days" class="numeric-input" type="number" min="1" max="30" step="1" inputmode="numeric" aria-describedby="day-warning warning" placeholder="0" required><span>hari</span>
+            <input id="nights" class="numeric-input derived" type="number" min="0" max="29" step="1" readonly aria-readonly="true" aria-label="Jumlah malam" placeholder="0"><span>malam</span>
+          </div>
+          <p class="field-warning" id="day-warning" role="status" hidden></p>
+          <div class="passenger-picker" id="passenger-picker">
+            <h3>Peserta perjadin</h3>
+            <div class="passenger-fields" id="groups">
+              <label for="count-III">Gol. I/II/III<input id="count-III" class="numeric-input" data-group="III" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="0" aria-describedby="passenger-warning warning"></label>
+              <label for="count-IV">Gol. IV<input id="count-IV" class="numeric-input" data-group="IV" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="0" aria-describedby="passenger-warning warning"></label>
+              <div class="optional-group"><button type="button" class="add-option" id="add-II" aria-controls="group-II" aria-expanded="false">+ peserta Eselon II</button><label id="group-II" for="count-II" hidden>Eselon II<input id="count-II" class="numeric-input" data-group="II" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="0" aria-describedby="passenger-warning warning"></label></div>
+              <div class="optional-group"><button type="button" class="add-option" id="add-I" aria-controls="group-I" aria-expanded="false">+ peserta Eselon I</button><label id="group-I" for="count-I" hidden>Eselon I<input id="count-I" class="numeric-input" data-group="I" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="0" aria-describedby="passenger-warning warning"></label></div>
+              <p class="field-warning" id="passenger-warning" role="status" hidden></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><h2>Komponen</h2></div>
+          <ul class="component-list" id="component-list"><li>Pilih tujuan untuk melihat komponen.</li></ul>
+          <details class="advanced-settings" id="advanced-settings" hidden>
+            <summary>Pengaturan lanjutan</summary>
+            <div class="advanced-body">
+              <div id="transport-settings" class="transport-settings" hidden>
+                <h3>Frekuensi transportasi <span class="info-wrap"><button type="button" class="info-trigger" aria-label="Penjelasan frekuensi transportasi" aria-describedby="frequency-tip">i</button><span class="info-tip" id="frequency-tip" role="tooltip">Tarif dihitung per orang dan per perjalanan. Pilih 1x untuk satu perjalanan per peserta; PP untuk dua perjalanan per peserta. Jika peserta berbagi kendaraan, periksa biaya sesuai kondisi riil dengan pengelola keuangan.</span></span></h3>
+                <label id="frequency-jakarta-wrap" for="frequency-jakarta">Transportasi bandara Jakarta<select id="frequency-jakarta" class="numeric-input"><option value="1">1x perjalanan</option><option value="2" selected>PP x jumlah peserta</option></select></label>
+                <label id="frequency-destination-wrap" for="frequency-destination"><span id="frequency-destination-label">Transportasi bandara kota tujuan</span><select id="frequency-destination" class="numeric-input"><option value="1">1x perjalanan</option><option value="2" selected>PP x jumlah peserta</option></select></label>
+                <label id="frequency-ground-wrap" for="frequency-ground"><span id="frequency-ground-label">Transportasi darat kota tujuan</span><select id="frequency-ground" class="numeric-input"><option value="1">1x perjalanan</option><option value="2" selected>PP x jumlah peserta</option></select></label>
+              </div>
+              <div id="room-settings" hidden><h3>Pengaturan kamar</h3>
+              <div class="room-group" id="room-group-III" hidden><div class="room-group-head"><strong>Gol. I/II/III</strong><span id="room-total-III">0 orang</span></div><div class="room-grid">
+                <div class="room-field"><label for="room-shared-III">Sekamar berdua</label><input id="room-shared-III" class="numeric-input" data-room-category="III" type="number" min="0" max="100" step="2" inputmode="numeric" placeholder="0" aria-describedby="room-warning-III"><p class="field-warning" id="room-warning-III" role="status" hidden></p></div>
+                <div class="room-field"><span class="label">Sekamar sendiri</span><output id="room-solo-III">0</output></div>
+              </div></div>
+              <button type="button" class="add-option" id="add-room-IV" aria-controls="room-group-IV" aria-expanded="false" hidden>+ Gol. IV</button>
+              <div class="room-group" id="room-group-IV" hidden><div class="room-group-head"><strong>Gol. IV</strong><span id="room-total-IV">0 orang</span></div><div class="room-grid">
+                <div class="room-field"><label for="room-shared-IV">Sekamar berdua</label><input id="room-shared-IV" class="numeric-input" data-room-category="IV" type="number" min="0" max="100" step="2" inputmode="numeric" placeholder="0" aria-describedby="room-warning-IV"><p class="field-warning" id="room-warning-IV" role="status" hidden></p></div>
+                <div class="room-field"><span class="label">Sekamar sendiri</span><output id="room-solo-IV">0</output></div>
+              </div></div></div>
+              <label class="option" id="eighty-wrap" hidden><input type="checkbox" id="eighty"> Uang harian 80% (penyesuaian internal)</label><p class="subtle">Pilihan 80% bukan tarif otomatis SBM. Gunakan hanya sesuai kebijakan unit kerja.</p>
+              <div id="hub-rate-wrap" class="manual-rate" hidden><p id="hub-rate-label">Biaya transport belum tersedia di SBM.</p><label for="hub-rate">Tarif transport per orang yang disetujui Pengelola Keuangan</label><input id="hub-rate" class="numeric-input" type="number" min="0" max="999999999" step="1000" inputmode="numeric" placeholder="Rp0" aria-describedby="hub-rate-label warning"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <div>
+        <section class="panel result" aria-label="Rincian RAB" aria-live="polite" aria-busy="true">
+          <div class="result-top">
+            <div class="result-heading"><h2 class="route" id="route">Tujuan belum dipilih</h2><span class="pill" id="count-pill">0 peserta</span></div>
+            <p class="summary" id="summary">Isi rencana perjalanan untuk mulai.</p>
+            <p id="warning" class="alert" role="alert" hidden></p>
+          </div>
+          <div class="result-body" id="lines"><div class="empty">Memuat tarif SBM…</div></div>
+          <div class="total-band"><span>Total RAB</span><strong class="grand" id="grand">Rp0</strong></div>
+          <div class="conclusion" id="conclusion" hidden><p class="conclusion-title">Ringkasan</p><ul class="conclusion-list" id="conclusion-text"></ul></div>
+          <p class="estimate-note">Estimasi perencanaan, bukan bukti pertanggungjawaban. Tiket dihitung kelas ekonomi; biaya riil, kelayakan kelas, dan komponen di luar rincian ini perlu diperiksa pengelola keuangan.</p>
+          <div class="actions" aria-label="Tindakan RAB">
+            <button type="button" class="btn btn-primary" id="export-excel" disabled>Export ke Excel</button>
+            <button type="button" class="btn icon-btn" id="print-rab" aria-label="Print RAB" title="Print RAB" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 15h12v6H6zM18 12h.01"/></svg></button>
+            <button type="button" class="btn icon-btn" id="copy-rab" aria-label="Copy tabel RAB" title="Copy tabel RAB" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="/whats-new/" class="version-link">RABTOR v2.0.0</a> • RAB Generator | © 2026 <a href="https://ulxn.github.io" target="_blank" rel="noopener noreferrer">ulxn</a></p>
+      <nav aria-label="Informasi situs"><a href="https://jdih.kemenkeu.go.id/dok/pmk-54-tahun-2026" target="_blank" rel="noopener noreferrer">PMK 54/2026</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms &amp; Conditions</a></nav>
+    </footer>
+  </div>
+
+  <section id="print-sheet" class="print-sheet" aria-label="RAB untuk dicetak"></section>
+  <dialog id="component-dialog" class="component-dialog" aria-labelledby="component-dialog-title" aria-describedby="component-dialog-body"><div class="dialog-head"><h2 id="component-dialog-title"></h2><button type="button" id="component-dialog-close" class="dialog-close" aria-label="Tutup penjelasan">Tutup</button></div><p id="component-dialog-body"></p><div class="dialog-references"><p id="component-dialog-definition"></p><p id="component-dialog-source"></p></div><a href="https://jdih.kemenkeu.go.id/dok/pmk-54-tahun-2026" target="_blank" rel="noopener noreferrer">Baca PMK 54/2026</a></dialog>
+
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <aside class="cookie-notice" id="cookie-notice" aria-label="Pemberitahuan privasi" hidden>
+    <div><strong>Privasi isian RAB</strong><p>Isian dihitung dan disimpan di browser ini.</p></div>
+    <div class="cookie-actions"><a href="/privacy/">Privacy</a><button type="button" id="dismiss-cookie">Tutup</button></div>
+  </aside>
+
+  <script src="/assets/site.js?v=2.0.0-sbm2027" defer></script>
+  <script src="/assets/excel.js?v=2.0.0-sbm2027" defer></script>
+  <script src="/assets/component-info.js?v=2.0.0-sbm2027" defer></script>
+  <script src="/assets/validate-data.js?v=2.0.0-sbm2027" defer></script>
+  <script src="/assets/app.js?v=2.0.0-sbm2027" defer></script>
+</body>
+</html>
