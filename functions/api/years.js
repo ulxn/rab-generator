@@ -13,10 +13,10 @@ export async function onRequest(context) {
   try {
     const { results } = await context.env.DB.prepare(
       `SELECT year, is_active AS isActive
-       FROM sbm_editions WHERE status = ? ORDER BY year DESC`
+       FROM sbm_editions WHERE status = ? AND is_active = 1 ORDER BY year DESC`
     ).bind('published').all();
     const rows = results || [];
-    const active = rows.find((item) => item.isActive === 1) || rows[0];
+    const active = rows.find((item) => item.isActive === 1);
     return json({ years: rows.map(({ year }) => ({ year })), activeYear: active?.year ?? null });
   } catch {
     return json({ error: 'Data SBM belum dapat dimuat.' }, 500);

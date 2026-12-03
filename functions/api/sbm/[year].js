@@ -17,7 +17,7 @@ export async function onRequest(context) {
     const db = context.env.DB;
     const edition = await db.prepare(
       `SELECT year, regulation_number AS regulationNumber
-       FROM sbm_editions WHERE year = ? AND status = ?`
+       FROM sbm_editions WHERE year = ? AND status = ? AND is_active = 1`
     ).bind(year, 'published').first();
     if (!edition) return json({ error: 'Data SBM tidak ditemukan.' }, 404);
     const [daily, hotel, transport, flights, routeResult] = await db.batch([

@@ -6,18 +6,19 @@ import { onRequest as middleware } from '../functions/_middleware.js';
 const request = (method = 'GET', url = 'https://rab-generator.pages.dev/api/test') => new Request(url, { method });
 const yearsDb = {
   prepare(sql) {
+    assert.match(sql, /is_active = 1/);
     assert.match(sql, /status = \?/);
     return {
       bind(value) {
         assert.equal(value, 'published');
-        return { all: async () => ({ results: [{ year: 2026, isActive: 1 }] }) };
+        return { all: async () => ({ results: [{ year: 2027, isActive: 1 }] }) };
       }
     };
   }
 };
 let response = await yearsHandler({ request: request(), env: { DB: yearsDb } });
 assert.equal(response.status, 200);
-assert.deepEqual(await response.json(), { years: [{ year: 2026 }], activeYear: 2026 });
+assert.deepEqual(await response.json(), { years: [{ year: 2027 }], activeYear: 2027 });
 response = await yearsHandler({ request: request('POST'), env: { DB: yearsDb } });
 assert.equal(response.status, 405);
 

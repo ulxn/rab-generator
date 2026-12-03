@@ -29,10 +29,12 @@ export async function onRequest(context) {
     url.protocol = 'https:';
     return Response.redirect(url, 308);
   }
-  const cacheable = context.request.method === 'GET' && /^\/api\/(years|sbm\/20\d{2})\/?$/.test(url.pathname);
+  const requestedYear = new RegExp("^/api/sbm/(20[0-9]{2})/?$").exec(url.pathname)?.[1];
+  const inactiveSbm = requestedYear !== undefined && requestedYear !== "2027";
+  const cacheable = !inactiveSbm && context.request.method === 'GET' && /^\/api\/(years|sbm\/20\d{2})\/?$/.test(url.pathname);
   const cache = globalThis.caches?.default;
   const cacheUrl = new URL(url.origin + url.pathname);
-  cacheUrl.search = '?release=2.0.0';
+  cacheUrl.search = '?release=2.0.0-sbm2027';
   const cacheKey = new Request(cacheUrl, { method: 'GET' });
   if (cacheable && cache) {
     try {
@@ -40,7 +42,7 @@ export async function onRequest(context) {
       if (hit) return hit;
     } catch { /* A cache outage must not prevent a database read. */ }
   }
-  const response = await context.next();
+  const response = inactiveSbm && ["GET", "HEAD"].includes(context.request.method) ? Response.json({error:"Data SBM tidak ditemukan."},{status:404,headers:{"Cache-Control":"no-store"}}) : await context.next();
   const headers = new Headers(response.headers);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) headers.set(name, value);
   headers.set('Content-Security-Policy', url.pathname.startsWith('/api/') ? API_CSP : PAGE_CSP);
