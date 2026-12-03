@@ -26,13 +26,15 @@ export async function onRequest(context) {
       db.prepare('SELECT province, one_way_rate FROM airport_transport_rates WHERE year = ?').bind(year),
       db.prepare('SELECT destination, business_round_trip_rate, economy_round_trip_rate FROM flight_rates WHERE year = ?').bind(year),
       db.prepare(`SELECT route_id, route_type, label, aliases_json, province, gateway, capital,
-        ground_one_way_rate, route_label FROM routes WHERE year = ? ORDER BY sort_order`).bind(year)
+        ground_one_way_rate, route_label, options_json FROM routes WHERE year = ? ORDER BY sort_order`).bind(year)
     ]);
     const toMap = (rows, key, value) => Object.fromEntries((rows.results || []).map((row) => [row[key], value(row)]));
     const routes = (routeResult.results || []).map((row) => {
       let aliases = [];
       try { aliases = JSON.parse(row.aliases_json || '[]'); } catch { aliases = []; }
+      const options = JSON.parse(row.options_json || '{}');
       return {
+        ...(Object.keys(options).length ? {options} : {}),
         id: row.route_id, type: row.route_type, label: row.label,
         ...(Array.isArray(aliases) && aliases.length ? { aliases } : {}), province: row.province,
         ...(row.gateway ? { gateway: row.gateway } : {}),

@@ -36,7 +36,7 @@ class FakeElement {
   closest() { return this; }
 }
 const ids = [
-  'budget-year','retry-edition','destination-search','destination-list','days','nights','eighty','hub-rate','hub-rate-wrap',
+  'manual-via','manual-via-wrap','manual-via-label','hub-rate-unit','budget-year','retry-edition','destination-search','destination-list','days','nights','eighty','hub-rate','hub-rate-wrap',
   'room-total-III','room-total-IV','room-shared-III','room-solo-III','room-shared-IV','room-solo-IV','room-warning-III','room-warning-IV',
   'warning','count-pill','route','summary','lines','grand','conclusion',
   'conclusion-text','reset','undo-clear','export-excel','print-rab','copy-rab','print-sheet','edition-label','toast',
@@ -362,7 +362,7 @@ assert.match(nodes['component-list'].innerHTML,/data-component-info="manual"/);
 assert.equal(nodes['print-rab'].disabled,true);
 assert.equal(nodes['print-sheet'].innerHTML,'');
 assert.match(nodes['hub-rate-label'].textContent,/tidak tersedia di SBM, silakan hubungi Pengelola Keuangan di Unit Kerja Anda/);
-for (const route of data.routes.filter(item => ['manual_direct','manual_ground'].includes(item.type))) {
+for (const route of data.routes.filter(item => ['manual_direct','manual_ground'].includes(item.type) && !item.options?.localOnly)) {
   vm.runInContext(`selectDestination(${JSON.stringify(route.id)})`,context);
   assert.doesNotMatch(nodes.route.innerHTML,/via /);
   assert.match(nodes.summary.textContent,/perjalanan langsung dari Jakarta/);
@@ -495,3 +495,84 @@ const malicious=vm.runInContext(`RabExcel.printTable('<img src=x onerror=alert(1
 assert(!malicious.includes('<script>')&&!malicious.includes('<img'));
 assert(malicious.includes('&lt;img'));
 console.log('PASS: per-year drafts, export edition, failed/mismatched responses, no fallback, stale-request race and escaped export HTML');
+
+// P1/P2 acceptance tests exercise the actual UI handlers and export serializers.
+let requests=0;context.fetch=async()=>{requests++;return {ok:true,json:async()=>data};};
+vm.runInContext('editionCache.clear()',context);await vm.runInContext('loadEdition(2027)',context);
+vm.runInContext("restore(emptySnapshot()); $('days').value='2'; syncNights(); state.counts={III:1,IV:0,II:0,I:0}; state.touched=true",context);
+const choose=id=>vm.runInContext(`selectDestination(${JSON.stringify(id)})`,context);
+const rows=()=>JSON.parse(vm.runInContext('JSON.stringify(state.rows)',context));
+const transport=()=>rows().filter(r=>r.category==='Transportasi');
+const dumai=data.routes.find(r=>r.label==='Kota Dumai');assert(dumai);
+choose(dumai.id);
+assert.equal(transport().reduce((n,r)=>n+r.total,0),4316000);
+for(const text of [nodes.route.innerHTML,nodes['conclusion-text'].innerHTML,vm.runInContext('exportHeading()',context)])assert.match(text,/via Pekanbaru/);
+assert.equal(transport().filter(r=>/Tiket/.test(r.title))[0].total,3016000);
+assert.equal(transport().length,3);
+choose('timika');
+assert.equal(transport().find(r=>r.title.startsWith('Tiket')).total,7902000);
+assert.equal(transport().find(r=>/bandara Jakarta/.test(r.title)).total,500000);
+assert.equal(transport().at(-1).rate,null);assert.equal(transport().at(-1).missing,true);
+assert.equal(nodes.grand.textContent,'Belum lengkap');assert.equal(nodes['hub-rate-wrap'].hidden,false);
+assert.match(nodes['hub-rate-unit'].textContent,/transfer bandara di Timika.*satu arah\/kali/);
+for(const id of ['export-excel','print-rab','copy-rab'])assert.equal(nodes[id].disabled,true);
+for(const raw of ['', '0','-1','NaN','Infinity','1.5','1e3','1000000000']){
+ nodes['hub-rate'].value=raw;vm.runInContext('recalc()',context);assert.equal(nodes['export-excel'].disabled,true,raw);
+}
+nodes['hub-rate'].value='123456';await nodes['hub-rate'].dispatch('input');
+assert.equal(transport().at(-1).total,246912);assert.equal(nodes['export-excel'].disabled,false);
+assert.match(vm.runInContext('RabExcel.clipboard(exportHeading(),state.rows).plain',context),/tarif manual/);
+vm.runInContext('preparePrint()',context);assert.match(nodes['print-sheet'].innerHTML,/tarif manual/);
+nodes['frequency-destination'].value='1';await nodes['frequency-destination'].dispatch('change');
+assert.equal(transport().at(-1).total,123456);
+assert.equal(rows().find(r=>r.category==='Uang harian').rate,580000);
+assert.equal(rows().find(r=>r.category==='Penginapan').rate,1038000);
+const airportDraft=storage.get('rabtor-draft-v1-2027');
+let airportReload=await reloadDraft(localStorage);assert.equal(airportReload.fresh['hub-rate'].value,'123456');assert.equal(airportReload.fresh['export-excel'].disabled,false);
+storage.set('rabtor-draft-v1-2027',JSON.stringify({...JSON.parse(airportDraft),rateScope:'timika:direct'}));
+airportReload=await reloadDraft(localStorage);assert.equal(airportReload.fresh['hub-rate'].value,'');assert.equal(airportReload.fresh['export-excel'].disabled,true);
+const bintan=data.routes.find(r=>r.label==='Kab. Bintan');choose(bintan.id);
+assert.equal(nodes['hub-rate'].value,'');assert.equal(nodes['manual-via'].checked,false);assert.equal(transport().length,1);
+nodes['hub-rate'].value='800000';await nodes['hub-rate'].dispatch('input');
+assert.equal(transport()[0].total,1600000);assert.doesNotMatch(vm.runInContext('exportHeading()',context),/via/);
+nodes['manual-via'].checked=true;await nodes['manual-via'].dispatch('change');
+assert.equal(nodes['hub-rate'].value,'');assert.equal(transport().length,2);assert.equal(transport()[0].missing,true);
+assert.equal(transport()[1].rate,185000);assert.equal(transport()[1].total,370000);
+assert.match(nodes['hub-rate-unit'].textContent,/Jakarta ke Tanjung Pinang/);
+for(const text of [nodes['destination-list'].innerHTML,nodes.route.innerHTML,nodes['conclusion-text'].innerHTML,vm.runInContext('exportHeading()',context)])assert.match(text,/via Tanjung Pinang/);
+nodes['hub-rate'].value='700000';await nodes['hub-rate'].dispatch('input');
+assert.equal(transport().reduce((n,r)=>n+r.total,0),1770000);
+assert.equal(transport().filter(r=>/tarif manual/.test(r.title)).length,1);
+assert.equal(nodes['export-excel'].disabled,false);
+const viaDraft=storage.get('rabtor-draft-v1-2027');
+let viaReload=await reloadDraft(localStorage);assert.equal(viaReload.fresh['manual-via'].checked,true);assert.equal(viaReload.fresh['hub-rate'].value,'700000');
+await nodes.reset.dispatch('click');await nodes['undo-clear'].dispatch('click');
+assert.equal(nodes['manual-via'].checked,true);assert.equal(nodes['hub-rate'].value,'700000');
+nodes['manual-via'].checked=false;await nodes['manual-via'].dispatch('change');
+assert.equal(nodes['hub-rate'].value,'');assert.equal(transport().length,1);assert.equal(nodes['export-excel'].disabled,true);
+// Legacy direct fare remains direct, never silently reused for a hub.
+const legacy={...JSON.parse(viaDraft),rateScope:undefined,manualVia:undefined};storage.set('rabtor-draft-v1-2027',JSON.stringify(legacy));
+viaReload=await reloadDraft(localStorage);assert.equal(viaReload.fresh['manual-via'].checked,false);assert.equal(viaReload.fresh['hub-rate'].value,'700000');
+for(const r of data.routes.filter(r=>r.options?.viaAvailable)){
+ choose(r.id);nodes['manual-via'].checked=true;await nodes['manual-via'].dispatch('change');
+ assert.equal(transport().length,2);assert.equal(transport()[1].rate,r.groundRate);assert.equal(transport()[0].missing,true);
+}
+for(const r of data.routes.filter(r=>r.options?.localOnly)){
+ choose(r.id);assert.equal(rows().length,0);assert.equal(nodes['export-excel'].disabled,true);assert.equal(nodes.grand.textContent,'Belum dihitung');assert.match(nodes.warning.textContent,/tarif luar kota/);
+}
+choose('bps9601');assert.equal(transport().length,1);assert.equal(transport()[0].missing,true);assert.equal(nodes['manual-via-wrap'].hidden,true);
+assert.match(nodes['conclusion-text'].innerHTML,/Pengelola Keuangan/);
+assert.equal(vm.runInContext("groupedDestinations('surakar').flatMap(g=>g[1]).some(r=>r.id==='r31')",context),true);
+for(const r of data.routes.filter(r=>r.options?.adminCode))assert.equal(vm.runInContext(`groupedDestinations(${JSON.stringify(r.label)}).flatMap(g=>g[1]).some(r=>r.id===${JSON.stringify(r.id)})`,context),true);
+assert.equal(requests,1,'No fetches per selection, search, manual input or frequency change');
+// Explicit numeric corruption must fail closed even after dataset validation.
+choose(dumai.id);
+for(const invalid of [null,NaN,Infinity,-1,0,Number.MAX_SAFE_INTEGER]){
+ context.invalid=invalid;vm.runInContext("SBM.flights.PEKANBARU[1]=invalid; recalc()",context);
+ assert.equal(nodes['export-excel'].disabled,true);assert.equal(transport()[0].missing,true);
+}
+vm.runInContext('SBM.flights.PEKANBARU[1]=3016000',context);
+for(const invalid of [null,NaN,Infinity,-1,0,Number.MAX_SAFE_INTEGER]){
+ context.invalid=invalid;assert.throws(()=>vm.runInContext("RabExcel.prepare([{n:2,rate:invalid,units:'2 orang',title:'x'}])",context));
+}
+console.log('PASS: Dumai 4316000, Timika partial/manual transfer, 36 opt-in via routes, source labels, scope-bound drafts, Clear/Undo, 514 searchable identities, Jakarta guards, no extra requests, numeric fail-closed');

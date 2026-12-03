@@ -25,7 +25,7 @@ globalThis.RabComponentInfo = (() => {
     manual: {
       definition:null, tariff:null,
       short:'Tarif dari Jakarta ke tujuan ini belum tersedia dalam data SBM RABTOR.',
-      full:'RABTOR tidak menggabungkan tarif ke kota transit dengan tarif darat ke tujuan pada rute ini. Koordinasikan tarif transport satu arah per orang dengan pengelola keuangan, lalu masukkan angka yang disetujui pada Pengaturan lanjutan. Aplikasi menghitung dua perjalanan untuk pergi pulang.'
+      full:'Koordinasikan tarif manual dengan Pengelola Keuangan di Unit Kerja. Input per orang per satu arah/kali, bukan tarif resmi SBM. Perjalanan langsung dihitung dua kali (PP). Jika opsi via dipilih sesuai perjalanan sebenarnya, input hanya untuk Jakarta–penghubung, termasuk perpindahan yang diperlukan sampai awal segmen darat; segmen darat SBM dihitung terpisah. Untuk transfer bandara tujuan yang belum diatur, input hanya transfer tersebut dengan frekuensi yang dipilih. Jangan masukkan biaya segmen yang sudah dihitung.'
     },
     hotel: {
       definition:'poin 30 - halaman 54', tariff:'Lampiran I Poin 30 - halaman 19',

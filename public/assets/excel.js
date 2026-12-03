@@ -38,7 +38,8 @@ globalThis.RabExcel = (() => {
   const textCell = (ref, value, style) => `<c r="${ref}" s="${style}" t="inlineStr"><is><t xml:space="preserve">${xml(value)}</t></is></c>`;
   const numberCell = (ref, value, style, formula = '') => `<c r="${ref}" s="${style}">${formula ? `<f>${formula}</f>` : ''}<v>${value}</v></c>`;
   function prepare(rows) {
-    if (!rows.length || rows.some(row => row.missing || !Number.isFinite(row.n) || !Number.isFinite(row.rate) || row.n < 0 || row.rate < 0)) throw new Error('RAB belum lengkap.');
+    if (!rows.length || rows.some(row => row.missing || !Number.isSafeInteger(row.n) || !Number.isSafeInteger(row.rate) || row.n <= 0 || row.rate <= 0 || !Number.isSafeInteger(row.n * row.rate))) throw new Error('RAB belum lengkap.');
+    if (!Number.isSafeInteger(rows.reduce((sum,row) => sum + row.n * row.rate, 0))) throw new Error('RAB belum lengkap.');
     const lines = [];
     function add(description, n, rate, unit) { lines.push({description:`- ${description}`, n, rate, unit, total:n * rate}); }
     for (const row of rows) {

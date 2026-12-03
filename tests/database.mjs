@@ -7,7 +7,7 @@ import {onRequest as middleware} from '../functions/_middleware.js';
 const db=new DatabaseSync(':memory:');
 for(const migration of fs.readdirSync('migrations').sort())db.exec(fs.readFileSync(`migrations/${migration}`,'utf8'));
 for(let pass=0;pass<2;pass++) for(const year of [2026,2027])db.exec(fs.readFileSync(`seed/${year}.sql`,'utf8'));
-assert.equal(db.prepare('SELECT COUNT(*) AS n FROM routes').get().n,796);
+assert.equal(db.prepare('SELECT COUNT(*) AS n FROM routes').get().n,920);
 assert.equal(db.prepare('SELECT year FROM sbm_editions WHERE is_active=1').get().year,2027);
 assert.equal(db.prepare('PRAGMA foreign_key_check').all().length,0);
 const binding={prepare(sql){return {bind(...values){const stmt=db.prepare(sql);return {

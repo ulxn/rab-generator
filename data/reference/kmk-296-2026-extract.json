@@ -1,0 +1,3112 @@
+{
+  "sourceUrl": "https://perencanaan.uin-malang.ac.id/wp-content/uploads/2026/09/KMK-296-Tahun-2026-tentang-Rincian-Besaran-Biaya-Masukan-TA-2027.pdf",
+  "retrievedOn": "2026-12-03",
+  "method": "Independent text extraction returned from the source PDF; not generated from sbm-2027.json. Page numbers are printed PDF pages. Full PDF bytes unavailable in execution network.",
+  "rows": [
+    {
+      "line": 1050,
+      "page": 23,
+      "text": "25.1.1 ACEH OH Rp360.000 Rp140.000 Rp110.000"
+    },
+    {
+      "line": 1051,
+      "page": 23,
+      "text": "25.1.2 SUMATRA UTARA OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1052,
+      "page": 23,
+      "text": "25.1.3 RIAU OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1053,
+      "page": 23,
+      "text": "25.1.4 KEPULAUAN RIAU OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1054,
+      "page": 23,
+      "text": "25.1.5 J A M B I OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1055,
+      "page": 23,
+      "text": "25.1.6 SUMATRA BARAT OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1056,
+      "page": 23,
+      "text": "25.1.7 SUMATRA SELATAN OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1057,
+      "page": 23,
+      "text": "25.1.8 LAMPUNG OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1058,
+      "page": 23,
+      "text": "25.1.9 BENGKULU OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1059,
+      "page": 23,
+      "text": "25.1.10 BANGKA BELITUNG OH Rp410.000 Rp160.000 Rp120.000"
+    },
+    {
+      "line": 1060,
+      "page": 23,
+      "text": "25.1.11 B A N T E N OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1061,
+      "page": 23,
+      "text": "25.1.12 JAWA BARAT OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1062,
+      "page": 23,
+      "text": "25.1.13 D.K.I. JAKARTA OH Rp530.000 Rp210.000 Rp160.000"
+    },
+    {
+      "line": 1063,
+      "page": 23,
+      "text": "25.1.14 JAWA TENGAH OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1064,
+      "page": 23,
+      "text": "25.1.15 D.I. YOGYAKARTA OH Rp420.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1065,
+      "page": 23,
+      "text": "25.1.16 JAWA TIMUR OH Rp410.000 Rp160.000 Rp120.000"
+    },
+    {
+      "line": 1066,
+      "page": 23,
+      "text": "25.1.17 B A L I OH Rp480.000 Rp190.000 Rp140.000"
+    },
+    {
+      "line": 1067,
+      "page": 23,
+      "text": "25.1.18 NUSA TENGGARA BARAT OH Rp440.000 Rp180.000 Rp130.000"
+    },
+    {
+      "line": 1068,
+      "page": 23,
+      "text": "25.1.19 NUSA TENGGARA TIMUR OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1069,
+      "page": 23,
+      "text": "25.1.20 KALIMANTAN BARAT OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1070,
+      "page": 23,
+      "text": "25.1.21 KALIMANTAN TENGAH OH Rp360.000 Rp140.000 Rp110.000"
+    },
+    {
+      "line": 1071,
+      "page": 23,
+      "text": "25.1.22 KALIMANTAN SELATAN OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1072,
+      "page": 23,
+      "text": "25.1.23 KALIMANTAN TIMUR OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1073,
+      "page": 23,
+      "text": "25.1.24 KALIMANTAN UTARA OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1074,
+      "page": 23,
+      "text": "25.1.25 SULAWESI UTARA OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1075,
+      "page": 23,
+      "text": "25.1.26 GORONTALO OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1076,
+      "page": 23,
+      "text": "25.1.27 SULAWESI BARAT OH Rp410.000 Rp160.000 Rp120.000"
+    },
+    {
+      "line": 1077,
+      "page": 23,
+      "text": "25.1.28 SULAWESI SELATAN OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1078,
+      "page": 23,
+      "text": "25.1.29 SULAWESI TENGAH OH Rp370.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1079,
+      "page": 23,
+      "text": "25.1.30 SULAWESI TENGGARA OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1080,
+      "page": 23,
+      "text": "25.1.31 MALUKU OH Rp380.000 Rp150.000 Rp110.000"
+    },
+    {
+      "line": 1081,
+      "page": 23,
+      "text": "25.1.32 MALUKU UTARA OH Rp430.000 Rp170.000 Rp130.000"
+    },
+    {
+      "line": 1082,
+      "page": 23,
+      "text": "25.1.33 P A P U A OH Rp580.000 Rp230.000 Rp170.000"
+    },
+    {
+      "line": 1083,
+      "page": 23,
+      "text": "25.1.34 PAPUA BARAT OH Rp480.000 Rp190.000 Rp140.000"
+    },
+    {
+      "line": 1084,
+      "page": 23,
+      "text": "25.1.35 PAPUA BARAT DAYA OH Rp480.000 Rp190.000 Rp140.000"
+    },
+    {
+      "line": 1085,
+      "page": 23,
+      "text": "25.1.36 PAPUA TENGAH OH Rp580.000 Rp230.000 Rp170.000"
+    },
+    {
+      "line": 1086,
+      "page": 23,
+      "text": "25.1.37 PAPUA SELATAN OH Rp580.000 Rp230.000 Rp170.000"
+    },
+    {
+      "line": 1087,
+      "page": 23,
+      "text": "25.1.38 PAPUA PEGUNUNGAN OH Rp580.000 Rp230.000 Rp170.000- 24 -"
+    },
+    {
+      "line": 1228,
+      "page": 28,
+      "text": "27. SATUAN BIAYA PENGINAPAN PERJALANAN DINAS DALAM NEGERI"
+    },
+    {
+      "line": 1229,
+      "page": 28,
+      "text": "NO. PROVINSI SATUAN"
+    },
+    {
+      "line": 1230,
+      "page": 28,
+      "text": "TARIF HOTEL"
+    },
+    {
+      "line": 1231,
+      "page": 28,
+      "text": "PEJABAT NEGARA/"
+    },
+    {
+      "line": 1232,
+      "page": 28,
+      "text": "WAKIL MENTERI/"
+    },
+    {
+      "line": 1233,
+      "page": 28,
+      "text": "PEJABAT ESELON I"
+    },
+    {
+      "line": 1234,
+      "page": 28,
+      "text": "PEJABAT"
+    },
+    {
+      "line": 1235,
+      "page": 28,
+      "text": "NEGARA"
+    },
+    {
+      "line": 1236,
+      "page": 28,
+      "text": "LAINNYA/"
+    },
+    {
+      "line": 1237,
+      "page": 28,
+      "text": "PEJABAT"
+    },
+    {
+      "line": 1238,
+      "page": 28,
+      "text": "ESELON II"
+    },
+    {
+      "line": 1239,
+      "page": 28,
+      "text": "PEJABAT"
+    },
+    {
+      "line": 1240,
+      "page": 28,
+      "text": "ESELON III/"
+    },
+    {
+      "line": 1241,
+      "page": 28,
+      "text": "GOLONGAN IV"
+    },
+    {
+      "line": 1242,
+      "page": 28,
+      "text": "PEJABAT"
+    },
+    {
+      "line": 1243,
+      "page": 28,
+      "text": "ESELON IV/"
+    },
+    {
+      "line": 1244,
+      "page": 28,
+      "text": "GOLONGAN"
+    },
+    {
+      "line": 1245,
+      "page": 28,
+      "text": "III/II/I"
+    },
+    {
+      "line": 1246,
+      "page": 28,
+      "text": "(1) (2) (3) (4) (5) (6) (7)"
+    },
+    {
+      "line": 1247,
+      "page": 28,
+      "text": "27.1 A C E H OH Rp5.109.000 Rp3.526.000 Rp1.578.000 Rp770.000"
+    },
+    {
+      "line": 1248,
+      "page": 28,
+      "text": "27.2 SUMATERA UTARA OH Rp4.960.000 Rp2.195.000 Rp1.188.000 Rp699.000"
+    },
+    {
+      "line": 1249,
+      "page": 28,
+      "text": "27.3 R I A U OH Rp3.820.000 Rp3.119.000 Rp1.650.000 Rp852.000"
+    },
+    {
+      "line": 1250,
+      "page": 28,
+      "text": "27.4 KEPULAUAN RIAU OH Rp6.177.000 Rp2.481.000 Rp1.388.000 Rp792.000"
+    },
+    {
+      "line": 1251,
+      "page": 28,
+      "text": "27.5 J A M B I OH Rp5.004.000 Rp4.102.000 Rp1.252.000 Rp580.000"
+    },
+    {
+      "line": 1252,
+      "page": 28,
+      "text": "27.6 SUMATERA BARAT OH Rp5.603.000 Rp3.373.000 Rp1.353.000 Rp701.000"
+    },
+    {
+      "line": 1253,
+      "page": 28,
+      "text": "27.7 SUMATERA SELATAN OH Rp6.298.000 Rp3.134.000 Rp1.966.000 Rp861.000"
+    },
+    {
+      "line": 1254,
+      "page": 28,
+      "text": "27.8 LAMPUNG OH Rp4.806.000 Rp2.663.000 Rp1.539.000 Rp621.000"
+    },
+    {
+      "line": 1255,
+      "page": 28,
+      "text": "27.9 BENGKULU OH Rp2.140.000 Rp1.628.000 Rp1.546.000 Rp692.000"
+    },
+    {
+      "line": 1256,
+      "page": 28,
+      "text": "27.10 BANGKA BELITUNG OH Rp4.424.000 Rp2.838.000 Rp1.957.000 Rp724.000"
+    },
+    {
+      "line": 1257,
+      "page": 28,
+      "text": "27.11 B A N T E N OH Rp5.725.000 Rp2.373.000 Rp1.301.000 Rp775.000"
+    },
+    {
+      "line": 1258,
+      "page": 28,
+      "text": "27.12 JAWA BARAT OH Rp5.812.000 Rp2.755.000 Rp1.366.000 Rp735.000"
+    },
+    {
+      "line": 1259,
+      "page": 28,
+      "text": "27.13 D.K.I. JAKARTA OH Rp9.331.000 Rp2.084.000 Rp1.062.000 Rp730.000"
+    },
+    {
+      "line": 1260,
+      "page": 28,
+      "text": "27.14 JAWA TENGAH OH Rp6.129.000 Rp2.138.000 Rp1.286.000 Rp810.000"
+    },
+    {
+      "line": 1261,
+      "page": 28,
+      "text": "27.15 D.I. YOGYAKARTA OH Rp5.100.000 Rp2.695.000 Rp1.600.000 Rp845.000"
+    },
+    {
+      "line": 1262,
+      "page": 28,
+      "text": "27.16 JAWA TIMUR OH Rp4.449.000 Rp2.007.000 Rp1.234.000 Rp814.000"
+    },
+    {
+      "line": 1263,
+      "page": 28,
+      "text": "27.17 B A L I OH Rp7.328.000 Rp2.433.000 Rp1.754.000 Rp1.138.000"
+    },
+    {
+      "line": 1264,
+      "page": 28,
+      "text": "27.18 NUSA TENGGARA BARAT OH Rp4.682.000 Rp2.648.000 Rp1.418.000 Rp907.000"
+    },
+    {
+      "line": 1265,
+      "page": 28,
+      "text": "27.19 NUSA TENGGARA TIMUR OH Rp4.013.000 Rp2.283.000 Rp1.450.000 Rp737.000"
+    },
+    {
+      "line": 1266,
+      "page": 28,
+      "text": "27.20 KALIMANTAN BARAT OH Rp2.654.000 Rp1.923.000 Rp1.125.000 Rp576.000"
+    },
+    {
+      "line": 1267,
+      "page": 28,
+      "text": "27.21 KALIMANTAN TENGAH OH Rp4.901.000 Rp3.391.000 Rp1.189.000 Rp706.000"
+    },
+    {
+      "line": 1268,
+      "page": 28,
+      "text": "27.22 KALIMANTAN SELATAN OH Rp4.797.000 Rp3.316.000 Rp1.500.000 Rp746.000"
+    },
+    {
+      "line": 1269,
+      "page": 28,
+      "text": "27.23 KALIMANTAN TIMUR OH Rp4.000.000 Rp2.342.000 Rp1.507.000 Rp804.000"
+    },
+    {
+      "line": 1270,
+      "page": 28,
+      "text": "27.24 KALIMANTAN UTARA OH Rp4.000.000 Rp2.854.000 Rp1.507.000 Rp904.000"
+    },
+    {
+      "line": 1271,
+      "page": 28,
+      "text": "27.25 SULAWESI UTARA OH Rp5.264.000 Rp2.290.000 Rp1.270.000 Rp978.000"
+    },
+    {
+      "line": 1272,
+      "page": 28,
+      "text": "27.26 GORONTALO OH Rp4.168.000 Rp3.107.000 Rp1.606.000 Rp955.000"
+    },
+    {
+      "line": 1273,
+      "page": 28,
+      "text": "27.27 SULAWESI BARAT OH Rp4.076.000 Rp3.098.000 Rp1.344.000 Rp704.000"
+    },
+    {
+      "line": 1274,
+      "page": 28,
+      "text": "27.28 SULAWESI SELATAN OH Rp4.820.000 Rp1.938.000 Rp1.423.000 Rp745.000"
+    },
+    {
+      "line": 1275,
+      "page": 28,
+      "text": "27.29 SULAWESI TENGAH OH Rp2.309.000 Rp2.166.000 Rp1.679.000 Rp951.000"
+    },
+    {
+      "line": 1276,
+      "page": 28,
+      "text": "27.30 SULAWESI TENGGARA OH Rp3.089.000 Rp2.755.000 Rp1.297.000 Rp786.000"
+    },
+    {
+      "line": 1277,
+      "page": 28,
+      "text": "27.31 MALUKU OH Rp3.467.000 Rp3.240.000 Rp1.059.000 Rp667.000"
+    },
+    {
+      "line": 1278,
+      "page": 28,
+      "text": "27.32 MALUKU UTARA OH Rp4.612.000 Rp3.843.000 Rp1.160.000 Rp654.000"
+    },
+    {
+      "line": 1279,
+      "page": 28,
+      "text": "27.33 P A P U A OH Rp3.859.000 Rp3.318.000 Rp2.521.000 Rp1.038.000"
+    },
+    {
+      "line": 1280,
+      "page": 28,
+      "text": "27.34 PAPUA BARAT OH Rp3.872.000 Rp3.575.000 Rp2.056.000 Rp967.000"
+    },
+    {
+      "line": 1281,
+      "page": 28,
+      "text": "27.35 PAPUA BARAT DAYA OH Rp3.872.000 Rp3.575.000 Rp2.056.000 Rp967.000"
+    },
+    {
+      "line": 1282,
+      "page": 28,
+      "text": "27.36 PAPUA TENGAH OH Rp3.859.000 Rp3.318.000 Rp2.521.000 Rp1.038.000"
+    },
+    {
+      "line": 1283,
+      "page": 28,
+      "text": "27.37 PAPUA SELATAN OH Rp5.673.000 Rp4.877.000 Rp3.706.000 Rp1.526.000"
+    },
+    {
+      "line": 1284,
+      "page": 28,
+      "text": "27.38 PAPUA PEGUNUNGAN OH Rp5.711.000 Rp4.911.000 Rp3.731.000 Rp1.536.000- 29 -"
+    },
+    {
+      "line": 3155,
+      "page": 69,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3156,
+      "page": 69,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3157,
+      "page": 69,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3158,
+      "page": 69,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3159,
+      "page": 69,
+      "text": "2.1 ACEH"
+    },
+    {
+      "line": 3160,
+      "page": 69,
+      "text": "2.1.1 Banda Aceh Kab. Aceh Barat Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3161,
+      "page": 69,
+      "text": "2.1.2 Banda Aceh Kab. Aceh Barat Daya Orang/Kali Rp298.000"
+    },
+    {
+      "line": 3162,
+      "page": 69,
+      "text": "2.1.3 Banda Aceh Kab. Aceh Besar Orang/Kali Rp183.000"
+    },
+    {
+      "line": 3163,
+      "page": 69,
+      "text": "2.1.4 Banda Aceh Kab. Aceh Jaya Orang/Kali Rp238.000"
+    },
+    {
+      "line": 3164,
+      "page": 69,
+      "text": "2.1.5 Banda Aceh Kab. Aceh Selatan Orang/Kali Rp325.000"
+    },
+    {
+      "line": 3165,
+      "page": 69,
+      "text": "2.1.6 Banda Aceh Kab. Aceh Singkil Orang/Kali Rp420.000"
+    },
+    {
+      "line": 3166,
+      "page": 69,
+      "text": "2.1.7 Banda Aceh Kab. Aceh Tamiang Orang/Kali Rp315.000"
+    },
+    {
+      "line": 3167,
+      "page": 69,
+      "text": "2.1.8 Banda Aceh Kab. Aceh Tengah Orang/Kali Rp293.000"
+    },
+    {
+      "line": 3168,
+      "page": 69,
+      "text": "2.1.9 Banda Aceh Kab. Aceh Tenggara Orang/Kali Rp460.000"
+    },
+    {
+      "line": 3169,
+      "page": 69,
+      "text": "2.1.10 Banda Aceh Kab. Aceh Timur Orang/Kali Rp289.000"
+    },
+    {
+      "line": 3170,
+      "page": 69,
+      "text": "2.1.11 Banda Aceh Kab. Aceh Utara Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3171,
+      "page": 69,
+      "text": "2.1.12 Banda Aceh Kab. Bener Meriah Orang/Kali Rp278.000"
+    },
+    {
+      "line": 3172,
+      "page": 69,
+      "text": "2.1.13 Banda Aceh Kab. Bireuen Orang/Kali Rp220.000"
+    },
+    {
+      "line": 3173,
+      "page": 69,
+      "text": "2.1.14 Banda Aceh Kab. Gayo Lues Orang/Kali Rp370.000"
+    },
+    {
+      "line": 3174,
+      "page": 69,
+      "text": "2.1.15 Banda Aceh Kab. Nagan Raya Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3175,
+      "page": 69,
+      "text": "2.1.16 Banda Aceh Kab. Pidie Orang/Kali Rp190.000"
+    },
+    {
+      "line": 3176,
+      "page": 69,
+      "text": "2.1.17 Banda Aceh Kab. Pidie Jaya Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3177,
+      "page": 69,
+      "text": "2.1.18 Banda Aceh Kota Langsa Orang/Kali Rp301.000"
+    },
+    {
+      "line": 3178,
+      "page": 69,
+      "text": "2.1.19 Banda Aceh Kota Lhokseumawe Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3179,
+      "page": 69,
+      "text": "2.1.20 Banda Aceh Kota Subulussalam Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3180,
+      "page": 69,
+      "text": "2.2 SUMATRA UTARA"
+    },
+    {
+      "line": 3181,
+      "page": 69,
+      "text": "2.2.1 Medan Kab. Asahan Orang/Kali Rp259.000"
+    },
+    {
+      "line": 3182,
+      "page": 69,
+      "text": "2.2.2 Medan Kab. Batubara Orang/Kali Rp225.000- 70 -"
+    },
+    {
+      "line": 3183,
+      "page": 70,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3184,
+      "page": 70,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3185,
+      "page": 70,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3186,
+      "page": 70,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3187,
+      "page": 70,
+      "text": "2.2.3 Medan Kab. Dairi Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3188,
+      "page": 70,
+      "text": "2.2.4 Medan Kab. Deli Serdang Orang/Kali Rp186.000"
+    },
+    {
+      "line": 3189,
+      "page": 70,
+      "text": "2.2.5 Medan Kab. Humbang Hasundutan Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3190,
+      "page": 70,
+      "text": "2.2.6 Medan Kab. Karo Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3191,
+      "page": 70,
+      "text": "2.2.7 Medan Kab. Labuhan Batu Orang/Kali Rp287.000"
+    },
+    {
+      "line": 3192,
+      "page": 70,
+      "text": "2.2.8 Medan Kab. Labuhan Batu Selatan Orang/Kali Rp360.000"
+    },
+    {
+      "line": 3193,
+      "page": 70,
+      "text": "2.2.9 Medan Kab. Labuhan Batu Utara Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3194,
+      "page": 70,
+      "text": "2.2.10 Medan Kab. Langkat Orang/Kali Rp186.000"
+    },
+    {
+      "line": 3195,
+      "page": 70,
+      "text": "2.2.11 Medan Kab. Mandailing Natal Orang/Kali Rp420.000"
+    },
+    {
+      "line": 3196,
+      "page": 70,
+      "text": "2.2.12 Medan Kab. Padang Lawas Orang/Kali Rp420.000"
+    },
+    {
+      "line": 3197,
+      "page": 70,
+      "text": "2.2.13 Medan Kab. Padang Lawas Utara Orang/Kali Rp420.000"
+    },
+    {
+      "line": 3198,
+      "page": 70,
+      "text": "2.2.14 Medan Kab. Pakpak Bharat Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3199,
+      "page": 70,
+      "text": "2.2.15 Medan Kab. Samosir Orang/Kali Rp330.000"
+    },
+    {
+      "line": 3200,
+      "page": 70,
+      "text": "2.2.16 Medan Kab. Serdang Bedagai Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3201,
+      "page": 70,
+      "text": "2.2.17 Medan Kab. Simalungun Orang/Kali Rp264.000"
+    },
+    {
+      "line": 3202,
+      "page": 70,
+      "text": "2.2.18 Medan Kab. Tapanuli Selatan Orang/Kali Rp328.000"
+    },
+    {
+      "line": 3203,
+      "page": 70,
+      "text": "2.2.19 Medan Kab. Tapanuli Tengah Orang/Kali Rp345.000"
+    },
+    {
+      "line": 3204,
+      "page": 70,
+      "text": "2.2.20 Medan Kab. Tapanuli Utara Orang/Kali Rp330.000"
+    },
+    {
+      "line": 3205,
+      "page": 70,
+      "text": "2.2.21 Medan Kab. Toba Samosir Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3206,
+      "page": 70,
+      "text": "2.2.22 Medan Kota Binjai Orang/Kali Rp180.000"
+    },
+    {
+      "line": 3207,
+      "page": 70,
+      "text": "2.2.23 Medan Kota Pematang Siantar Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3208,
+      "page": 70,
+      "text": "2.2.24 Medan Kota Sibolga Orang/Kali Rp345.000"
+    },
+    {
+      "line": 3209,
+      "page": 70,
+      "text": "2.2.25 Medan Kota Tanjung Balai Orang/Kali Rp285.000"
+    },
+    {
+      "line": 3210,
+      "page": 70,
+      "text": "2.2.26 Medan Kota Tebing Tinggi Orang/Kali Rp203.000"
+    },
+    {
+      "line": 3211,
+      "page": 70,
+      "text": "2.3 RIAU"
+    },
+    {
+      "line": 3212,
+      "page": 70,
+      "text": "2.3.1 Pekanbaru Kab. Indragiri Hilir Orang/Kali Rp380.000"
+    },
+    {
+      "line": 3213,
+      "page": 70,
+      "text": "2.3.2 Pekanbaru Kab. Indragiri Hulu Orang/Kali Rp315.000"
+    },
+    {
+      "line": 3214,
+      "page": 70,
+      "text": "2.3.3 Pekanbaru Kab. Kampar Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3215,
+      "page": 70,
+      "text": "2.3.4 Pekanbaru Kab. Kuantan Singingi Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3216,
+      "page": 70,
+      "text": "2.3.5 Pekanbaru Kab. Pelalawan Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3217,
+      "page": 70,
+      "text": "2.3.6 Pekanbaru Kab. Rokan Hilir Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3218,
+      "page": 70,
+      "text": "2.3.7 Pekanbaru Kab. Rokan Hulu Orang/Kali Rp322.000"
+    },
+    {
+      "line": 3219,
+      "page": 70,
+      "text": "2.3.8 Pekanbaru Kab. Siak Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3220,
+      "page": 70,
+      "text": "2.3.9 Pekanbaru Kota Dumai Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3221,
+      "page": 70,
+      "text": "2.4 KEPULAUAN RIAU"
+    },
+    {
+      "line": 3222,
+      "page": 70,
+      "text": "2.4.1 Tanjung Pinang Kab. Bintan Orang/Kali Rp185.000"
+    },
+    {
+      "line": 3223,
+      "page": 70,
+      "text": "2.5 J A M B I"
+    },
+    {
+      "line": 3224,
+      "page": 70,
+      "text": "2.5.1 Jambi Kab. Batanghari Orang/Kali Rp175.000"
+    },
+    {
+      "line": 3225,
+      "page": 70,
+      "text": "2.5.2 Jambi Kab. Bungo Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3226,
+      "page": 70,
+      "text": "2.5.3 Jambi Kab. Kerinci Orang/Kali Rp325.000"
+    },
+    {
+      "line": 3227,
+      "page": 70,
+      "text": "2.5.4 Jambi Kab. Merangin Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3228,
+      "page": 70,
+      "text": "2.5.5 Jambi Kab. Muaro Jambi Orang/Kali Rp170.000- 71 -"
+    },
+    {
+      "line": 3229,
+      "page": 71,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3230,
+      "page": 71,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3231,
+      "page": 71,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3232,
+      "page": 71,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3233,
+      "page": 71,
+      "text": "2.5.6 Jambi Kab. Sarolangun Orang/Kali Rp241.000"
+    },
+    {
+      "line": 3234,
+      "page": 71,
+      "text": "2.5.7 Jambi Kab. Tanjung Jabung Barat Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3235,
+      "page": 71,
+      "text": "2.5.8 Jambi Kab. Tanjung Jabung Timur Orang/Kali Rp190.000"
+    },
+    {
+      "line": 3236,
+      "page": 71,
+      "text": "2.5.9 Jambi Kab. Tebo Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3237,
+      "page": 71,
+      "text": "2.5.10 Jambi Kota Sungai Penuh Orang/Kali Rp308.000"
+    },
+    {
+      "line": 3238,
+      "page": 71,
+      "text": "2.6 SUMATRA BARAT"
+    },
+    {
+      "line": 3239,
+      "page": 71,
+      "text": "2.6.1 Padang Kab. Agam Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3240,
+      "page": 71,
+      "text": "2.6.2 Padang Kab. Dharmasraya Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3241,
+      "page": 71,
+      "text": "2.6.3 Padang Kab. Lima Puluh Kota Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3242,
+      "page": 71,
+      "text": "2.6.4 Padang Kab. Padang Pariaman Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3243,
+      "page": 71,
+      "text": "2.6.5 Padang Kab. Pasaman Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3244,
+      "page": 71,
+      "text": "2.6.6 Padang Kab. Pasaman Barat Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3245,
+      "page": 71,
+      "text": "2.6.7 Padang Kab. Pesisir Selatan Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3246,
+      "page": 71,
+      "text": "2.6.8 Padang Kab. Sijunjung Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3247,
+      "page": 71,
+      "text": "2.6.9 Padang Kab. Solok Orang/Kali Rp210.000"
+    },
+    {
+      "line": 3248,
+      "page": 71,
+      "text": "2.6.10 Padang Kab. Solok Selatan Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3249,
+      "page": 71,
+      "text": "2.6.11 Padang Kab. Tanah Datar Orang/Kali Rp220.000"
+    },
+    {
+      "line": 3250,
+      "page": 71,
+      "text": "2.6.12 Padang Kota Bukit Tinggi Orang/Kali Rp215.000"
+    },
+    {
+      "line": 3251,
+      "page": 71,
+      "text": "2.6.13 Padang Kota Padang Panjang Orang/Kali Rp210.000"
+    },
+    {
+      "line": 3252,
+      "page": 71,
+      "text": "2.6.14 Padang Kota Pariaman Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3253,
+      "page": 71,
+      "text": "2.6.15 Padang Kota Payakumbuh Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3254,
+      "page": 71,
+      "text": "2.6.16 Padang Kota Sawahlunto Orang/Kali Rp215.000"
+    },
+    {
+      "line": 3255,
+      "page": 71,
+      "text": "2.6.17 Padang Kota Solok Orang/Kali Rp210.000"
+    },
+    {
+      "line": 3256,
+      "page": 71,
+      "text": "2.7 SUMATRA SELATAN"
+    },
+    {
+      "line": 3257,
+      "page": 71,
+      "text": "2.7.1 Palembang Kab. Banyuasin Orang/Kali Rp203.000"
+    },
+    {
+      "line": 3258,
+      "page": 71,
+      "text": "2.7.2 Palembang Kab. Empat Lawang Orang/Kali Rp315.000"
+    },
+    {
+      "line": 3259,
+      "page": 71,
+      "text": "2.7.3 Palembang Kab. Lahat Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3260,
+      "page": 71,
+      "text": "2.7.4 Palembang Kab. Muara Enim Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3261,
+      "page": 71,
+      "text": "2.7.5 Palembang Kab. Musi Banyuasin Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3262,
+      "page": 71,
+      "text": "2.7.6 Palembang Kab. Musi Rawas Orang/Kali Rp320.000"
+    },
+    {
+      "line": 3263,
+      "page": 71,
+      "text": "2.7.7 Palembang Kab. Musi Rawas Utara Orang/Kali Rp325.000"
+    },
+    {
+      "line": 3264,
+      "page": 71,
+      "text": "2.7.8 Palembang Kab. Ogan Ilir Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3265,
+      "page": 71,
+      "text": "2.7.9 Palembang Kab. Ogan Komering Ilir Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3266,
+      "page": 71,
+      "text": "2.7.10 Palembang Kab. Ogan Komering Ulu Orang/Kali Rp248.000"
+    },
+    {
+      "line": 3267,
+      "page": 71,
+      "text": "2.7.11 Palembang Kab. Ogan Komering Ulu Selatan Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3268,
+      "page": 71,
+      "text": "2.7.12 Palembang Kab. Ogan Komering Ulu Timur Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3269,
+      "page": 71,
+      "text": "2.7.13 Palembang Kab. Pali Orang/Kali Rp265.000"
+    },
+    {
+      "line": 3270,
+      "page": 71,
+      "text": "2.7.14 Palembang Kota Lubuk Linggau Orang/Kali Rp290.000"
+    },
+    {
+      "line": 3271,
+      "page": 71,
+      "text": "2.7.15 Palembang Kota Pagar Alam Orang/Kali Rp280.000"
+    },
+    {
+      "line": 3272,
+      "page": 71,
+      "text": "2.7.16 Palembang Kota Prabumulih Orang/Kali Rp205.000"
+    },
+    {
+      "line": 3273,
+      "page": 71,
+      "text": "2.8 LAMPUNG"
+    },
+    {
+      "line": 3274,
+      "page": 71,
+      "text": "2.8.1 Bandar Lampung Kab. Lampung Barat Orang/Kali Rp270.000- 72 -"
+    },
+    {
+      "line": 3275,
+      "page": 72,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3276,
+      "page": 72,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3277,
+      "page": 72,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3278,
+      "page": 72,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3279,
+      "page": 72,
+      "text": "2.8.2 Bandar Lampung Kab. Lampung Selatan Orang/Kali Rp234.000"
+    },
+    {
+      "line": 3280,
+      "page": 72,
+      "text": "2.8.3 Bandar Lampung Kab. Lampung Tengah Orang/Kali Rp246.000"
+    },
+    {
+      "line": 3281,
+      "page": 72,
+      "text": "2.8.4 Bandar Lampung Kab. Lampung Timur Orang/Kali Rp246.000"
+    },
+    {
+      "line": 3282,
+      "page": 72,
+      "text": "2.8.5 Bandar Lampung Kab. Lampung Utara Orang/Kali Rp252.000"
+    },
+    {
+      "line": 3283,
+      "page": 72,
+      "text": "2.8.6 Bandar Lampung Kab. Mesuji Orang/Kali Rp276.000"
+    },
+    {
+      "line": 3284,
+      "page": 72,
+      "text": "2.8.7 Bandar Lampung Kab. Pesawaran Orang/Kali Rp216.000"
+    },
+    {
+      "line": 3285,
+      "page": 72,
+      "text": "2.8.8 Bandar Lampung Kab. Pesisir Barat Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3286,
+      "page": 72,
+      "text": "2.8.9 Bandar Lampung Kab. Pringsewu Orang/Kali Rp222.000"
+    },
+    {
+      "line": 3287,
+      "page": 72,
+      "text": "2.8.10 Bandar Lampung Kab. Tanggamus Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3288,
+      "page": 72,
+      "text": "2.8.11 Bandar Lampung Kab. Tulang Bawang Orang/Kali Rp252.000"
+    },
+    {
+      "line": 3289,
+      "page": 72,
+      "text": "2.8.12 Bandar Lampung Kab. Tulang Bawang Barat Orang/Kali Rp267.000"
+    },
+    {
+      "line": 3290,
+      "page": 72,
+      "text": "2.8.13 Bandar Lampung Kab. Way Kanan Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3291,
+      "page": 72,
+      "text": "2.8.14 Bandar Lampung Kota Metro Orang/Kali Rp234.000"
+    },
+    {
+      "line": 3292,
+      "page": 72,
+      "text": "2.9 BENGKULU"
+    },
+    {
+      "line": 3293,
+      "page": 72,
+      "text": "2.9.1 Bengkulu Kab. Bengkulu Selatan Orang/Kali Rp344.000"
+    },
+    {
+      "line": 3294,
+      "page": 72,
+      "text": "2.9.2 Bengkulu Kab. Bengkulu Tengah Orang/Kali Rp232.000"
+    },
+    {
+      "line": 3295,
+      "page": 72,
+      "text": "2.9.3 Bengkulu Kab. Bengkulu Utara Orang/Kali Rp313.000"
+    },
+    {
+      "line": 3296,
+      "page": 72,
+      "text": "2.9.4 Bengkulu Kab. Kaur Orang/Kali Rp385.000"
+    },
+    {
+      "line": 3297,
+      "page": 72,
+      "text": "2.9.5 Bengkulu Kab. Kepahiang Orang/Kali Rp298.000"
+    },
+    {
+      "line": 3298,
+      "page": 72,
+      "text": "2.9.6 Bengkulu Kab. Lebong Orang/Kali Rp375.000"
+    },
+    {
+      "line": 3299,
+      "page": 72,
+      "text": "2.9.7 Bengkulu Kab. Mukomuko Orang/Kali Rp423.000"
+    },
+    {
+      "line": 3300,
+      "page": 72,
+      "text": "2.9.8 Bengkulu Kab. Rejang Lebong Orang/Kali Rp313.000"
+    },
+    {
+      "line": 3301,
+      "page": 72,
+      "text": "2.9.9 Bengkulu Kab. Seluma Orang/Kali Rp282.000"
+    },
+    {
+      "line": 3302,
+      "page": 72,
+      "text": "2.10 BANGKA BELITUNG"
+    },
+    {
+      "line": 3303,
+      "page": 72,
+      "text": "2.10.1 Pangkalpinang Kab. Bangka Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3304,
+      "page": 72,
+      "text": "2.10.2 Pangkalpinang Kab. Bangka Barat Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3305,
+      "page": 72,
+      "text": "2.10.3 Pangkalpinang Kab. Bangka Selatan Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3306,
+      "page": 72,
+      "text": "2.10.4 Pangkalpinang Kab. Bangka Tengah Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3307,
+      "page": 72,
+      "text": "2.11 BANTEN"
+    },
+    {
+      "line": 3308,
+      "page": 72,
+      "text": "2.11.1 Serang Kab. Lebak Orang/Kali Rp208.000"
+    },
+    {
+      "line": 3309,
+      "page": 72,
+      "text": "2.11.2 Serang Kab. Pandeglang Orang/Kali Rp138.000"
+    },
+    {
+      "line": 3310,
+      "page": 72,
+      "text": "2.11.3 Serang Kab. Serang Orang/Kali Rp160.000"
+    },
+    {
+      "line": 3311,
+      "page": 72,
+      "text": "2.11.4 Serang Kab. Tangerang Orang/Kali Rp254.000"
+    },
+    {
+      "line": 3312,
+      "page": 72,
+      "text": "2.11.5 Serang Kota Cilegon Orang/Kali Rp160.000"
+    },
+    {
+      "line": 3313,
+      "page": 72,
+      "text": "2.11.6 Serang Kota Tangerang Orang/Kali Rp313.000"
+    },
+    {
+      "line": 3314,
+      "page": 72,
+      "text": "2.11.7 Serang Kota Tangerang Selatan Orang/Kali Rp347.000"
+    },
+    {
+      "line": 3315,
+      "page": 72,
+      "text": "2.12 JAWA BARAT"
+    },
+    {
+      "line": 3316,
+      "page": 72,
+      "text": "2.12.1 Bandung Kab. Bandung Orang/Kali Rp183.000"
+    },
+    {
+      "line": 3317,
+      "page": 72,
+      "text": "2.12.2 Bandung Kab. Bandung Barat Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3318,
+      "page": 72,
+      "text": "2.12.3 Bandung Kab. Bekasi Orang/Kali Rp265.000"
+    },
+    {
+      "line": 3319,
+      "page": 72,
+      "text": "2.12.4 Bandung Kab. Bogor Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3320,
+      "page": 72,
+      "text": "2.12.5 Bandung Kab. Ciamis Orang/Kali Rp245.000- 73 -"
+    },
+    {
+      "line": 3321,
+      "page": 73,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3322,
+      "page": 73,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3323,
+      "page": 73,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3324,
+      "page": 73,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3325,
+      "page": 73,
+      "text": "2.12.6 Bandung Kab. Cianjur Orang/Kali Rp215.000"
+    },
+    {
+      "line": 3326,
+      "page": 73,
+      "text": "2.12.7 Bandung Kab. Cirebon Orang/Kali Rp280.000"
+    },
+    {
+      "line": 3327,
+      "page": 73,
+      "text": "2.12.8 Bandung Kab. Garut Orang/Kali Rp243.000"
+    },
+    {
+      "line": 3328,
+      "page": 73,
+      "text": "2.12.9 Bandung Kab. Indramayu Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3329,
+      "page": 73,
+      "text": "2.12.10 Bandung Kab. Karawang Orang/Kali Rp248.000"
+    },
+    {
+      "line": 3330,
+      "page": 73,
+      "text": "2.12.11 Bandung Kab. Kuningan Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3331,
+      "page": 73,
+      "text": "2.12.12 Bandung Kab. Majalengka Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3332,
+      "page": 73,
+      "text": "2.12.13 Bandung Kab. Pangadaran Orang/Kali Rp283.000"
+    },
+    {
+      "line": 3333,
+      "page": 73,
+      "text": "2.12.14 Bandung Kab. Purwakarta Orang/Kali Rp218.000"
+    },
+    {
+      "line": 3334,
+      "page": 73,
+      "text": "2.12.15 Bandung Kab. Subang Orang/Kali Rp208.000"
+    },
+    {
+      "line": 3335,
+      "page": 73,
+      "text": "2.12.16 Bandung Kab. Sukabumi Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3336,
+      "page": 73,
+      "text": "2.12.17 Bandung Kab. Sumedang Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3337,
+      "page": 73,
+      "text": "2.12.18 Bandung Kab. Tasikmalaya Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3338,
+      "page": 73,
+      "text": "2.12.19 Bandung Kota Banjar Orang/Kali Rp283.000"
+    },
+    {
+      "line": 3339,
+      "page": 73,
+      "text": "2.12.20 Bandung Kota Bekasi Orang/Kali Rp265.000"
+    },
+    {
+      "line": 3340,
+      "page": 73,
+      "text": "2.12.21 Bandung Kota Bogor Orang/Kali Rp285.000"
+    },
+    {
+      "line": 3341,
+      "page": 73,
+      "text": "2.12.22 Bandung Kota Cimahi Orang/Kali Rp168.000"
+    },
+    {
+      "line": 3342,
+      "page": 73,
+      "text": "2.12.23 Bandung Kota Cirebon Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3343,
+      "page": 73,
+      "text": "2.12.24 Bandung Kota Depok Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3344,
+      "page": 73,
+      "text": "2.12.25 Bandung Kota Sukabumi Orang/Kali Rp226.000"
+    },
+    {
+      "line": 3345,
+      "page": 73,
+      "text": "2.12.26 Bandung Kota Tasikmalaya Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3346,
+      "page": 73,
+      "text": "2.13 JAWA TENGAH"
+    },
+    {
+      "line": 3347,
+      "page": 73,
+      "text": "2.13.1 Semarang Kab. Banjarnegara Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3348,
+      "page": 73,
+      "text": "2.13.2 Semarang Kab. Banyumas Orang/Kali Rp257.000"
+    },
+    {
+      "line": 3349,
+      "page": 73,
+      "text": "2.13.3 Semarang Kab. Batang Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3350,
+      "page": 73,
+      "text": "2.13.4 Semarang Kab. Blora Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3351,
+      "page": 73,
+      "text": "2.13.5 Semarang Kab. Boyolali Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3352,
+      "page": 73,
+      "text": "2.13.6 Semarang Kab. Brebes Orang/Kali Rp263.000"
+    },
+    {
+      "line": 3353,
+      "page": 73,
+      "text": "2.13.7 Semarang Kab. Cilacap Orang/Kali Rp280.000"
+    },
+    {
+      "line": 3354,
+      "page": 73,
+      "text": "2.13.8 Semarang Kab. Demak Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3355,
+      "page": 73,
+      "text": "2.13.9 Semarang Kab. Grobogan Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3356,
+      "page": 73,
+      "text": "2.13.10 Semarang Kab. Jepara Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3357,
+      "page": 73,
+      "text": "2.13.11 Semarang Kab. Karanganyar Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3358,
+      "page": 73,
+      "text": "2.13.12 Semarang Kab. Kebumen Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3359,
+      "page": 73,
+      "text": "2.13.13 Semarang Kab. Kendal Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3360,
+      "page": 73,
+      "text": "2.13.14 Semarang Kab. Klaten Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3361,
+      "page": 73,
+      "text": "2.13.15 Semarang Kab. Kudus Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3362,
+      "page": 73,
+      "text": "2.13.16 Semarang Kab. Magelang Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3363,
+      "page": 73,
+      "text": "2.13.17 Semarang Kab. Pati Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3364,
+      "page": 73,
+      "text": "2.13.18 Semarang Kab. Pekalongan Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3365,
+      "page": 73,
+      "text": "2.13.19 Semarang Kab. Pemalang Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3366,
+      "page": 73,
+      "text": "2.13.20 Semarang Kab. Purbalingga Orang/Kali Rp270.000- 74 -"
+    },
+    {
+      "line": 3367,
+      "page": 74,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3368,
+      "page": 74,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3369,
+      "page": 74,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3370,
+      "page": 74,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3371,
+      "page": 74,
+      "text": "2.13.21 Semarang Kab. Purworejo Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3372,
+      "page": 74,
+      "text": "2.13.22 Semarang Kab. Rembang Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3373,
+      "page": 74,
+      "text": "2.13.23 Semarang Kab. Semarang Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3374,
+      "page": 74,
+      "text": "2.13.24 Semarang Kab. Sragen Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3375,
+      "page": 74,
+      "text": "2.13.25 Semarang Kab. Sukoharjo Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3376,
+      "page": 74,
+      "text": "2.13.26 Semarang Kab. Tegal Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3377,
+      "page": 74,
+      "text": "2.13.27 Semarang Kab. Temanggung Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3378,
+      "page": 74,
+      "text": "2.13.28 Semarang Kab. Wonogiri Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3379,
+      "page": 74,
+      "text": "2.13.29 Semarang Kab. Wonosobo Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3380,
+      "page": 74,
+      "text": "2.13.30 Semarang Kota Magelang Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3381,
+      "page": 74,
+      "text": "2.13.31 Semarang Kota Pekalongan Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3382,
+      "page": 74,
+      "text": "2.13.32 Semarang Kota Salatiga Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3383,
+      "page": 74,
+      "text": "2.13.33 Semarang Kota Surakarta Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3384,
+      "page": 74,
+      "text": "2.13.34 Semarang Kota Tegal Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3385,
+      "page": 74,
+      "text": "2.14 D.I. YOGYAKARTA"
+    },
+    {
+      "line": 3386,
+      "page": 74,
+      "text": "2.14.1 Yogyakarta Kab. Bantul Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3387,
+      "page": 74,
+      "text": "2.14.2 Yogyakarta Kab. Gunung Kidul Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3388,
+      "page": 74,
+      "text": "2.14.3 Yogyakarta Kab. Kulon Progo Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3389,
+      "page": 74,
+      "text": "2.14.4 Yogyakarta Kab. Sleman Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3390,
+      "page": 74,
+      "text": "2.15 JAWA TIMUR"
+    },
+    {
+      "line": 3391,
+      "page": 74,
+      "text": "2.15.1 Surabaya Kab. Bangkalan Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3392,
+      "page": 74,
+      "text": "2.15.2 Surabaya Kab. Banyuwangi Orang/Kali Rp285.000"
+    },
+    {
+      "line": 3393,
+      "page": 74,
+      "text": "2.15.3 Surabaya Kab. Blitar Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3394,
+      "page": 74,
+      "text": "2.15.4 Surabaya Kab. Bojonegoro Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3395,
+      "page": 74,
+      "text": "2.15.5 Surabaya Kab. Bondowoso Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3396,
+      "page": 74,
+      "text": "2.15.6 Surabaya Kab. Gresik Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3397,
+      "page": 74,
+      "text": "2.15.7 Surabaya Kab. Jember Orang/Kali Rp261.000"
+    },
+    {
+      "line": 3398,
+      "page": 74,
+      "text": "2.15.8 Surabaya Kab. Jombang Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3399,
+      "page": 74,
+      "text": "2.15.9 Surabaya Kab. Kediri Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3400,
+      "page": 74,
+      "text": "2.15.10 Surabaya Kab. Lamongan Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3401,
+      "page": 74,
+      "text": "2.15.11 Surabaya Kab. Lumajang Orang/Kali Rp261.000"
+    },
+    {
+      "line": 3402,
+      "page": 74,
+      "text": "2.15.12 Surabaya Kab. Madiun Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3403,
+      "page": 74,
+      "text": "2.15.13 Surabaya Kab. Magetan Orang/Kali Rp253.000"
+    },
+    {
+      "line": 3404,
+      "page": 74,
+      "text": "2.15.14 Surabaya Kab. Malang Orang/Kali Rp228.000"
+    },
+    {
+      "line": 3405,
+      "page": 74,
+      "text": "2.15.15 Surabaya Kab. Mojokerto Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3406,
+      "page": 74,
+      "text": "2.15.16 Surabaya Kab. Nganjuk Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3407,
+      "page": 74,
+      "text": "2.15.17 Surabaya Kab. Ngawi Orang/Kali Rp253.000"
+    },
+    {
+      "line": 3408,
+      "page": 74,
+      "text": "2.15.18 Surabaya Kab. Pacitan Orang/Kali Rp285.000"
+    },
+    {
+      "line": 3409,
+      "page": 74,
+      "text": "2.15.19 Surabaya Kab. Pamekasan Orang/Kali Rp243.000"
+    },
+    {
+      "line": 3410,
+      "page": 74,
+      "text": "2.15.20 Surabaya Kab. Pasuruan Orang/Kali Rp228.000"
+    },
+    {
+      "line": 3411,
+      "page": 74,
+      "text": "2.15.21 Surabaya Kab. Ponorogo Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3412,
+      "page": 74,
+      "text": "2.15.22 Surabaya Kab. Probolinggo Orang/Kali Rp228.000- 75 -"
+    },
+    {
+      "line": 3413,
+      "page": 75,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3414,
+      "page": 75,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3415,
+      "page": 75,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3416,
+      "page": 75,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3417,
+      "page": 75,
+      "text": "2.15.23 Surabaya Kab. Sampang Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3418,
+      "page": 75,
+      "text": "2.15.24 Surabaya Kab. Sidoarjo Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3419,
+      "page": 75,
+      "text": "2.15.25 Surabaya Kab. Situbondo Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3420,
+      "page": 75,
+      "text": "2.15.26 Surabaya Kab. Sumenep Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3421,
+      "page": 75,
+      "text": "2.15.27 Surabaya Kab. Trenggalek Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3422,
+      "page": 75,
+      "text": "2.15.28 Surabaya Kab. Tuban Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3423,
+      "page": 75,
+      "text": "2.15.29 Surabaya Kab. Tulungagung Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3424,
+      "page": 75,
+      "text": "2.15.30 Surabaya Kota Batu Orang/Kali Rp242.000"
+    },
+    {
+      "line": 3425,
+      "page": 75,
+      "text": "2.15.31 Surabaya Kota Blitar Orang/Kali Rp255.000"
+    },
+    {
+      "line": 3426,
+      "page": 75,
+      "text": "2.15.32 Surabaya Kota Bojonegoro Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3427,
+      "page": 75,
+      "text": "2.15.33 Surabaya Kota Kediri Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3428,
+      "page": 75,
+      "text": "2.15.34 Surabaya Kota Madiun Orang/Kali Rp245.000"
+    },
+    {
+      "line": 3429,
+      "page": 75,
+      "text": "2.15.35 Surabaya Kota Malang Orang/Kali Rp228.000"
+    },
+    {
+      "line": 3430,
+      "page": 75,
+      "text": "2.15.36 Surabaya Kota Mojokerto Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3431,
+      "page": 75,
+      "text": "2.15.37 Surabaya Kota Probolinggo Orang/Kali Rp228.000"
+    },
+    {
+      "line": 3432,
+      "page": 75,
+      "text": "2.16 B A L I"
+    },
+    {
+      "line": 3433,
+      "page": 75,
+      "text": "2.16.1 Denpasar Kab. Badung Orang/Kali Rp188.000"
+    },
+    {
+      "line": 3434,
+      "page": 75,
+      "text": "2.16.2 Denpasar Kab. Bangli Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3435,
+      "page": 75,
+      "text": "2.16.3 Denpasar Kab. Buleleng Orang/Kali Rp265.000"
+    },
+    {
+      "line": 3436,
+      "page": 75,
+      "text": "2.16.4 Denpasar Kab. Gianyar Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3437,
+      "page": 75,
+      "text": "2.16.5 Denpasar Kab. Jembrana Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3438,
+      "page": 75,
+      "text": "2.16.6 Denpasar Kab. Karangasem Orang/Kali Rp263.000"
+    },
+    {
+      "line": 3439,
+      "page": 75,
+      "text": "2.16.7 Denpasar Kab. Tabanan Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3440,
+      "page": 75,
+      "text": "2.17 NUSA TENGGARA BARAT"
+    },
+    {
+      "line": 3441,
+      "page": 75,
+      "text": "2.17.1 Mataram Kab. Lombok Barat Orang/Kali Rp325.000"
+    },
+    {
+      "line": 3442,
+      "page": 75,
+      "text": "2.17.2 Mataram Kab. Lombok Tengah Orang/Kali Rp450.000"
+    },
+    {
+      "line": 3443,
+      "page": 75,
+      "text": "2.17.3 Mataram Kab. Lombok Timur Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3444,
+      "page": 75,
+      "text": "2.18 NUSA TENGGARA TIMUR"
+    },
+    {
+      "line": 3445,
+      "page": 75,
+      "text": "2.18.1 Kupang Kab. Belu Orang/Kali Rp325.000"
+    },
+    {
+      "line": 3446,
+      "page": 75,
+      "text": "2.18.2 Kupang Kab. Kupang Orang/Kali Rp175.000"
+    },
+    {
+      "line": 3447,
+      "page": 75,
+      "text": "2.18.3 Kupang Kab. Timor Tengah Selatan Orang/Kali Rp218.000"
+    },
+    {
+      "line": 3448,
+      "page": 75,
+      "text": "2.18.4 Kupang Kab. Timor Tengah Utara Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3449,
+      "page": 75,
+      "text": "2.19 KALIMANTAN BARAT"
+    },
+    {
+      "line": 3450,
+      "page": 75,
+      "text": "2.19.1 Pontianak Kab. Bengkayang Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3451,
+      "page": 75,
+      "text": "2.19.2 Pontianak Kab. Kapuas Hulu Orang/Kali Rp550.000"
+    },
+    {
+      "line": 3452,
+      "page": 75,
+      "text": "2.19.3 Pontianak Kab. Kayong Utara Orang/Kali Rp550.000"
+    },
+    {
+      "line": 3453,
+      "page": 75,
+      "text": "2.19.4 Pontianak Kab. Ketapang Orang/Kali Rp550.000"
+    },
+    {
+      "line": 3454,
+      "page": 75,
+      "text": "2.19.5 Pontianak Kab. Kubu Raya Orang/Kali Rp185.000"
+    },
+    {
+      "line": 3455,
+      "page": 75,
+      "text": "2.19.6 Pontianak Kab. Landak Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3456,
+      "page": 75,
+      "text": "2.19.7 Pontianak Kab. Melawi Orang/Kali Rp430.000"
+    },
+    {
+      "line": 3457,
+      "page": 75,
+      "text": "2.19.8 Pontianak Kab. Mempawah Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3458,
+      "page": 75,
+      "text": "2.19.9 Pontianak Kab. Sambas Orang/Kali Rp300.000- 76 -"
+    },
+    {
+      "line": 3459,
+      "page": 76,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3460,
+      "page": 76,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3461,
+      "page": 76,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3462,
+      "page": 76,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3463,
+      "page": 76,
+      "text": "2.19.10 Pontianak Kab. Sanggau Orang/Kali Rp303.000"
+    },
+    {
+      "line": 3464,
+      "page": 76,
+      "text": "2.19.11 Pontianak Kab. Sekadau Orang/Kali Rp343.000"
+    },
+    {
+      "line": 3465,
+      "page": 76,
+      "text": "2.19.12 Pontianak Kab. Sintang Orang/Kali Rp392.000"
+    },
+    {
+      "line": 3466,
+      "page": 76,
+      "text": "2.19.13 Pontianak Kota Singkawang Orang/Kali Rp257.000"
+    },
+    {
+      "line": 3467,
+      "page": 76,
+      "text": "2.20 KALIMANTAN TENGAH"
+    },
+    {
+      "line": 3468,
+      "page": 76,
+      "text": "2.20.1 Palangkaraya Kab. Barito Selatan Orang/Kali Rp290.000"
+    },
+    {
+      "line": 3469,
+      "page": 76,
+      "text": "2.20.2 Palangkaraya Kab. Barito Timur Orang/Kali Rp333.000"
+    },
+    {
+      "line": 3470,
+      "page": 76,
+      "text": "2.20.3 Palangkaraya Kab. Barito Utara Orang/Kali Rp425.000"
+    },
+    {
+      "line": 3471,
+      "page": 76,
+      "text": "2.20.4 Palangkaraya Kab. Gunung Mas Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3472,
+      "page": 76,
+      "text": "2.20.5 Palangkaraya Kab. Kapuas Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3473,
+      "page": 76,
+      "text": "2.20.6 Palangkaraya Kab. Katingan Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3474,
+      "page": 76,
+      "text": "2.20.7 Palangkaraya Kab. Kotawaringin Barat Orang/Kali Rp425.000"
+    },
+    {
+      "line": 3475,
+      "page": 76,
+      "text": "2.20.8 Palangkaraya Kab. Kotawaringin Timur Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3476,
+      "page": 76,
+      "text": "2.20.9 Palangkaraya Kab. Lamandau Orang/Kali Rp525.000"
+    },
+    {
+      "line": 3477,
+      "page": 76,
+      "text": "2.20.10 Palangkaraya Kab. Murung Raya Orang/Kali Rp448.000"
+    },
+    {
+      "line": 3478,
+      "page": 76,
+      "text": "2.20.11 Palangkaraya Kab. Pulau Pisau Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3479,
+      "page": 76,
+      "text": "2.20.12 Palangkaraya Kab. Seruyan Orang/Kali Rp328.000"
+    },
+    {
+      "line": 3480,
+      "page": 76,
+      "text": "2.20.13 Palangkaraya Kab. Sukamara Orang/Kali Rp525.000"
+    },
+    {
+      "line": 3481,
+      "page": 76,
+      "text": "2.21 KALIMANTAN SELATAN"
+    },
+    {
+      "line": 3482,
+      "page": 76,
+      "text": "2.21.1 Banjarmasin Kab. Balangan Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3483,
+      "page": 76,
+      "text": "2.21.2 Banjarmasin Kab. Banjar Orang/Kali Rp170.000"
+    },
+    {
+      "line": 3484,
+      "page": 76,
+      "text": "2.21.3 Banjarmasin Kab. Barito Kuala Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3485,
+      "page": 76,
+      "text": "2.21.4 Banjarmasin Kab. Hulu Sungai Selatan Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3486,
+      "page": 76,
+      "text": "2.21.5 Banjarmasin Kab. Hulu Sungai Tengah Orang/Kali Rp212.000"
+    },
+    {
+      "line": 3487,
+      "page": 76,
+      "text": "2.21.6 Banjarmasin Kab. Hulu Sungai Utara Orang/Kali Rp218.000"
+    },
+    {
+      "line": 3488,
+      "page": 76,
+      "text": "2.21.7 Banjarmasin Kab. Kota Baru Orang/Kali Rp290.000"
+    },
+    {
+      "line": 3489,
+      "page": 76,
+      "text": "2.21.8 Banjarmasin Kab. Tabalong Orang/Kali Rp234.000"
+    },
+    {
+      "line": 3490,
+      "page": 76,
+      "text": "2.21.9 Banjarmasin Kab. Tanah Bumbu Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3491,
+      "page": 76,
+      "text": "2.21.10 Banjarmasin Kab. Tanah Laut Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3492,
+      "page": 76,
+      "text": "2.21.11 Banjarmasin Kab. Tapin Orang/Kali Rp189.000"
+    },
+    {
+      "line": 3493,
+      "page": 76,
+      "text": "2.21.12 Banjarmasin Kota Banjarbaru Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3494,
+      "page": 76,
+      "text": "2.22 KALIMANTAN TIMUR"
+    },
+    {
+      "line": 3495,
+      "page": 76,
+      "text": "2.22.1 Samarinda Kab. Kutai Barat Orang/Kali Rp1.500.000"
+    },
+    {
+      "line": 3496,
+      "page": 76,
+      "text": "2.22.2 Samarinda Kab. Kutai Kartanegara Orang/Kali Rp500.000"
+    },
+    {
+      "line": 3497,
+      "page": 76,
+      "text": "2.22.3 Samarinda Kab. Kutai Timur Orang/Kali Rp1.350.000"
+    },
+    {
+      "line": 3498,
+      "page": 76,
+      "text": "2.22.4 Samarinda Kab. Paser Orang/Kali Rp1.650.000"
+    },
+    {
+      "line": 3499,
+      "page": 76,
+      "text": "2.22.5 Samarinda Kab. Penajam Paser Utara Orang/Kali Rp650.000"
+    },
+    {
+      "line": 3500,
+      "page": 76,
+      "text": "2.22.6 Samarinda Kota Balikpapan Orang/Kali Rp550.000"
+    },
+    {
+      "line": 3501,
+      "page": 76,
+      "text": "2.22.7 Samarinda Kota Bontang Orang/Kali Rp600.000"
+    },
+    {
+      "line": 3502,
+      "page": 76,
+      "text": "2.23 SULAWESI UTARA"
+    },
+    {
+      "line": 3503,
+      "page": 76,
+      "text": "2.23.1 Manado Kab. Bolaang Mongondow Orang/Kali Rp250.000- 77 -"
+    },
+    {
+      "line": 3504,
+      "page": 77,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3505,
+      "page": 77,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3506,
+      "page": 77,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3507,
+      "page": 77,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3508,
+      "page": 77,
+      "text": "2.23.2 Manado Kab. Bolaang Mongondow Selatan Orang/Kali Rp275.000"
+    },
+    {
+      "line": 3509,
+      "page": 77,
+      "text": "2.23.3 Manado Kab. Bolaang Mongondow Timur Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3510,
+      "page": 77,
+      "text": "2.23.4 Manado Kab. Bolaang Mongondow Utara Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3511,
+      "page": 77,
+      "text": "2.23.5 Manado Kab. Minahasa Orang/Kali Rp180.000"
+    },
+    {
+      "line": 3512,
+      "page": 77,
+      "text": "2.23.6 Manado Kab. Minahasa Selatan Orang/Kali Rp180.000"
+    },
+    {
+      "line": 3513,
+      "page": 77,
+      "text": "2.23.7 Manado Kab. Minahasa Tenggara Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3514,
+      "page": 77,
+      "text": "2.23.8 Manado Kab. Minahasa Utara Orang/Kali Rp175.000"
+    },
+    {
+      "line": 3515,
+      "page": 77,
+      "text": "2.23.9 Manado Kota Bitung Orang/Kali Rp175.000"
+    },
+    {
+      "line": 3516,
+      "page": 77,
+      "text": "2.23.10 Manado Kota Kotamobagu Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3517,
+      "page": 77,
+      "text": "2.23.11 Manado Kota Tomohon Orang/Kali Rp170.000"
+    },
+    {
+      "line": 3518,
+      "page": 77,
+      "text": "2.24 GORONTALO"
+    },
+    {
+      "line": 3519,
+      "page": 77,
+      "text": "2.24.1 Gorontalo Kab. Boalemo Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3520,
+      "page": 77,
+      "text": "2.24.2 Gorontalo Kab. Gorontalo Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3521,
+      "page": 77,
+      "text": "2.24.3 Gorontalo Kab. Gorontalo Utara Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3522,
+      "page": 77,
+      "text": "2.24.4 Gorontalo Kab. Pahuwato Orang/Kali Rp650.000"
+    },
+    {
+      "line": 3523,
+      "page": 77,
+      "text": "2.25 SULAWESI BARAT"
+    },
+    {
+      "line": 3524,
+      "page": 77,
+      "text": "2.25.1 Mamuju Kab. Majene Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3525,
+      "page": 77,
+      "text": "2.25.2 Mamuju Kab. Mamasa Orang/Kali Rp359.000"
+    },
+    {
+      "line": 3526,
+      "page": 77,
+      "text": "2.25.3 Mamuju Kab. Mamuju Tengah Orang/Kali Rp200.000"
+    },
+    {
+      "line": 3527,
+      "page": 77,
+      "text": "2.25.4 Mamuju Kab. Mamuju Utara Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3528,
+      "page": 77,
+      "text": "2.25.5 Mamuju Kab. Polewali Mandar Orang/Kali Rp260.000"
+    },
+    {
+      "line": 3529,
+      "page": 77,
+      "text": "2.26 SULAWESI SELATAN"
+    },
+    {
+      "line": 3530,
+      "page": 77,
+      "text": "2.26.1 Makassar Kab. Bantaeng Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3531,
+      "page": 77,
+      "text": "2.26.2 Makassar Kab. Barru Orang/Kali Rp210.000"
+    },
+    {
+      "line": 3532,
+      "page": 77,
+      "text": "2.26.3 Makassar Kab. Bone Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3533,
+      "page": 77,
+      "text": "2.26.4 Makassar Kab. Bulukumba Orang/Kali Rp240.000"
+    },
+    {
+      "line": 3534,
+      "page": 77,
+      "text": "2.26.5 Makassar Kab. Enrekang Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3535,
+      "page": 77,
+      "text": "2.26.6 Makassar Kab. Gowa Orang/Kali Rp175.000"
+    },
+    {
+      "line": 3536,
+      "page": 77,
+      "text": "2.26.7 Makassar Kab. Jeneponto Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3537,
+      "page": 77,
+      "text": "2.26.8 Makassar Kab. Luwu Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3538,
+      "page": 77,
+      "text": "2.26.9 Makassar Kab. Luwu Timur Orang/Kali Rp375.000"
+    },
+    {
+      "line": 3539,
+      "page": 77,
+      "text": "2.26.10 Makassar Kab. Luwu Utara Orang/Kali Rp365.000"
+    },
+    {
+      "line": 3540,
+      "page": 77,
+      "text": "2.26.11 Makassar Kab. Maros Orang/Kali Rp170.000"
+    },
+    {
+      "line": 3541,
+      "page": 77,
+      "text": "2.26.12 Makassar Kab. Pinrang Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3542,
+      "page": 77,
+      "text": "2.26.13 Makassar Kab. Sidenreng Rappang Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3543,
+      "page": 77,
+      "text": "2.26.14 Makassar Kab. Sinjai Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3544,
+      "page": 77,
+      "text": "2.26.15 Makassar Kab. Soppeng Orang/Kali Rp235.000"
+    },
+    {
+      "line": 3545,
+      "page": 77,
+      "text": "2.26.16 Makassar Kab. Takalar Orang/Kali Rp190.000"
+    },
+    {
+      "line": 3546,
+      "page": 77,
+      "text": "2.26.17 Makassar Kab. Tanatoraja Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3547,
+      "page": 77,
+      "text": "2.26.18 Makassar Kab. Toraja Utara Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3548,
+      "page": 77,
+      "text": "2.26.19 Makassar Kab. Wajo Orang/Kali Rp230.000"
+    },
+    {
+      "line": 3549,
+      "page": 77,
+      "text": "2.26.20 Makassar Kota Palopo Orang/Kali Rp350.000- 78 -"
+    },
+    {
+      "line": 3550,
+      "page": 78,
+      "text": "2. SATUAN BIAYA TRANSPORTASI DARAT DARI IBUKOTA PROVINSI KE KABUPATEN/KOTA DALAM PROVINSI"
+    },
+    {
+      "line": 3551,
+      "page": 78,
+      "text": "YANG SAMA (ONE WAY)"
+    },
+    {
+      "line": 3552,
+      "page": 78,
+      "text": "NO/IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3553,
+      "page": 78,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3554,
+      "page": 78,
+      "text": "2.26.21 Makassar Kota Pare-Pare Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3555,
+      "page": 78,
+      "text": "2.27 SULAWESI TENGAH"
+    },
+    {
+      "line": 3556,
+      "page": 78,
+      "text": "2.27.1 Palu Kab. Luwuk Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3557,
+      "page": 78,
+      "text": "2.27.2 Palu Kab. Buol Orang/Kali Rp472.000"
+    },
+    {
+      "line": 3558,
+      "page": 78,
+      "text": "2.27.3 Palu Kab. Donggala Orang/Kali Rp130.000"
+    },
+    {
+      "line": 3559,
+      "page": 78,
+      "text": "2.27.4 Palu Kab. Morowali Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3560,
+      "page": 78,
+      "text": "2.27.5 Palu Kab. Morowali Utara Orang/Kali Rp400.000"
+    },
+    {
+      "line": 3561,
+      "page": 78,
+      "text": "2.27.6 Palu Kab. Parigi Moutong Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3562,
+      "page": 78,
+      "text": "2.27.7 Palu Kab. Poso Orang/Kali Rp280.000"
+    },
+    {
+      "line": 3563,
+      "page": 78,
+      "text": "2.27.8 Palu Kab. Sigi Orang/Kali Rp219.000"
+    },
+    {
+      "line": 3564,
+      "page": 78,
+      "text": "2.27.9 Palu Kab. Tojouna-Una Orang/Kali Rp350.000"
+    },
+    {
+      "line": 3565,
+      "page": 78,
+      "text": "2.27.10 Palu Kab. Toli-Toli Orang/Kali Rp412.000"
+    },
+    {
+      "line": 3566,
+      "page": 78,
+      "text": "2.28 SULAWESI TENGGARA"
+    },
+    {
+      "line": 3567,
+      "page": 78,
+      "text": "2.28.1 Kendari Kab. Bombana Orang/Kali Rp355.000"
+    },
+    {
+      "line": 3568,
+      "page": 78,
+      "text": "2.28.2 Kendari Kab. Kolaka Orang/Kali Rp370.000"
+    },
+    {
+      "line": 3569,
+      "page": 78,
+      "text": "2.28.3 Kendari Kab. Kolaka Timur Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3570,
+      "page": 78,
+      "text": "2.28.4 Kendari Kab. Kolaka Utara Orang/Kali Rp425.000"
+    },
+    {
+      "line": 3571,
+      "page": 78,
+      "text": "2.28.5 Kendari Kab. Konawe Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3572,
+      "page": 78,
+      "text": "2.28.6 Kendari Kab. Konawe Selatan Orang/Kali Rp305.000"
+    },
+    {
+      "line": 3573,
+      "page": 78,
+      "text": "2.28.7 Kendari Kab. Konawe Utara Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3574,
+      "page": 78,
+      "text": "2.29 MALUKU UTARA"
+    },
+    {
+      "line": 3575,
+      "page": 78,
+      "text": "2.29.1 Sofifi Kab. Halmahera Barat Orang/Kali Rp850.000"
+    },
+    {
+      "line": 3576,
+      "page": 78,
+      "text": "2.29.2 Sofifi Kab. Halmahera Tengah Orang/Kali Rp1.000.000"
+    },
+    {
+      "line": 3577,
+      "page": 78,
+      "text": "2.29.3 Sofifi Kab. Halmahera Timur Orang/Kali Rp1.250.000"
+    },
+    {
+      "line": 3578,
+      "page": 78,
+      "text": "2.29.4 Sofifi Kab. Halmahera Utara Orang/Kali Rp900.000"
+    },
+    {
+      "line": 3579,
+      "page": 78,
+      "text": "2.30 P A P U A"
+    },
+    {
+      "line": 3580,
+      "page": 78,
+      "text": "2.30.1 Jayapura Kab. Jayapura Orang/Kali Rp600.000"
+    },
+    {
+      "line": 3581,
+      "page": 78,
+      "text": "2.30.2 Jayapura Kab. Keerom Orang/Kali Rp900.000"
+    },
+    {
+      "line": 3582,
+      "page": 78,
+      "text": "2.30.3 Jayapura Kab. Sarmi Orang/Kali Rp2.700.000"
+    },
+    {
+      "line": 3583,
+      "page": 78,
+      "text": "2.31 PAPUA BARAT"
+    },
+    {
+      "line": 3584,
+      "page": 78,
+      "text": "2.31.1 Manokwari Kab. Teluk Bintuni Orang/Kali Rp900.000"
+    },
+    {
+      "line": 3585,
+      "page": 78,
+      "text": "2.31.2 Manokwari Kab. Manokwari Selatan Orang/Kali Rp750.000"
+    },
+    {
+      "line": 3586,
+      "page": 78,
+      "text": "2.31.3 Manokwari Kab. Pegunungan Arfak Orang/Kali Rp2.650.000- 79 -"
+    },
+    {
+      "line": 3587,
+      "page": 79,
+      "text": "3. SATUAN BIAYA TRANSPORTASI DARI DKI JAKARTA KE KABUPATEN/KOTA SEKITAR (ONE WAY)"
+    },
+    {
+      "line": 3588,
+      "page": 79,
+      "text": "NO. IBUKOTA PROVINSI KABUPATEN/KOTA TUJUAN SATUAN BESARAN"
+    },
+    {
+      "line": 3589,
+      "page": 79,
+      "text": "(1) (2) (3) (4) (5)"
+    },
+    {
+      "line": 3590,
+      "page": 79,
+      "text": "3.1 Jakarta Kota Bekasi Orang/Kali Rp256.000"
+    },
+    {
+      "line": 3591,
+      "page": 79,
+      "text": "3.2 Jakarta Kab. Bekasi Orang/Kali Rp256.000"
+    },
+    {
+      "line": 3592,
+      "page": 79,
+      "text": "3.3 Jakarta Kab. Bogor Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3593,
+      "page": 79,
+      "text": "3.4 Jakarta Kota Bogor Orang/Kali Rp270.000"
+    },
+    {
+      "line": 3594,
+      "page": 79,
+      "text": "3.5 Jakarta Kota Depok Orang/Kali Rp248.000"
+    },
+    {
+      "line": 3595,
+      "page": 79,
+      "text": "3.6 Jakarta Kota Tangerang Orang/Kali Rp258.000"
+    },
+    {
+      "line": 3596,
+      "page": 79,
+      "text": "3.7 Jakarta Kota Tangerang Selatan Orang/Kali Rp258.000"
+    },
+    {
+      "line": 3597,
+      "page": 79,
+      "text": "3.8 Jakarta Kab. Tangerang Orang/Kali Rp279.000"
+    },
+    {
+      "line": 3598,
+      "page": 79,
+      "text": "3.9 Jakarta Kepulauan Seribu Orang/Kali Rp386.000"
+    },
+    {
+      "line": 3599,
+      "page": 79,
+      "text": "4. SATUAN BIAYA TRANSPOR KEGIATAN DALAM KABUPATEN/KOTA PERGI PULANG (PP)"
+    },
+    {
+      "line": 3600,
+      "page": 79,
+      "text": "URAIAN SATUAN BESARAN"
+    },
+    {
+      "line": 3601,
+      "page": 79,
+      "text": "(1) (2) (3)"
+    },
+    {
+      "line": 3602,
+      "page": 79,
+      "text": "Satuan Biaya Transpor Kegiatan Dalam Kabupaten/Kota Pergi Pulang (PP) Orang/Kali Rp170.000- 80 -"
+    },
+    {
+      "line": 3603,
+      "page": 80,
+      "text": "5. SATUAN BIAYA TRANSPORTASI DARI DAN/ATAU KE TERMINAL BUS/STASIUN/BANDARA/PELABUHAN"
+    },
+    {
+      "line": 3604,
+      "page": 80,
+      "text": "DALAM RANGKA PERJALANAN DINAS DALAM NEGERI"
+    },
+    {
+      "line": 3605,
+      "page": 80,
+      "text": "NO. PROVINSI SATUAN BESARAN"
+    },
+    {
+      "line": 3606,
+      "page": 80,
+      "text": "(1) (2) (3) (4)"
+    },
+    {
+      "line": 3607,
+      "page": 80,
+      "text": "5.1 ACEH Orang/Kali Rp123.000"
+    },
+    {
+      "line": 3608,
+      "page": 80,
+      "text": "5.2 SUMATRA UTARA Orang/Kali Rp278.000"
+    },
+    {
+      "line": 3609,
+      "page": 80,
+      "text": "5.3 R I A U Orang/Kali Rp99.000"
+    },
+    {
+      "line": 3610,
+      "page": 80,
+      "text": "5.4 KEPULAUAN RIAU Orang/Kali Rp159.000"
+    },
+    {
+      "line": 3611,
+      "page": 80,
+      "text": "5.5 J A M B I Orang/Kali Rp133.000"
+    },
+    {
+      "line": 3612,
+      "page": 80,
+      "text": "5.6 SUMATRA BARAT Orang/Kali Rp171.000"
+    },
+    {
+      "line": 3613,
+      "page": 80,
+      "text": "5.7 SUMATRA SELATAN Orang/Kali Rp162.000"
+    },
+    {
+      "line": 3614,
+      "page": 80,
+      "text": "5.8 LAMPUNG Orang/Kali Rp162.000"
+    },
+    {
+      "line": 3615,
+      "page": 80,
+      "text": "5.9 BENGKULU Orang/Kali Rp106.000"
+    },
+    {
+      "line": 3616,
+      "page": 80,
+      "text": "5.10 BANGKA BELITUNG Orang/Kali Rp94.000"
+    },
+    {
+      "line": 3617,
+      "page": 80,
+      "text": "5.11 B A N T E N Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3618,
+      "page": 80,
+      "text": "5.12 JAWA BARAT Orang/Kali Rp180.000"
+    },
+    {
+      "line": 3619,
+      "page": 80,
+      "text": "5.13 D.K.I. JAKARTA Orang/Kali Rp250.000"
+    },
+    {
+      "line": 3620,
+      "page": 80,
+      "text": "5.14 JAWA TENGAH Orang/Kali Rp105.000"
+    },
+    {
+      "line": 3621,
+      "page": 80,
+      "text": "5.15 D.I. YOGYAKARTA Orang/Kali Rp258.000"
+    },
+    {
+      "line": 3622,
+      "page": 80,
+      "text": "5.16 JAWA TIMUR Orang/Kali Rp225.000"
+    },
+    {
+      "line": 3623,
+      "page": 80,
+      "text": "5.17 B A L I Orang/Kali Rp219.000"
+    },
+    {
+      "line": 3624,
+      "page": 80,
+      "text": "5.18 NUSA TENGGARA BARAT Orang/Kali Rp224.000"
+    },
+    {
+      "line": 3625,
+      "page": 80,
+      "text": "5.19 NUSA TENGGARA TIMUR Orang/Kali Rp105.000"
+    },
+    {
+      "line": 3626,
+      "page": 80,
+      "text": "5.20 KALIMANTAN BARAT Orang/Kali Rp165.000"
+    },
+    {
+      "line": 3627,
+      "page": 80,
+      "text": "5.21 KALIMANTAN TENGAH Orang/Kali Rp130.000"
+    },
+    {
+      "line": 3628,
+      "page": 80,
+      "text": "5.22 KALIMANTAN SELATAN Orang/Kali Rp174.000"
+    },
+    {
+      "line": 3629,
+      "page": 80,
+      "text": "5.23 KALIMANTAN TIMUR Orang/Kali Rp300.000"
+    },
+    {
+      "line": 3630,
+      "page": 80,
+      "text": "5.24 KALIMANTAN UTARA Orang/Kali Rp211.000"
+    },
+    {
+      "line": 3631,
+      "page": 80,
+      "text": "5.25 SULAWESI UTARA Orang/Kali Rp134.000"
+    },
+    {
+      "line": 3632,
+      "page": 80,
+      "text": "5.26 GORONTALO Orang/Kali Rp256.000"
+    },
+    {
+      "line": 3633,
+      "page": 80,
+      "text": "5.27 SULAWESI BARAT Orang/Kali Rp283.000"
+    },
+    {
+      "line": 3634,
+      "page": 80,
+      "text": "5.28 SULAWESI SELATAN Orang/Kali Rp181.000"
+    },
+    {
+      "line": 3635,
+      "page": 80,
+      "text": "5.29 SULAWESI TENGAH Orang/Kali Rp149.000"
+    },
+    {
+      "line": 3636,
+      "page": 80,
+      "text": "5.30 SULAWESI TENGGARA Orang/Kali Rp154.000"
+    },
+    {
+      "line": 3637,
+      "page": 80,
+      "text": "5.31 MALUKU Orang/Kali Rp279.000"
+    },
+    {
+      "line": 3638,
+      "page": 80,
+      "text": "5.32 MALUKU UTARA Orang/Kali Rp208.000"
+    },
+    {
+      "line": 3639,
+      "page": 80,
+      "text": "5.33 P A P U A Orang/Kali Rp462.000"
+    },
+    {
+      "line": 3640,
+      "page": 80,
+      "text": "5.34 PAPUA BARAT Orang/Kali Rp228.000- 81 -"
+    },
+    {
+      "line": 3641,
+      "page": 81,
+      "text": "6. SATUAN BIAYA TIKET PESAWAT PERJALANAN DINAS DALAM NEGERI PERGI PULANG (PP)"
+    },
+    {
+      "line": 3642,
+      "page": 81,
+      "text": "NO."
+    },
+    {
+      "line": 3643,
+      "page": 81,
+      "text": "KOTA SATUAN BIAYA TIKET"
+    },
+    {
+      "line": 3644,
+      "page": 81,
+      "text": "ASAL TUJUAN BISNIS EKONOMI"
+    },
+    {
+      "line": 3645,
+      "page": 81,
+      "text": "(1) (2) (3) (4) (5)"
+    },
+    {
+      "line": 3646,
+      "page": 81,
+      "text": "6.1 JAKARTA AMBON Rp13.285.000 Rp7.081.000"
+    },
+    {
+      "line": 3647,
+      "page": 81,
+      "text": "6.2 JAKARTA BALIKPAPAN Rp7.412.000 Rp3.797.000"
+    },
+    {
+      "line": 3648,
+      "page": 81,
+      "text": "6.3 JAKARTA BANDA ACEH Rp7.519.000 Rp4.807.000"
+    },
+    {
+      "line": 3649,
+      "page": 81,
+      "text": "6.4 JAKARTA BANDAR LAMPUNG Rp2.407.000 Rp1.583.000"
+    },
+    {
+      "line": 3650,
+      "page": 81,
+      "text": "6.5 JAKARTA BANJARMASIN Rp5.252.000 Rp3.205.000"
+    },
+    {
+      "line": 3651,
+      "page": 81,
+      "text": "6.6 JAKARTA BATAM Rp4.867.000 Rp3.091.000"
+    },
+    {
+      "line": 3652,
+      "page": 81,
+      "text": "6.7 JAKARTA BENGKULU Rp4.364.000 Rp2.770.000"
+    },
+    {
+      "line": 3653,
+      "page": 81,
+      "text": "6.8 JAKARTA BIAK Rp14.065.000 Rp8.046.000"
+    },
+    {
+      "line": 3654,
+      "page": 81,
+      "text": "6.9 JAKARTA DENPASAR Rp5.305.000 Rp3.262.000"
+    },
+    {
+      "line": 3655,
+      "page": 81,
+      "text": "6.10 JAKARTA GORONTALO Rp7.231.000 Rp5.162.000"
+    },
+    {
+      "line": 3656,
+      "page": 81,
+      "text": "6.11 JAKARTA JAMBI Rp4.065.000 Rp2.584.000"
+    },
+    {
+      "line": 3657,
+      "page": 81,
+      "text": "6.12 JAKARTA JAYAPURA Rp14.568.000 Rp8.767.000"
+    },
+    {
+      "line": 3658,
+      "page": 81,
+      "text": "6.13 JAKARTA YOGYAKARTA Rp4.107.000 Rp2.268.000"
+    },
+    {
+      "line": 3659,
+      "page": 81,
+      "text": "6.14 JAKARTA KENDARI Rp7.658.000 Rp4.265.000"
+    },
+    {
+      "line": 3660,
+      "page": 81,
+      "text": "6.15 JAKARTA KUPANG Rp9.413.000 Rp5.081.000"
+    },
+    {
+      "line": 3661,
+      "page": 81,
+      "text": "6.16 JAKARTA MAKASSAR Rp7.444.000 Rp3.829.000"
+    },
+    {
+      "line": 3662,
+      "page": 81,
+      "text": "6.17 JAKARTA MALANG Rp4.599.000 Rp2.695.000"
+    },
+    {
+      "line": 3663,
+      "page": 81,
+      "text": "6.18 JAKARTA MAMUJU Rp7.295.000 Rp5.208.000"
+    },
+    {
+      "line": 3664,
+      "page": 81,
+      "text": "6.19 JAKARTA MANADO Rp10.824.000 Rp5.460.000"
+    },
+    {
+      "line": 3665,
+      "page": 81,
+      "text": "6.20 JAKARTA MANOKWARI Rp16.226.000 Rp10.824.000"
+    },
+    {
+      "line": 3666,
+      "page": 81,
+      "text": "6.21 JAKARTA MATARAM Rp5.316.000 Rp3.230.000"
+    },
+    {
+      "line": 3667,
+      "page": 81,
+      "text": "6.22 JAKARTA MEDAN Rp7.252.000 Rp4.054.000"
+    },
+    {
+      "line": 3668,
+      "page": 81,
+      "text": "6.23 JAKARTA PADANG Rp5.530.000 Rp3.159.000"
+    },
+    {
+      "line": 3669,
+      "page": 81,
+      "text": "6.24 JAKARTA PALANGKARAYA Rp4.984.000 Rp2.984.000"
+    },
+    {
+      "line": 3670,
+      "page": 81,
+      "text": "6.25 JAKARTA PALEMBANG Rp3.861.000 Rp2.268.000"
+    },
+    {
+      "line": 3671,
+      "page": 81,
+      "text": "6.26 JAKARTA PALU Rp9.348.000 Rp5.113.000"
+    },
+    {
+      "line": 3672,
+      "page": 81,
+      "text": "6.27 JAKARTA PANGKAL PINANG Rp3.412.000 Rp2.139.000"
+    },
+    {
+      "line": 3673,
+      "page": 81,
+      "text": "6.28 JAKARTA PEKANBARU Rp5.583.000 Rp3.016.000"
+    },
+    {
+      "line": 3674,
+      "page": 81,
+      "text": "6.29 JAKARTA PONTIANAK Rp4.353.000 Rp2.781.000"
+    },
+    {
+      "line": 3675,
+      "page": 81,
+      "text": "6.30 JAKARTA SEMARANG Rp3.861.000 Rp2.182.000"
+    },
+    {
+      "line": 3676,
+      "page": 81,
+      "text": "6.31 JAKARTA SOLO Rp3.861.000 Rp2.342.000"
+    },
+    {
+      "line": 3677,
+      "page": 81,
+      "text": "6.32 JAKARTA SURABAYA Rp5.466.000 Rp2.674.000"
+    },
+    {
+      "line": 3678,
+      "page": 81,
+      "text": "6.33 JAKARTA TERNATE Rp10.001.000 Rp6.664.000"
+    },
+    {
+      "line": 3679,
+      "page": 81,
+      "text": "6.34 JAKARTA TIMIKA Rp13.830.000 Rp7.902.000"
+    },
+    {
+      "line": 3680,
+      "page": 81,
+      "text": "6.35 JAKARTA TANJUNG SELOR Rp7.424.000 Rp4.341.000"
+    }
+  ]
+}

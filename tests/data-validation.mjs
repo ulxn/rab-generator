@@ -5,7 +5,7 @@ import '../public/assets/validate-data.js';
 for (const year of [2026,2027]) {
   const data = JSON.parse(fs.readFileSync(`data/sbm-${year}.json`,'utf8'));
   assert.equal(RabData.validate(data,year),data);
-  assert.equal(data.routes.length,398);
+  assert.equal(data.routes.length,year === 2027 ? 522 : 398);
   assert.equal(Object.keys(data.sbm.daily).length,38);
   assert.equal(Object.keys(data.sbm.hotel).length,38);
   assert.equal(Object.keys(data.sbm.flights).length,35);
@@ -25,3 +25,17 @@ for (const year of [2026,2027]) {
 const source=JSON.parse(fs.readFileSync('data/source-2027.json','utf8'));
 assert.equal(createHash('sha256').update(fs.readFileSync('data/sbm-2027.json')).digest('hex'),source.datasetSha256);
 console.log('PASS: both annual datasets, reference digest, missing/negative/nonfinite rates, duplicate/prototype IDs and cross-year responses');
+const active=JSON.parse(fs.readFileSync('data/sbm-2027.json','utf8'));
+for(const change of [
+ d=>{delete d.routes.find(r=>r.id==='timika').options.airportTransfer;},
+ d=>{d.routes.find(r=>r.id==='timika').options.airportTransfer=null;},
+ d=>{d.routes[0].options.airportTransfer='missing';},
+ d=>{d.routes[0].options.viaAvailable=true;},
+ d=>{d.routes[0].options.localOnly=true;},
+ d=>{d.routes[0].options.adminCode='__proto__';},
+ d=>{d.routes[0].options.unexpected='x';},
+ d=>{d.routes.find(r=>r.options?.viaAvailable).groundRate=NaN;},
+ d=>{d.routes.find(r=>r.options?.viaAvailable).capital='';},
+ d=>{d.routes.find(r=>r.type==='air_ground').gateway='AMBON';}
+]) {const copy=structuredClone(active);change(copy);assert.throws(()=>RabData.validate(copy,2027));}
+console.log('PASS: explicit missing-only transfer state, via prerequisites, applicability scope, invalid options and disconnected segments rejected');

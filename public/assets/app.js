@@ -31,7 +31,11 @@ const money = n => 'Rp' + Math.round(n).toLocaleString('id-ID');
 const title = s => s ? s.split(' ').map(word => ['DI','DKI'].includes(word) ? word : word[0] + word.slice(1).toLowerCase()).join(' ') : '';
 const cleanCity = s => title(s).replace(/^(Kab\.|Kota)\s+/i, '');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const routeVia = route => route?.type === 'air_ground' ? title(route.capital) : '';
+const usesManualVia = route => route?.options?.viaAvailable === true && route.id === state.destination && $('manual-via').checked;
+const routeVia = route => route?.type === 'air_ground' || usesManualVia(route) ? title(route.capital) : '';
+const needsManual = route => ['manual_direct','manual_ground'].includes(route?.type) || route?.options?.airportTransfer === 'missing';
+const manualScope = route => route ? `${route.id}:${usesManualVia(route) ? 'hub' : route.options?.airportTransfer === 'missing' ? 'airport' : 'direct'}` : '';
+const summaryMode = route => usesManualVia(route) ? 'transportasi manual + segmen darat SBM' : modeLabel(route.type);
 const modeLabel = type => ({
   direct_air:'penerbangan langsung', manual_direct:'perjalanan langsung dari Jakarta',
   air_ground:'pesawat + transportasi darat', manual_ground:'perjalanan langsung dari Jakarta',
@@ -99,6 +103,7 @@ function selectDestination(id) {
   if (!route) return;
   $('hub-rate').value = '';
   $('hub-rate').dataset.accepted = '';
+  $('manual-via').checked = false;
   state.destination = id;
   state.touched = true;
   search.value = route.label;
@@ -139,7 +144,7 @@ function renderTransportSettings() {
   const visible = {
     jakarta:['direct_air','air_ground'].includes(route?.type),
     destination:route?.type === 'direct_air',
-    ground:['air_ground','direct_ground'].includes(route?.type)
+    ground:['air_ground','direct_ground'].includes(route?.type) || usesManualVia(route)
   };
   $('transport-settings').hidden = !Object.values(visible).some(Boolean);
   for (const key of Object.keys(visible)) {
@@ -153,25 +158,30 @@ function renderComponents() {
   renderTransportSettings();
   const route = selectedRoute();
   const list = $('component-list');
+  $('manual-via-wrap').hidden = !route?.options?.viaAvailable;
+  $('manual-via-label').textContent = route?.capital ? `Gunakan perjalanan via ${title(route.capital)} yang memang ditempuh` : '';
   if (!route) { list.innerHTML = '<li>Pilih tujuan untuk melihat komponen.</li>'; $('hub-rate-wrap').hidden = true; return; }
+  if (route.options?.localOnly) { list.innerHTML = '<li>Perjalanan dalam wilayah Jakarta: konsultasikan komponen kepada Pengelola Keuangan. Tarif luar kota tidak diterapkan.</li>'; $('hub-rate-wrap').hidden = true; return; }
   const items = [];
   if (['direct_air','air_ground'].includes(route.type)) {
     items.push({text:'Tiket pesawat PP', key:'flight'});
     items.push({text:`Transportasi bandara Jakarta ${frequencyLabel('jakarta')}`, key:'airport'});
   } else if (['manual_direct','manual_ground'].includes(route.type)) {
-    items.push({text:`Transport Jakarta ke ${cleanCity(route.label)} PP`, key:'manual'});
+    items.push({text:`Transport Jakarta ke ${usesManualVia(route) ? title(route.capital) : cleanCity(route.label)} PP`, key:'manual'});
   }
   if (route.type === 'direct_air') items.push({text:`Transportasi bandara ${cleanCity(route.label)} ${frequencyLabel('destination')}`, key:'airport'});
-  if (['air_ground','direct_ground'].includes(route.type)) {
+  if (['air_ground','direct_ground'].includes(route.type) || usesManualVia(route)) {
     items.push({text:`Transportasi darat ${cleanCity(route.label)} ${frequencyLabel('ground')} (via ${title(route.capital)})`, key:route.type === 'direct_ground' ? 'nearby' : 'ground'});
   }
   items.push({text:'Penginapan', key:'hotel'}, {text:'Uang harian', key:'daily'});
   RabComponentInfo.render(items);
-  $('hub-rate-wrap').hidden = !['manual_direct','manual_ground'].includes(route.type);
-  $('hub-rate-label').textContent = `Biaya transport Jakarta ke ${cleanCity(route.label)} tidak tersedia di SBM, silakan hubungi Pengelola Keuangan di Unit Kerja Anda`;
+  $('hub-rate-wrap').hidden = !needsManual(route);
+  const segment = route.options?.airportTransfer === 'missing' ? `transfer bandara di ${cleanCity(route.label)}` : `transport Jakarta ke ${usesManualVia(route) ? title(route.capital) : cleanCity(route.label)}`;
+  $('hub-rate-label').textContent = `Biaya ${segment} tidak tersedia di SBM, silakan hubungi Pengelola Keuangan di Unit Kerja Anda`;
+  $('hub-rate-unit').textContent = `Tarif manual ${segment} per orang per satu arah/kali (rupiah)`;
 }
 function renderAdvancedAvailability(route, daysValid, count) {
-  const ready = Boolean(route && daysValid && count > 0 && count <= 100);
+  const ready = Boolean(route && !route.options?.localOnly && daysValid && count > 0 && count <= 100);
   const showRoomsIII = ready && state.counts.III >= 2;
   const showRoomsIV = ready && state.counts.IV >= 2;
   $('room-settings').hidden = !(showRoomsIII || showRoomsIV);
@@ -182,7 +192,7 @@ function renderAdvancedAvailability(route, daysValid, count) {
   $('eighty-wrap').hidden = !ready;
   renderTransportSettings();
   $('transport-settings').hidden = !ready || $('transport-settings').hidden;
-  $('hub-rate-wrap').hidden = !ready || !['manual_direct','manual_ground'].includes(route?.type);
+  $('hub-rate-wrap').hidden = !ready || !needsManual(route);
   const advanced = $('advanced-settings');
   advanced.hidden = !ready;
   if (!ready) advanced.open = false;
@@ -331,6 +341,7 @@ function recalc() {
     markValidity($('room-shared-' + grade), invalid);
     if (invalid && state.touched) problems.push(`Jumlah sekamar berdua ${gradeNames[grade]} harus genap.`);
   }
+  if (route?.options?.localOnly) problems.push('Tujuan dalam wilayah Jakarta tidak dihitung dengan tarif luar kota. Konsultasikan jenis perjalanan dan komponen yang berlaku kepada Pengelola Keuangan di Unit Kerja Anda; ekspor belum tersedia untuk kondisi ini.');
   if (route && (!SBM.daily[route.province] || !Array.isArray(SBM.hotel[route.province]) || SBM.hotel[route.province].length < 4)) {
     problems.push('Tarif SBM untuk tujuan ini belum lengkap.');
   }
@@ -338,10 +349,10 @@ function recalc() {
   $('warning').textContent = [...problems, inputFeedback].filter(Boolean).join(' ');
   $('count-pill').textContent = `${count} peserta`;
   $('route').innerHTML = route ? `${esc(routeName(route))}${routeVia(route) ? ` <br class="mobile-break"><span class="route-via">(via ${esc(routeVia(route))})</span>` : ''}` : 'Tujuan belum dipilih';
-  $('summary').textContent = route && daysValid ? `${days} hari ${nights} malam. ${modeLabel(route.type)}` : 'Isi rencana perjalanan untuk mulai.';
+  $('summary').textContent = route && daysValid ? `${days} hari ${nights} malam. ${summaryMode(route)}` : 'Isi rencana perjalanan untuk mulai.';
   if (!route || !daysValid || !countsValid || !count || count > 100 || problems.length) {
     $('lines').innerHTML = '<div class="empty">Isi tujuan, durasi, dan peserta untuk menyusun RAB.</div>';
-    $('grand').textContent = 'Rp0';
+    $('grand').textContent = route?.options?.localOnly ? 'Belum dihitung' : 'Rp0';
     $('conclusion').hidden = true;
     state.rows = [];
     setActionsReady(false);
@@ -350,6 +361,7 @@ function recalc() {
 
   const rows = [];
   function add(category, name, volume, units, rate, meta = '', rateLabel = '/ satuan') {
+    if (!Number.isSafeInteger(rate) || rate <= 0 || rate > 999999999 || !Number.isSafeInteger(volume) || volume <= 0 || !Number.isSafeInteger(volume * rate)) { missing(category, name, units); return; }
     rows.push({category, title:name, n:volume, units, rate, total:Math.round(volume * rate), meta, rateLabel, missing:false});
   }
   function missing(category, name, units) {
@@ -360,14 +372,20 @@ function recalc() {
     add('Transportasi', `Transportasi bandara Jakarta ${frequencyLabel('jakarta')}`, count * state.frequencies.jakarta, `${count} orang × ${state.frequencies.jakarta} kali`, SBM.transport['DKI JAKARTA']);
   } else if (['manual_direct','manual_ground'].includes(route.type)) {
     const rawRate = $('hub-rate').value, rate = Number(rawRate);
-    const name = `Transport Jakarta–${cleanCity(route.label)} PP`;
+    const name = `Transport Jakarta–${usesManualVia(route) ? title(route.capital) : cleanCity(route.label)} PP (tarif manual)`;
     if (/^\d+$/.test(rawRate) && Number.isSafeInteger(rate) && rate > 0 && rate <= 999999999) add('Transportasi', name, count * 2, `${count} orang × 2 perjalanan (PP)`, rate, '', '/ satuan');
     else missing('Transportasi', name, `${count} orang`);
   }
   if (route.type === 'direct_air') {
-    add('Transportasi', `Transportasi bandara ${cleanCity(route.label)} ${frequencyLabel('destination')}`, count * state.frequencies.destination, `${count} orang × ${state.frequencies.destination} kali`, SBM.transport[route.province]);
+    const name = `Transportasi bandara ${cleanCity(route.label)} ${frequencyLabel('destination')}`;
+    const units = `${count} orang × ${state.frequencies.destination} kali`;
+    if (route.options?.airportTransfer === 'missing') {
+      const raw = $('hub-rate').value;
+      if (/^\d+$/.test(raw)) add('Transportasi', `${name} (tarif manual)`, count * state.frequencies.destination, units, Number(raw));
+      else missing('Transportasi', name, units);
+    } else add('Transportasi', name, count * state.frequencies.destination, units, SBM.transport[route.province]);
   }
-  if (['air_ground','direct_ground'].includes(route.type)) {
+  if (['air_ground','direct_ground'].includes(route.type) || usesManualVia(route)) {
     add('Transportasi', `Transportasi darat ${cleanCity(route.label)} via ${title(route.capital)} ${frequencyLabel('ground')}`, count * state.frequencies.ground, `${count} orang × ${state.frequencies.ground} kali`, route.groundRate);
   }
   for (const grade of grades) {
@@ -388,8 +406,8 @@ function recalc() {
     previous = row.category;
     return `${heading}<div class="line"><div><div class="line-title">${esc(row.title)}</div><div class="line-note">${esc(row.units)}${row.meta ? `, ${esc(row.meta)}` : ''}</div></div><div class="line-right"><div class="line-total">${row.missing ? 'Belum dihitung' : money(row.total)}</div><div class="rate-fixed">${row.missing ? 'Tarif belum tersedia di SBM, periksa Pengaturan lanjutan' : money(row.rate) + ' ' + esc(row.rateLabel)}</div></div></div>`;
   }).join('');
-  const incomplete = rows.some(row => row.missing);
   const sum = rows.reduce((total, row) => total + row.total, 0);
+  const incomplete = rows.some(row => row.missing) || !Number.isSafeInteger(sum);
   $('grand').textContent = incomplete ? 'Belum lengkap' : money(sum);
   const participantParts = grades.filter(grade => state.counts[grade]).map(grade => `${gradeNames[grade]} ${state.counts[grade]} orang`);
   const roomParts = ['III','IV'].filter(grade => state.shared[grade] > 0 && nights).map(grade =>
@@ -402,7 +420,7 @@ function recalc() {
     ...(roomParts.length ? [roomParts.join('; ')] : []),
     `Komponen: ${selectedComponents}; uang harian ${pct}%`,
     ...rows.filter(row => row.category === 'Transportasi' && !row.title.startsWith('Tiket')).map(row => row.title),
-    incomplete ? 'Biaya transportasi belum tersedia; hubungi Pengelola Keuangan di Unit Kerja Anda.' : `Total RAB: ${money(sum)}`
+    incomplete ? 'Komponen belum lengkap; tarif belum tersedia atau nilai tidak valid. Silakan hubungi Pengelola Keuangan di Unit Kerja Anda.' : `Total RAB: ${money(sum)}`
   ];
   $('conclusion-text').innerHTML = recap.map(item => `<li>${esc(item)}</li>`).join('');
   $('conclusion').hidden = false;
@@ -462,7 +480,7 @@ for (const key of ['jakarta','destination','ground']) {
 function snapshot() {
   return {
     destination:state.destination, counts:{...state.counts}, shared:{...state.shared}, frequencies:{...state.frequencies},
-    days:$('days').value, rate:$('hub-rate').value, eighty:$('eighty').checked,
+    days:$('days').value, rate:$('hub-rate').value, rateScope:manualScope(selectedRoute()), manualVia:usesManualVia(selectedRoute()), eighty:$('eighty').checked,
     advancedOpen:$('advanced-settings').open,
     showII:!$('group-II').hidden, showI:!$('group-I').hidden, showRoomIV:!$('room-group-IV').hidden,
     touched:state.touched
@@ -492,7 +510,8 @@ function readDraft() {
       destination, counts:Object.fromEntries(grades.map(g => [g,d.counts[g]])),
       shared:{III:d.shared.III,IV:d.shared.IV},
       frequencies:{jakarta:d.frequencies.jakarta,destination:d.frequencies.destination,ground:d.frequencies.ground},
-      days:d.days, rate:destination ? d.rate : '', eighty:d.eighty === true,
+      days:d.days, rate:destination && (d.rateScope === `${destination}:${d.manualVia === true && routeById[destination].options?.viaAvailable ? 'hub' : routeById[destination].options?.airportTransfer === 'missing' ? 'airport' : 'direct'}` || (d.rateScope === undefined && d.manualVia !== true && ['manual_direct','manual_ground'].includes(routeById[destination].type))) ? d.rate : '',
+      manualVia:destination && routeById[destination].options?.viaAvailable === true && d.manualVia === true, eighty:d.eighty === true,
       advancedOpen:d.advancedOpen === true, showII:d.showII === true || d.counts.II > 0,
       showI:d.showI === true || d.counts.I > 0, showRoomIV:d.showRoomIV === true || d.shared.IV > 0,
       touched:true
@@ -500,6 +519,11 @@ function readDraft() {
   } catch { return null; }
 }
 $('advanced-settings').addEventListener('toggle', saveDraft);
+$('manual-via').addEventListener('change', () => {
+  if (!selectedRoute()?.options?.viaAvailable) $('manual-via').checked = false;
+  $('hub-rate').value = ''; $('hub-rate').dataset.accepted = '';
+  renderComponents(); renderDestinationList(); recalc();
+});
 function restore(saved) {
   state.destination = saved.destination;
   state.counts = {...saved.counts};
@@ -509,6 +533,7 @@ function restore(saved) {
   search.value = selectedRoute()?.label || '';
   $('days').value = saved.days;
   $('days').dataset.accepted = saved.days;
+  $('manual-via').checked = saved.manualVia === true && selectedRoute()?.options?.viaAvailable === true;
   $('hub-rate').value = saved.rate;
   $('hub-rate').dataset.accepted = saved.rate;
   syncNights();

@@ -1,7 +1,7 @@
 {
   "name": "rab-generator",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
   "engines": {
     "node": "^22.23.4 || ^24.22.1 || ^26.12.1"
@@ -17,7 +17,7 @@
     "build": "npm run verify && npm run security:audit",
     "predeploy": "npm run build",
     "deploy": "wrangler pages deploy public --project-name=rab-generator --branch=main",
-    "test": "node tests/test.mjs && node tests/api-security.mjs && node tests/site-quality.mjs && node tests/ui-logic.mjs && node tests/site-ui.mjs && node tests/runtime-security.mjs && node tests/data-validation.mjs && node tests/database.mjs",
+    "test": "node tests/test.mjs && node tests/api-security.mjs && node tests/site-quality.mjs && node tests/ui-logic.mjs && node tests/site-ui.mjs && node tests/runtime-security.mjs && node tests/data-validation.mjs && node tests/database.mjs && node tests/regulatory.mjs && node tests/coverage.mjs",
     "security:node": "node scripts/check-node.mjs",
     "security:dependencies": "node scripts/check-dependencies.mjs",
     "security:check": "npm run security:node && npm run security:dependencies && node scripts/security-check.mjs",

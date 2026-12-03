@@ -34,7 +34,7 @@ export async function onRequest(context) {
   const cacheable = !inactiveSbm && context.request.method === 'GET' && /^\/api\/(years|sbm\/20\d{2})\/?$/.test(url.pathname);
   const cache = globalThis.caches?.default;
   const cacheUrl = new URL(url.origin + url.pathname);
-  cacheUrl.search = '?release=2.0.0-sbm2027';
+  cacheUrl.search = '?release=2.1.0-sbm2027';
   const cacheKey = new Request(cacheUrl, { method: 'GET' });
   if (cacheable && cache) {
     try {

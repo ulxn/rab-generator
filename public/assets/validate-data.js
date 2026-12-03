@@ -19,7 +19,7 @@ globalThis.RabData = (() => {
         }
       }
     }
-    const ids = new Set();
+    const ids = new Set(), regions = new Set();
     for (const route of data.routes) {
       if (!record(route) || !/^[a-zA-Z0-9_-]{1,64}$/.test(route.id) || ids.has(route.id) ||
           ['__proto__','constructor','prototype'].includes(route.id) || !types.includes(route.type) ||
@@ -32,8 +32,18 @@ globalThis.RabData = (() => {
           (!text(route.gateway) || !Object.hasOwn(data.sbm.flights, route.gateway) || !Object.hasOwn(data.sbm.transport,'DKI JAKARTA'))) {
         throw Error('Tarif penerbangan tidak lengkap.');
       }
-      if (route.type === 'direct_air' && !Object.hasOwn(data.sbm.transport,route.province)) throw Error('Tarif bandara tidak lengkap.');
+      if (route.type === 'direct_air' && !Object.hasOwn(data.sbm.transport,route.province) && route.options?.airportTransfer !== 'missing') throw Error('Tarif bandara tidak lengkap.');
       if (['air_ground','direct_ground'].includes(route.type) && (!rate(route.groundRate) || !text(route.capital))) throw Error('Tarif darat tidak lengkap.');
+      const o = route.options;
+      if (o !== undefined && (!record(o) || Object.keys(o).some(k => !['adminCode','airportTransfer','viaAvailable','localOnly'].includes(k)) ||
+          (o.adminCode !== undefined && (typeof o.adminCode !== 'string' || !/^[0-9]{4}$/.test(o.adminCode) || regions.has(o.adminCode))) ||
+          (o.airportTransfer !== undefined && (o.airportTransfer !== 'missing' || route.type !== 'direct_air' || Object.hasOwn(data.sbm.transport,route.province))) ||
+          (o.viaAvailable !== undefined && (o.viaAvailable !== true || route.type !== 'manual_ground' || !rate(route.groundRate) || !text(route.capital))) ||
+          (o.localOnly !== undefined && (o.localOnly !== true || route.type !== 'manual_direct' || route.province !== 'DKI JAKARTA' || !/^317[1-5]$/.test(o.adminCode))))) throw Error('Status komponen tidak valid.');
+      if (route.groundRate !== undefined && !rate(route.groundRate)) throw Error('Tarif darat tidak valid.');
+      if (route.type === 'air_ground' && route.gateway.replaceAll(' ','').toUpperCase() !== route.capital.replaceAll(' ','').toUpperCase()) throw Error('Segmen rute tidak berkesinambungan.');
+      if (o?.adminCode) regions.add(o.adminCode);
+      if (/^317[1-5]$/.test(o?.adminCode) && !o.localOnly) throw Error('Kelayakan luar kota belum ditentukan.');
       ids.add(route.id);
     }
     return data;

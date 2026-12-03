@@ -1,3 +1,3 @@
-RAB Generator v2.0.0.
+RAB Generator v2.1.0.
 
 https://rab-generator.pages.dev/

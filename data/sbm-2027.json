@@ -457,11 +457,16 @@
     {
       "type": "direct_air",
       "label": "Ambon",
-      "aliases": [],
+      "aliases": [
+        "Kota Ambon"
+      ],
       "province": "MALUKU",
       "gateway": "AMBON",
       "routeLabel": "Jakarta → Ambon",
-      "id": "r1"
+      "id": "r1",
+      "options": {
+        "adminCode": "8171"
+      }
     },
     {
       "type": "direct_air",
@@ -472,52 +477,80 @@
       "province": "KALIMANTAN TIMUR",
       "gateway": "BALIKPAPAN",
       "routeLabel": "Jakarta → Balikpapan",
-      "id": "r2"
+      "id": "r2",
+      "options": {
+        "adminCode": "6471"
+      }
     },
     {
       "type": "direct_air",
       "label": "Banda Aceh",
-      "aliases": [],
+      "aliases": [
+        "Kota Banda Aceh"
+      ],
       "province": "ACEH",
       "gateway": "BANDA ACEH",
       "routeLabel": "Jakarta → Banda Aceh",
-      "id": "r3"
+      "id": "r3",
+      "options": {
+        "adminCode": "1171"
+      }
     },
     {
       "type": "direct_air",
       "label": "Bandar Lampung",
-      "aliases": [],
+      "aliases": [
+        "Kota Bandar Lampung"
+      ],
       "province": "LAMPUNG",
       "gateway": "BANDAR LAMPUNG",
       "routeLabel": "Jakarta → Bandar Lampung",
-      "id": "r4"
+      "id": "r4",
+      "options": {
+        "adminCode": "1871"
+      }
     },
     {
       "type": "direct_air",
       "label": "Banjarmasin",
-      "aliases": [],
+      "aliases": [
+        "Kota Banjarmasin"
+      ],
       "province": "KALIMANTAN SELATAN",
       "gateway": "BANJARMASIN",
       "routeLabel": "Jakarta → Banjarmasin",
-      "id": "r5"
+      "id": "r5",
+      "options": {
+        "adminCode": "6371"
+      }
     },
     {
       "type": "direct_air",
       "label": "Batam",
-      "aliases": [],
+      "aliases": [
+        "Kota B A T A M"
+      ],
       "province": "KEPULAUAN RIAU",
       "gateway": "BATAM",
       "routeLabel": "Jakarta → Batam",
-      "id": "r6"
+      "id": "r6",
+      "options": {
+        "adminCode": "2171"
+      }
     },
     {
       "type": "direct_air",
       "label": "Bengkulu",
-      "aliases": [],
+      "aliases": [
+        "Kota Bengkulu"
+      ],
       "province": "BENGKULU",
       "gateway": "BENGKULU",
       "routeLabel": "Jakarta → Bengkulu",
-      "id": "r7"
+      "id": "r7",
+      "options": {
+        "adminCode": "1771"
+      }
     },
     {
       "type": "direct_air",
@@ -531,74 +564,114 @@
     {
       "type": "direct_air",
       "label": "Denpasar",
-      "aliases": [],
+      "aliases": [
+        "Kota Denpasar"
+      ],
       "province": "BALI",
       "gateway": "DENPASAR",
       "routeLabel": "Jakarta → Denpasar",
-      "id": "r9"
+      "id": "r9",
+      "options": {
+        "adminCode": "5171"
+      }
     },
     {
       "type": "direct_air",
       "label": "Gorontalo",
-      "aliases": [],
+      "aliases": [
+        "Kota Gorontalo"
+      ],
       "province": "GORONTALO",
       "gateway": "GORONTALO",
       "routeLabel": "Jakarta → Gorontalo",
-      "id": "r10"
+      "id": "r10",
+      "options": {
+        "adminCode": "7571"
+      }
     },
     {
       "type": "direct_air",
       "label": "Jambi",
-      "aliases": [],
+      "aliases": [
+        "Kota Jambi"
+      ],
       "province": "JAMBI",
       "gateway": "JAMBI",
       "routeLabel": "Jakarta → Jambi",
-      "id": "r11"
+      "id": "r11",
+      "options": {
+        "adminCode": "1571"
+      }
     },
     {
       "type": "direct_air",
       "label": "Jayapura",
-      "aliases": [],
+      "aliases": [
+        "Kota Jayapura"
+      ],
       "province": "PAPUA",
       "gateway": "JAYAPURA",
       "routeLabel": "Jakarta → Jayapura",
-      "id": "r12"
+      "id": "r12",
+      "options": {
+        "adminCode": "9471"
+      }
     },
     {
       "type": "direct_air",
       "label": "Yogyakarta",
-      "aliases": [],
+      "aliases": [
+        "Kota Yogyakarta"
+      ],
       "province": "DI YOGYAKARTA",
       "gateway": "YOGYAKARTA",
       "routeLabel": "Jakarta → Yogyakarta",
-      "id": "r13"
+      "id": "r13",
+      "options": {
+        "adminCode": "3471"
+      }
     },
     {
       "type": "direct_air",
       "label": "Kendari",
-      "aliases": [],
+      "aliases": [
+        "Kota Kendari"
+      ],
       "province": "SULAWESI TENGGARA",
       "gateway": "KENDARI",
       "routeLabel": "Jakarta → Kendari",
-      "id": "r14"
+      "id": "r14",
+      "options": {
+        "adminCode": "7471"
+      }
     },
     {
       "type": "direct_air",
       "label": "Kupang",
-      "aliases": [],
+      "aliases": [
+        "Kota Kupang"
+      ],
       "province": "NUSA TENGGARA TIMUR",
       "gateway": "KUPANG",
       "routeLabel": "Jakarta → Kupang",
-      "id": "r15"
+      "id": "r15",
+      "options": {
+        "adminCode": "5371"
+      }
     },
     {
       "type": "direct_air",
       "label": "Makassar",
-      "aliases": [],
+      "aliases": [
+        "Kota Makassar"
+      ],
       "province": "SULAWESI SELATAN",
       "gateway": "MAKASSAR",
       "routeLabel": "Jakarta → Makassar",
-      "id": "r16"
+      "id": "r16",
+      "options": {
+        "adminCode": "7371"
+      }
     },
     {
       "type": "direct_air",
@@ -609,7 +682,10 @@
       "province": "JAWA TIMUR",
       "gateway": "MALANG",
       "routeLabel": "Jakarta → Malang",
-      "id": "r17"
+      "id": "r17",
+      "options": {
+        "adminCode": "3573"
+      }
     },
     {
       "type": "direct_air",
@@ -623,11 +699,16 @@
     {
       "type": "direct_air",
       "label": "Manado",
-      "aliases": [],
+      "aliases": [
+        "Kota Manado"
+      ],
       "province": "SULAWESI UTARA",
       "gateway": "MANADO",
       "routeLabel": "Jakarta → Manado",
-      "id": "r19"
+      "id": "r19",
+      "options": {
+        "adminCode": "7171"
+      }
     },
     {
       "type": "direct_air",
@@ -641,92 +722,142 @@
     {
       "type": "direct_air",
       "label": "Mataram",
-      "aliases": [],
+      "aliases": [
+        "Kota Mataram"
+      ],
       "province": "NUSA TENGGARA BARAT",
       "gateway": "MATARAM",
       "routeLabel": "Jakarta → Mataram",
-      "id": "r21"
+      "id": "r21",
+      "options": {
+        "adminCode": "5271"
+      }
     },
     {
       "type": "direct_air",
       "label": "Medan",
-      "aliases": [],
+      "aliases": [
+        "Kota Medan"
+      ],
       "province": "SUMATRA UTARA",
       "gateway": "MEDAN",
       "routeLabel": "Jakarta → Medan",
-      "id": "r22"
+      "id": "r22",
+      "options": {
+        "adminCode": "1275"
+      }
     },
     {
       "type": "direct_air",
       "label": "Padang",
-      "aliases": [],
+      "aliases": [
+        "Kota Padang"
+      ],
       "province": "SUMATRA BARAT",
       "gateway": "PADANG",
       "routeLabel": "Jakarta → Padang",
-      "id": "r23"
+      "id": "r23",
+      "options": {
+        "adminCode": "1371"
+      }
     },
     {
       "type": "direct_air",
       "label": "Palangkaraya",
-      "aliases": [],
+      "aliases": [
+        "Kota Palangka Raya"
+      ],
       "province": "KALIMANTAN TENGAH",
       "gateway": "PALANGKARAYA",
       "routeLabel": "Jakarta → Palangkaraya",
-      "id": "r24"
+      "id": "r24",
+      "options": {
+        "adminCode": "6271"
+      }
     },
     {
       "type": "direct_air",
       "label": "Palembang",
-      "aliases": [],
+      "aliases": [
+        "Kota Palembang"
+      ],
       "province": "SUMATRA SELATAN",
       "gateway": "PALEMBANG",
       "routeLabel": "Jakarta → Palembang",
-      "id": "r25"
+      "id": "r25",
+      "options": {
+        "adminCode": "1671"
+      }
     },
     {
       "type": "direct_air",
       "label": "Palu",
-      "aliases": [],
+      "aliases": [
+        "Kota Palu"
+      ],
       "province": "SULAWESI TENGAH",
       "gateway": "PALU",
       "routeLabel": "Jakarta → Palu",
-      "id": "r26"
+      "id": "r26",
+      "options": {
+        "adminCode": "7271"
+      }
     },
     {
       "type": "direct_air",
       "label": "Pangkal Pinang",
-      "aliases": [],
+      "aliases": [
+        "Kota Pangkalpinang"
+      ],
       "province": "BANGKA BELITUNG",
       "gateway": "PANGKAL PINANG",
       "routeLabel": "Jakarta → Pangkal Pinang",
-      "id": "r27"
+      "id": "r27",
+      "options": {
+        "adminCode": "1971"
+      }
     },
     {
       "type": "direct_air",
       "label": "Pekanbaru",
-      "aliases": [],
+      "aliases": [
+        "Kota Pekanbaru"
+      ],
       "province": "RIAU",
       "gateway": "PEKANBARU",
       "routeLabel": "Jakarta → Pekanbaru",
-      "id": "r28"
+      "id": "r28",
+      "options": {
+        "adminCode": "1471"
+      }
     },
     {
       "type": "direct_air",
       "label": "Pontianak",
-      "aliases": [],
+      "aliases": [
+        "Kota Pontianak"
+      ],
       "province": "KALIMANTAN BARAT",
       "gateway": "PONTIANAK",
       "routeLabel": "Jakarta → Pontianak",
-      "id": "r29"
+      "id": "r29",
+      "options": {
+        "adminCode": "6171"
+      }
     },
     {
       "type": "direct_air",
       "label": "Semarang",
-      "aliases": [],
+      "aliases": [
+        "Kota Semarang"
+      ],
       "province": "JAWA TENGAH",
       "gateway": "SEMARANG",
       "routeLabel": "Jakarta → Semarang",
-      "id": "r30"
+      "id": "r30",
+      "options": {
+        "adminCode": "3374"
+      }
     },
     {
       "type": "direct_air",
@@ -737,16 +868,24 @@
       "province": "JAWA TENGAH",
       "gateway": "SOLO",
       "routeLabel": "Jakarta → Solo",
-      "id": "r31"
+      "id": "r31",
+      "options": {
+        "adminCode": "3372"
+      }
     },
     {
       "type": "direct_air",
       "label": "Surabaya",
-      "aliases": [],
+      "aliases": [
+        "Kota Surabaya"
+      ],
       "province": "JAWA TIMUR",
       "gateway": "SURABAYA",
       "routeLabel": "Jakarta → Surabaya",
-      "id": "r32"
+      "id": "r32",
+      "options": {
+        "adminCode": "3578"
+      }
     },
     {
       "type": "direct_air",
@@ -760,11 +899,16 @@
     {
       "type": "direct_air",
       "label": "Ternate",
-      "aliases": [],
+      "aliases": [
+        "Kota Ternate"
+      ],
       "province": "MALUKU UTARA",
       "gateway": "TERNATE",
       "routeLabel": "Jakarta → Ternate",
-      "id": "r34"
+      "id": "r34",
+      "options": {
+        "adminCode": "8271"
+      }
     },
     {
       "type": "manual_direct",
@@ -772,7 +916,13 @@
       "province": "KEPULAUAN RIAU",
       "capital": "Tanjung Pinang",
       "routeLabel": "Jakarta → Tanjung Pinang",
-      "id": "r35"
+      "id": "r35",
+      "options": {
+        "adminCode": "2172"
+      },
+      "aliases": [
+        "Kota Tanjung Pinang"
+      ]
     },
     {
       "type": "manual_direct",
@@ -780,7 +930,13 @@
       "province": "BANTEN",
       "capital": "Serang",
       "routeLabel": "Jakarta → Serang",
-      "id": "r36"
+      "id": "r36",
+      "options": {
+        "adminCode": "3673"
+      },
+      "aliases": [
+        "Kota Serang"
+      ]
     },
     {
       "type": "manual_direct",
@@ -788,7 +944,13 @@
       "province": "JAWA BARAT",
       "capital": "Bandung",
       "routeLabel": "Jakarta → Bandung",
-      "id": "r37"
+      "id": "r37",
+      "options": {
+        "adminCode": "3273"
+      },
+      "aliases": [
+        "Kota Bandung"
+      ]
     },
     {
       "type": "manual_direct",
@@ -796,7 +958,13 @@
       "province": "KALIMANTAN TIMUR",
       "capital": "Samarinda",
       "routeLabel": "Jakarta → Samarinda",
-      "id": "r38"
+      "id": "r38",
+      "options": {
+        "adminCode": "6472"
+      },
+      "aliases": [
+        "Kota Samarinda"
+      ]
     },
     {
       "type": "manual_direct",
@@ -814,7 +982,10 @@
       "capital": "Banda Aceh",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Barat",
-      "id": "r40"
+      "id": "r40",
+      "options": {
+        "adminCode": "1107"
+      }
     },
     {
       "type": "air_ground",
@@ -824,7 +995,10 @@
       "capital": "Banda Aceh",
       "groundRate": 298000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Barat Daya",
-      "id": "r41"
+      "id": "r41",
+      "options": {
+        "adminCode": "1112"
+      }
     },
     {
       "type": "air_ground",
@@ -834,7 +1008,10 @@
       "capital": "Banda Aceh",
       "groundRate": 183000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Besar",
-      "id": "r42"
+      "id": "r42",
+      "options": {
+        "adminCode": "1108"
+      }
     },
     {
       "type": "air_ground",
@@ -844,7 +1021,10 @@
       "capital": "Banda Aceh",
       "groundRate": 238000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Jaya",
-      "id": "r43"
+      "id": "r43",
+      "options": {
+        "adminCode": "1116"
+      }
     },
     {
       "type": "air_ground",
@@ -854,7 +1034,10 @@
       "capital": "Banda Aceh",
       "groundRate": 325000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Selatan",
-      "id": "r44"
+      "id": "r44",
+      "options": {
+        "adminCode": "1103"
+      }
     },
     {
       "type": "air_ground",
@@ -864,7 +1047,10 @@
       "capital": "Banda Aceh",
       "groundRate": 420000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Singkil",
-      "id": "r45"
+      "id": "r45",
+      "options": {
+        "adminCode": "1102"
+      }
     },
     {
       "type": "air_ground",
@@ -874,7 +1060,10 @@
       "capital": "Banda Aceh",
       "groundRate": 315000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Tamiang",
-      "id": "r46"
+      "id": "r46",
+      "options": {
+        "adminCode": "1114"
+      }
     },
     {
       "type": "air_ground",
@@ -884,7 +1073,10 @@
       "capital": "Banda Aceh",
       "groundRate": 293000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Tengah",
-      "id": "r47"
+      "id": "r47",
+      "options": {
+        "adminCode": "1106"
+      }
     },
     {
       "type": "air_ground",
@@ -894,7 +1086,10 @@
       "capital": "Banda Aceh",
       "groundRate": 460000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Tenggara",
-      "id": "r48"
+      "id": "r48",
+      "options": {
+        "adminCode": "1104"
+      }
     },
     {
       "type": "air_ground",
@@ -904,7 +1099,10 @@
       "capital": "Banda Aceh",
       "groundRate": 289000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Timur",
-      "id": "r49"
+      "id": "r49",
+      "options": {
+        "adminCode": "1105"
+      }
     },
     {
       "type": "air_ground",
@@ -914,7 +1112,10 @@
       "capital": "Banda Aceh",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Aceh Utara",
-      "id": "r50"
+      "id": "r50",
+      "options": {
+        "adminCode": "1111"
+      }
     },
     {
       "type": "air_ground",
@@ -924,7 +1125,10 @@
       "capital": "Banda Aceh",
       "groundRate": 278000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Bener Meriah",
-      "id": "r51"
+      "id": "r51",
+      "options": {
+        "adminCode": "1117"
+      }
     },
     {
       "type": "air_ground",
@@ -934,7 +1138,10 @@
       "capital": "Banda Aceh",
       "groundRate": 220000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Bireuen",
-      "id": "r52"
+      "id": "r52",
+      "options": {
+        "adminCode": "1110"
+      }
     },
     {
       "type": "air_ground",
@@ -944,7 +1151,10 @@
       "capital": "Banda Aceh",
       "groundRate": 370000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Gayo Lues",
-      "id": "r53"
+      "id": "r53",
+      "options": {
+        "adminCode": "1113"
+      }
     },
     {
       "type": "air_ground",
@@ -954,7 +1164,10 @@
       "capital": "Banda Aceh",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Nagan Raya",
-      "id": "r54"
+      "id": "r54",
+      "options": {
+        "adminCode": "1115"
+      }
     },
     {
       "type": "air_ground",
@@ -964,7 +1177,10 @@
       "capital": "Banda Aceh",
       "groundRate": 190000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Pidie",
-      "id": "r55"
+      "id": "r55",
+      "options": {
+        "adminCode": "1109"
+      }
     },
     {
       "type": "air_ground",
@@ -974,7 +1190,10 @@
       "capital": "Banda Aceh",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Banda Aceh → Kab. Pidie Jaya",
-      "id": "r56"
+      "id": "r56",
+      "options": {
+        "adminCode": "1118"
+      }
     },
     {
       "type": "air_ground",
@@ -984,7 +1203,10 @@
       "capital": "Banda Aceh",
       "groundRate": 301000,
       "routeLabel": "Jakarta → Banda Aceh → Kota Langsa",
-      "id": "r57"
+      "id": "r57",
+      "options": {
+        "adminCode": "1173"
+      }
     },
     {
       "type": "air_ground",
@@ -994,7 +1216,10 @@
       "capital": "Banda Aceh",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Banda Aceh → Kota Lhokseumawe",
-      "id": "r58"
+      "id": "r58",
+      "options": {
+        "adminCode": "1174"
+      }
     },
     {
       "type": "air_ground",
@@ -1004,7 +1229,10 @@
       "capital": "Banda Aceh",
       "groundRate": 400000,
       "routeLabel": "Jakarta → Banda Aceh → Kota Subulussalam",
-      "id": "r59"
+      "id": "r59",
+      "options": {
+        "adminCode": "1175"
+      }
     },
     {
       "type": "air_ground",
@@ -1014,7 +1242,10 @@
       "capital": "Medan",
       "groundRate": 259000,
       "routeLabel": "Jakarta → Medan → Kab. Asahan",
-      "id": "r60"
+      "id": "r60",
+      "options": {
+        "adminCode": "1208"
+      }
     },
     {
       "type": "air_ground",
@@ -1024,7 +1255,10 @@
       "capital": "Medan",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Medan → Kab. Batubara",
-      "id": "r61"
+      "id": "r61",
+      "options": {
+        "adminCode": "1219"
+      }
     },
     {
       "type": "air_ground",
@@ -1034,7 +1268,10 @@
       "capital": "Medan",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Medan → Kab. Dairi",
-      "id": "r62"
+      "id": "r62",
+      "options": {
+        "adminCode": "1210"
+      }
     },
     {
       "type": "air_ground",
@@ -1044,7 +1281,10 @@
       "capital": "Medan",
       "groundRate": 186000,
       "routeLabel": "Jakarta → Medan → Kab. Deli Serdang",
-      "id": "r63"
+      "id": "r63",
+      "options": {
+        "adminCode": "1212"
+      }
     },
     {
       "type": "air_ground",
@@ -1054,7 +1294,10 @@
       "capital": "Medan",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Medan → Kab. Humbang Hasundutan",
-      "id": "r64"
+      "id": "r64",
+      "options": {
+        "adminCode": "1215"
+      }
     },
     {
       "type": "air_ground",
@@ -1064,7 +1307,10 @@
       "capital": "Medan",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Medan → Kab. Karo",
-      "id": "r65"
+      "id": "r65",
+      "options": {
+        "adminCode": "1211"
+      }
     },
     {
       "type": "air_ground",
@@ -1074,7 +1320,10 @@
       "capital": "Medan",
       "groundRate": 287000,
       "routeLabel": "Jakarta → Medan → Kab. Labuhan Batu",
-      "id": "r66"
+      "id": "r66",
+      "options": {
+        "adminCode": "1207"
+      }
     },
     {
       "type": "air_ground",
@@ -1084,7 +1333,10 @@
       "capital": "Medan",
       "groundRate": 360000,
       "routeLabel": "Jakarta → Medan → Kab. Labuhan Batu Selatan",
-      "id": "r67"
+      "id": "r67",
+      "options": {
+        "adminCode": "1222"
+      }
     },
     {
       "type": "air_ground",
@@ -1094,7 +1346,10 @@
       "capital": "Medan",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Medan → Kab. Labuhan Batu Utara",
-      "id": "r68"
+      "id": "r68",
+      "options": {
+        "adminCode": "1223"
+      }
     },
     {
       "type": "air_ground",
@@ -1104,7 +1359,10 @@
       "capital": "Medan",
       "groundRate": 186000,
       "routeLabel": "Jakarta → Medan → Kab. Langkat",
-      "id": "r69"
+      "id": "r69",
+      "options": {
+        "adminCode": "1213"
+      }
     },
     {
       "type": "air_ground",
@@ -1114,7 +1372,10 @@
       "capital": "Medan",
       "groundRate": 420000,
       "routeLabel": "Jakarta → Medan → Kab. Mandailing Natal",
-      "id": "r70"
+      "id": "r70",
+      "options": {
+        "adminCode": "1202"
+      }
     },
     {
       "type": "air_ground",
@@ -1124,7 +1385,10 @@
       "capital": "Medan",
       "groundRate": 420000,
       "routeLabel": "Jakarta → Medan → Kab. Padang Lawas",
-      "id": "r71"
+      "id": "r71",
+      "options": {
+        "adminCode": "1221"
+      }
     },
     {
       "type": "air_ground",
@@ -1134,7 +1398,10 @@
       "capital": "Medan",
       "groundRate": 420000,
       "routeLabel": "Jakarta → Medan → Kab. Padang Lawas Utara",
-      "id": "r72"
+      "id": "r72",
+      "options": {
+        "adminCode": "1220"
+      }
     },
     {
       "type": "air_ground",
@@ -1144,7 +1411,10 @@
       "capital": "Medan",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Medan → Kab. Pakpak Bharat",
-      "id": "r73"
+      "id": "r73",
+      "options": {
+        "adminCode": "1216"
+      }
     },
     {
       "type": "air_ground",
@@ -1154,7 +1424,10 @@
       "capital": "Medan",
       "groundRate": 330000,
       "routeLabel": "Jakarta → Medan → Kab. Samosir",
-      "id": "r74"
+      "id": "r74",
+      "options": {
+        "adminCode": "1217"
+      }
     },
     {
       "type": "air_ground",
@@ -1164,7 +1437,10 @@
       "capital": "Medan",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Medan → Kab. Serdang Bedagai",
-      "id": "r75"
+      "id": "r75",
+      "options": {
+        "adminCode": "1218"
+      }
     },
     {
       "type": "air_ground",
@@ -1174,7 +1450,10 @@
       "capital": "Medan",
       "groundRate": 264000,
       "routeLabel": "Jakarta → Medan → Kab. Simalungun",
-      "id": "r76"
+      "id": "r76",
+      "options": {
+        "adminCode": "1209"
+      }
     },
     {
       "type": "air_ground",
@@ -1184,7 +1463,10 @@
       "capital": "Medan",
       "groundRate": 328000,
       "routeLabel": "Jakarta → Medan → Kab. Tapanuli Selatan",
-      "id": "r77"
+      "id": "r77",
+      "options": {
+        "adminCode": "1203"
+      }
     },
     {
       "type": "air_ground",
@@ -1194,7 +1476,10 @@
       "capital": "Medan",
       "groundRate": 345000,
       "routeLabel": "Jakarta → Medan → Kab. Tapanuli Tengah",
-      "id": "r78"
+      "id": "r78",
+      "options": {
+        "adminCode": "1204"
+      }
     },
     {
       "type": "air_ground",
@@ -1204,17 +1489,26 @@
       "capital": "Medan",
       "groundRate": 330000,
       "routeLabel": "Jakarta → Medan → Kab. Tapanuli Utara",
-      "id": "r79"
+      "id": "r79",
+      "options": {
+        "adminCode": "1205"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Toba Samosir",
+      "label": "Kab. Toba",
       "province": "SUMATRA UTARA",
       "gateway": "MEDAN",
       "capital": "Medan",
       "groundRate": 300000,
-      "routeLabel": "Jakarta → Medan → Kab. Toba Samosir",
-      "id": "r80"
+      "routeLabel": "Jakarta → Medan → Kab. Toba",
+      "id": "r80",
+      "aliases": [
+        "Kab. Toba Samosir"
+      ],
+      "options": {
+        "adminCode": "1206"
+      }
     },
     {
       "type": "air_ground",
@@ -1224,7 +1518,10 @@
       "capital": "Medan",
       "groundRate": 180000,
       "routeLabel": "Jakarta → Medan → Kota Binjai",
-      "id": "r81"
+      "id": "r81",
+      "options": {
+        "adminCode": "1276"
+      }
     },
     {
       "type": "air_ground",
@@ -1234,7 +1531,10 @@
       "capital": "Medan",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Medan → Kota Pematang Siantar",
-      "id": "r82"
+      "id": "r82",
+      "options": {
+        "adminCode": "1273"
+      }
     },
     {
       "type": "air_ground",
@@ -1244,7 +1544,10 @@
       "capital": "Medan",
       "groundRate": 345000,
       "routeLabel": "Jakarta → Medan → Kota Sibolga",
-      "id": "r83"
+      "id": "r83",
+      "options": {
+        "adminCode": "1271"
+      }
     },
     {
       "type": "air_ground",
@@ -1254,7 +1557,10 @@
       "capital": "Medan",
       "groundRate": 285000,
       "routeLabel": "Jakarta → Medan → Kota Tanjung Balai",
-      "id": "r84"
+      "id": "r84",
+      "options": {
+        "adminCode": "1272"
+      }
     },
     {
       "type": "air_ground",
@@ -1264,7 +1570,10 @@
       "capital": "Medan",
       "groundRate": 203000,
       "routeLabel": "Jakarta → Medan → Kota Tebing Tinggi",
-      "id": "r85"
+      "id": "r85",
+      "options": {
+        "adminCode": "1274"
+      }
     },
     {
       "type": "air_ground",
@@ -1274,7 +1583,10 @@
       "capital": "Pekanbaru",
       "groundRate": 380000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Indragiri Hilir",
-      "id": "r86"
+      "id": "r86",
+      "options": {
+        "adminCode": "1403"
+      }
     },
     {
       "type": "air_ground",
@@ -1284,7 +1596,10 @@
       "capital": "Pekanbaru",
       "groundRate": 315000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Indragiri Hulu",
-      "id": "r87"
+      "id": "r87",
+      "options": {
+        "adminCode": "1402"
+      }
     },
     {
       "type": "air_ground",
@@ -1294,7 +1609,10 @@
       "capital": "Pekanbaru",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Kampar",
-      "id": "r88"
+      "id": "r88",
+      "options": {
+        "adminCode": "1406"
+      }
     },
     {
       "type": "air_ground",
@@ -1304,7 +1622,10 @@
       "capital": "Pekanbaru",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Kuantan Singingi",
-      "id": "r89"
+      "id": "r89",
+      "options": {
+        "adminCode": "1401"
+      }
     },
     {
       "type": "air_ground",
@@ -1314,7 +1635,10 @@
       "capital": "Pekanbaru",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Pelalawan",
-      "id": "r90"
+      "id": "r90",
+      "options": {
+        "adminCode": "1404"
+      }
     },
     {
       "type": "air_ground",
@@ -1324,7 +1648,10 @@
       "capital": "Pekanbaru",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Rokan Hilir",
-      "id": "r91"
+      "id": "r91",
+      "options": {
+        "adminCode": "1409"
+      }
     },
     {
       "type": "air_ground",
@@ -1334,7 +1661,10 @@
       "capital": "Pekanbaru",
       "groundRate": 322000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Rokan Hulu",
-      "id": "r92"
+      "id": "r92",
+      "options": {
+        "adminCode": "1407"
+      }
     },
     {
       "type": "air_ground",
@@ -1344,7 +1674,10 @@
       "capital": "Pekanbaru",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Pekanbaru → Kab. Siak",
-      "id": "r93"
+      "id": "r93",
+      "options": {
+        "adminCode": "1405"
+      }
     },
     {
       "type": "air_ground",
@@ -1354,7 +1687,10 @@
       "capital": "Pekanbaru",
       "groundRate": 400000,
       "routeLabel": "Jakarta → Pekanbaru → Kota Dumai",
-      "id": "r94"
+      "id": "r94",
+      "options": {
+        "adminCode": "1473"
+      }
     },
     {
       "type": "manual_ground",
@@ -1364,7 +1700,11 @@
       "capital": "Tanjung Pinang",
       "groundRate": 185000,
       "routeLabel": "Jakarta → Tanjung Pinang → Kab. Bintan",
-      "id": "r95"
+      "id": "r95",
+      "options": {
+        "adminCode": "2102",
+        "viaAvailable": true
+      }
     },
     {
       "type": "air_ground",
@@ -1374,7 +1714,10 @@
       "capital": "Jambi",
       "groundRate": 175000,
       "routeLabel": "Jakarta → Jambi → Kab. Batanghari",
-      "id": "r96"
+      "id": "r96",
+      "options": {
+        "adminCode": "1504"
+      }
     },
     {
       "type": "air_ground",
@@ -1384,7 +1727,10 @@
       "capital": "Jambi",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Jambi → Kab. Bungo",
-      "id": "r97"
+      "id": "r97",
+      "options": {
+        "adminCode": "1509"
+      }
     },
     {
       "type": "air_ground",
@@ -1394,7 +1740,10 @@
       "capital": "Jambi",
       "groundRate": 325000,
       "routeLabel": "Jakarta → Jambi → Kab. Kerinci",
-      "id": "r98"
+      "id": "r98",
+      "options": {
+        "adminCode": "1501"
+      }
     },
     {
       "type": "air_ground",
@@ -1404,7 +1753,10 @@
       "capital": "Jambi",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Jambi → Kab. Merangin",
-      "id": "r99"
+      "id": "r99",
+      "options": {
+        "adminCode": "1502"
+      }
     },
     {
       "type": "air_ground",
@@ -1414,7 +1766,10 @@
       "capital": "Jambi",
       "groundRate": 170000,
       "routeLabel": "Jakarta → Jambi → Kab. Muaro Jambi",
-      "id": "r100"
+      "id": "r100",
+      "options": {
+        "adminCode": "1505"
+      }
     },
     {
       "type": "air_ground",
@@ -1424,7 +1779,10 @@
       "capital": "Jambi",
       "groundRate": 241000,
       "routeLabel": "Jakarta → Jambi → Kab. Sarolangun",
-      "id": "r101"
+      "id": "r101",
+      "options": {
+        "adminCode": "1503"
+      }
     },
     {
       "type": "air_ground",
@@ -1434,7 +1792,10 @@
       "capital": "Jambi",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Jambi → Kab. Tanjung Jabung Barat",
-      "id": "r102"
+      "id": "r102",
+      "options": {
+        "adminCode": "1507"
+      }
     },
     {
       "type": "air_ground",
@@ -1444,7 +1805,10 @@
       "capital": "Jambi",
       "groundRate": 190000,
       "routeLabel": "Jakarta → Jambi → Kab. Tanjung Jabung Timur",
-      "id": "r103"
+      "id": "r103",
+      "options": {
+        "adminCode": "1506"
+      }
     },
     {
       "type": "air_ground",
@@ -1454,7 +1818,10 @@
       "capital": "Jambi",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Jambi → Kab. Tebo",
-      "id": "r104"
+      "id": "r104",
+      "options": {
+        "adminCode": "1508"
+      }
     },
     {
       "type": "air_ground",
@@ -1464,7 +1831,10 @@
       "capital": "Jambi",
       "groundRate": 308000,
       "routeLabel": "Jakarta → Jambi → Kota Sungai Penuh",
-      "id": "r105"
+      "id": "r105",
+      "options": {
+        "adminCode": "1572"
+      }
     },
     {
       "type": "air_ground",
@@ -1474,7 +1844,10 @@
       "capital": "Padang",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Padang → Kab. Agam",
-      "id": "r106"
+      "id": "r106",
+      "options": {
+        "adminCode": "1307"
+      }
     },
     {
       "type": "air_ground",
@@ -1484,7 +1857,10 @@
       "capital": "Padang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Padang → Kab. Dharmasraya",
-      "id": "r107"
+      "id": "r107",
+      "options": {
+        "adminCode": "1311"
+      }
     },
     {
       "type": "air_ground",
@@ -1494,7 +1870,10 @@
       "capital": "Padang",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Padang → Kab. Lima Puluh Kota",
-      "id": "r108"
+      "id": "r108",
+      "options": {
+        "adminCode": "1308"
+      }
     },
     {
       "type": "air_ground",
@@ -1504,7 +1883,10 @@
       "capital": "Padang",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Padang → Kab. Padang Pariaman",
-      "id": "r109"
+      "id": "r109",
+      "options": {
+        "adminCode": "1306"
+      }
     },
     {
       "type": "air_ground",
@@ -1514,7 +1896,10 @@
       "capital": "Padang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Padang → Kab. Pasaman",
-      "id": "r110"
+      "id": "r110",
+      "options": {
+        "adminCode": "1309"
+      }
     },
     {
       "type": "air_ground",
@@ -1524,7 +1909,10 @@
       "capital": "Padang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Padang → Kab. Pasaman Barat",
-      "id": "r111"
+      "id": "r111",
+      "options": {
+        "adminCode": "1312"
+      }
     },
     {
       "type": "air_ground",
@@ -1534,7 +1922,10 @@
       "capital": "Padang",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Padang → Kab. Pesisir Selatan",
-      "id": "r112"
+      "id": "r112",
+      "options": {
+        "adminCode": "1302"
+      }
     },
     {
       "type": "air_ground",
@@ -1544,7 +1935,10 @@
       "capital": "Padang",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Padang → Kab. Sijunjung",
-      "id": "r113"
+      "id": "r113",
+      "options": {
+        "adminCode": "1304"
+      }
     },
     {
       "type": "air_ground",
@@ -1554,7 +1948,10 @@
       "capital": "Padang",
       "groundRate": 210000,
       "routeLabel": "Jakarta → Padang → Kab. Solok",
-      "id": "r114"
+      "id": "r114",
+      "options": {
+        "adminCode": "1303"
+      }
     },
     {
       "type": "air_ground",
@@ -1564,7 +1961,10 @@
       "capital": "Padang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Padang → Kab. Solok Selatan",
-      "id": "r115"
+      "id": "r115",
+      "options": {
+        "adminCode": "1310"
+      }
     },
     {
       "type": "air_ground",
@@ -1574,7 +1974,10 @@
       "capital": "Padang",
       "groundRate": 220000,
       "routeLabel": "Jakarta → Padang → Kab. Tanah Datar",
-      "id": "r116"
+      "id": "r116",
+      "options": {
+        "adminCode": "1305"
+      }
     },
     {
       "type": "air_ground",
@@ -1584,7 +1987,10 @@
       "capital": "Padang",
       "groundRate": 215000,
       "routeLabel": "Jakarta → Padang → Kota Bukit Tinggi",
-      "id": "r117"
+      "id": "r117",
+      "options": {
+        "adminCode": "1375"
+      }
     },
     {
       "type": "air_ground",
@@ -1594,7 +2000,10 @@
       "capital": "Padang",
       "groundRate": 210000,
       "routeLabel": "Jakarta → Padang → Kota Padang Panjang",
-      "id": "r118"
+      "id": "r118",
+      "options": {
+        "adminCode": "1374"
+      }
     },
     {
       "type": "air_ground",
@@ -1604,7 +2013,10 @@
       "capital": "Padang",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Padang → Kota Pariaman",
-      "id": "r119"
+      "id": "r119",
+      "options": {
+        "adminCode": "1377"
+      }
     },
     {
       "type": "air_ground",
@@ -1614,7 +2026,10 @@
       "capital": "Padang",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Padang → Kota Payakumbuh",
-      "id": "r120"
+      "id": "r120",
+      "options": {
+        "adminCode": "1376"
+      }
     },
     {
       "type": "air_ground",
@@ -1624,7 +2039,10 @@
       "capital": "Padang",
       "groundRate": 215000,
       "routeLabel": "Jakarta → Padang → Kota Sawahlunto",
-      "id": "r121"
+      "id": "r121",
+      "options": {
+        "adminCode": "1373"
+      }
     },
     {
       "type": "air_ground",
@@ -1634,7 +2052,10 @@
       "capital": "Padang",
       "groundRate": 210000,
       "routeLabel": "Jakarta → Padang → Kota Solok",
-      "id": "r122"
+      "id": "r122",
+      "options": {
+        "adminCode": "1372"
+      }
     },
     {
       "type": "air_ground",
@@ -1644,7 +2065,10 @@
       "capital": "Palembang",
       "groundRate": 203000,
       "routeLabel": "Jakarta → Palembang → Kab. Banyuasin",
-      "id": "r123"
+      "id": "r123",
+      "options": {
+        "adminCode": "1607"
+      }
     },
     {
       "type": "air_ground",
@@ -1654,7 +2078,10 @@
       "capital": "Palembang",
       "groundRate": 315000,
       "routeLabel": "Jakarta → Palembang → Kab. Empat Lawang",
-      "id": "r124"
+      "id": "r124",
+      "options": {
+        "adminCode": "1611"
+      }
     },
     {
       "type": "air_ground",
@@ -1664,7 +2091,10 @@
       "capital": "Palembang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Palembang → Kab. Lahat",
-      "id": "r125"
+      "id": "r125",
+      "options": {
+        "adminCode": "1604"
+      }
     },
     {
       "type": "air_ground",
@@ -1674,7 +2104,10 @@
       "capital": "Palembang",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Palembang → Kab. Muara Enim",
-      "id": "r126"
+      "id": "r126",
+      "options": {
+        "adminCode": "1603"
+      }
     },
     {
       "type": "air_ground",
@@ -1684,7 +2117,10 @@
       "capital": "Palembang",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Palembang → Kab. Musi Banyuasin",
-      "id": "r127"
+      "id": "r127",
+      "options": {
+        "adminCode": "1606"
+      }
     },
     {
       "type": "air_ground",
@@ -1694,7 +2130,10 @@
       "capital": "Palembang",
       "groundRate": 320000,
       "routeLabel": "Jakarta → Palembang → Kab. Musi Rawas",
-      "id": "r128"
+      "id": "r128",
+      "options": {
+        "adminCode": "1605"
+      }
     },
     {
       "type": "air_ground",
@@ -1704,7 +2143,10 @@
       "capital": "Palembang",
       "groundRate": 325000,
       "routeLabel": "Jakarta → Palembang → Kab. Musi Rawas Utara",
-      "id": "r129"
+      "id": "r129",
+      "options": {
+        "adminCode": "1613"
+      }
     },
     {
       "type": "air_ground",
@@ -1714,7 +2156,10 @@
       "capital": "Palembang",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Palembang → Kab. Ogan Ilir",
-      "id": "r130"
+      "id": "r130",
+      "options": {
+        "adminCode": "1610"
+      }
     },
     {
       "type": "air_ground",
@@ -1724,7 +2169,10 @@
       "capital": "Palembang",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Palembang → Kab. Ogan Komering Ilir",
-      "id": "r131"
+      "id": "r131",
+      "options": {
+        "adminCode": "1602"
+      }
     },
     {
       "type": "air_ground",
@@ -1734,7 +2182,10 @@
       "capital": "Palembang",
       "groundRate": 248000,
       "routeLabel": "Jakarta → Palembang → Kab. Ogan Komering Ulu",
-      "id": "r132"
+      "id": "r132",
+      "options": {
+        "adminCode": "1601"
+      }
     },
     {
       "type": "air_ground",
@@ -1744,7 +2195,10 @@
       "capital": "Palembang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Palembang → Kab. Ogan Komering Ulu Selatan",
-      "id": "r133"
+      "id": "r133",
+      "options": {
+        "adminCode": "1608"
+      }
     },
     {
       "type": "air_ground",
@@ -1754,17 +2208,27 @@
       "capital": "Palembang",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Palembang → Kab. Ogan Komering Ulu Timur",
-      "id": "r134"
+      "id": "r134",
+      "options": {
+        "adminCode": "1609"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Pali",
+      "label": "Kab. PALI",
       "province": "SUMATRA SELATAN",
       "gateway": "PALEMBANG",
       "capital": "Palembang",
       "groundRate": 265000,
-      "routeLabel": "Jakarta → Palembang → Kab. Pali",
-      "id": "r135"
+      "routeLabel": "Jakarta → Palembang → Kab. PALI",
+      "id": "r135",
+      "options": {
+        "adminCode": "1612"
+      },
+      "aliases": [
+        "Kab. Pali",
+        "Kab. Penukal Abab Lematang Ilir"
+      ]
     },
     {
       "type": "air_ground",
@@ -1774,7 +2238,10 @@
       "capital": "Palembang",
       "groundRate": 290000,
       "routeLabel": "Jakarta → Palembang → Kota Lubuk Linggau",
-      "id": "r136"
+      "id": "r136",
+      "options": {
+        "adminCode": "1674"
+      }
     },
     {
       "type": "air_ground",
@@ -1784,7 +2251,10 @@
       "capital": "Palembang",
       "groundRate": 280000,
       "routeLabel": "Jakarta → Palembang → Kota Pagar Alam",
-      "id": "r137"
+      "id": "r137",
+      "options": {
+        "adminCode": "1673"
+      }
     },
     {
       "type": "air_ground",
@@ -1794,7 +2264,10 @@
       "capital": "Palembang",
       "groundRate": 205000,
       "routeLabel": "Jakarta → Palembang → Kota Prabumulih",
-      "id": "r138"
+      "id": "r138",
+      "options": {
+        "adminCode": "1672"
+      }
     },
     {
       "type": "air_ground",
@@ -1804,7 +2277,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Lampung Barat",
-      "id": "r139"
+      "id": "r139",
+      "options": {
+        "adminCode": "1801"
+      }
     },
     {
       "type": "air_ground",
@@ -1814,7 +2290,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 234000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Lampung Selatan",
-      "id": "r140"
+      "id": "r140",
+      "options": {
+        "adminCode": "1803"
+      }
     },
     {
       "type": "air_ground",
@@ -1824,7 +2303,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 246000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Lampung Tengah",
-      "id": "r141"
+      "id": "r141",
+      "options": {
+        "adminCode": "1805"
+      }
     },
     {
       "type": "air_ground",
@@ -1834,7 +2316,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 246000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Lampung Timur",
-      "id": "r142"
+      "id": "r142",
+      "options": {
+        "adminCode": "1804"
+      }
     },
     {
       "type": "air_ground",
@@ -1844,7 +2329,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 252000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Lampung Utara",
-      "id": "r143"
+      "id": "r143",
+      "options": {
+        "adminCode": "1806"
+      }
     },
     {
       "type": "air_ground",
@@ -1854,7 +2342,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 276000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Mesuji",
-      "id": "r144"
+      "id": "r144",
+      "options": {
+        "adminCode": "1811"
+      }
     },
     {
       "type": "air_ground",
@@ -1864,7 +2355,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 216000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Pesawaran",
-      "id": "r145"
+      "id": "r145",
+      "options": {
+        "adminCode": "1809"
+      }
     },
     {
       "type": "air_ground",
@@ -1874,7 +2368,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Pesisir Barat",
-      "id": "r146"
+      "id": "r146",
+      "options": {
+        "adminCode": "1813"
+      }
     },
     {
       "type": "air_ground",
@@ -1884,7 +2381,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 222000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Pringsewu",
-      "id": "r147"
+      "id": "r147",
+      "options": {
+        "adminCode": "1810"
+      }
     },
     {
       "type": "air_ground",
@@ -1894,7 +2394,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Tanggamus",
-      "id": "r148"
+      "id": "r148",
+      "options": {
+        "adminCode": "1802"
+      }
     },
     {
       "type": "air_ground",
@@ -1904,7 +2407,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 252000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Tulang Bawang",
-      "id": "r149"
+      "id": "r149",
+      "options": {
+        "adminCode": "1808"
+      }
     },
     {
       "type": "air_ground",
@@ -1914,7 +2420,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 267000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Tulang Bawang Barat",
-      "id": "r150"
+      "id": "r150",
+      "options": {
+        "adminCode": "1812"
+      }
     },
     {
       "type": "air_ground",
@@ -1924,7 +2433,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Bandar Lampung → Kab. Way Kanan",
-      "id": "r151"
+      "id": "r151",
+      "options": {
+        "adminCode": "1807"
+      }
     },
     {
       "type": "air_ground",
@@ -1934,7 +2446,10 @@
       "capital": "Bandar Lampung",
       "groundRate": 234000,
       "routeLabel": "Jakarta → Bandar Lampung → Kota Metro",
-      "id": "r152"
+      "id": "r152",
+      "options": {
+        "adminCode": "1872"
+      }
     },
     {
       "type": "air_ground",
@@ -1944,7 +2459,10 @@
       "capital": "Bengkulu",
       "groundRate": 344000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Bengkulu Selatan",
-      "id": "r153"
+      "id": "r153",
+      "options": {
+        "adminCode": "1701"
+      }
     },
     {
       "type": "air_ground",
@@ -1954,7 +2472,10 @@
       "capital": "Bengkulu",
       "groundRate": 232000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Bengkulu Tengah",
-      "id": "r154"
+      "id": "r154",
+      "options": {
+        "adminCode": "1709"
+      }
     },
     {
       "type": "air_ground",
@@ -1964,7 +2485,10 @@
       "capital": "Bengkulu",
       "groundRate": 313000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Bengkulu Utara",
-      "id": "r155"
+      "id": "r155",
+      "options": {
+        "adminCode": "1703"
+      }
     },
     {
       "type": "air_ground",
@@ -1974,7 +2498,10 @@
       "capital": "Bengkulu",
       "groundRate": 385000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Kaur",
-      "id": "r156"
+      "id": "r156",
+      "options": {
+        "adminCode": "1704"
+      }
     },
     {
       "type": "air_ground",
@@ -1984,7 +2511,10 @@
       "capital": "Bengkulu",
       "groundRate": 298000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Kepahiang",
-      "id": "r157"
+      "id": "r157",
+      "options": {
+        "adminCode": "1708"
+      }
     },
     {
       "type": "air_ground",
@@ -1994,7 +2524,10 @@
       "capital": "Bengkulu",
       "groundRate": 375000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Lebong",
-      "id": "r158"
+      "id": "r158",
+      "options": {
+        "adminCode": "1707"
+      }
     },
     {
       "type": "air_ground",
@@ -2004,7 +2537,10 @@
       "capital": "Bengkulu",
       "groundRate": 423000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Mukomuko",
-      "id": "r159"
+      "id": "r159",
+      "options": {
+        "adminCode": "1706"
+      }
     },
     {
       "type": "air_ground",
@@ -2014,7 +2550,10 @@
       "capital": "Bengkulu",
       "groundRate": 313000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Rejang Lebong",
-      "id": "r160"
+      "id": "r160",
+      "options": {
+        "adminCode": "1702"
+      }
     },
     {
       "type": "air_ground",
@@ -2024,7 +2563,10 @@
       "capital": "Bengkulu",
       "groundRate": 282000,
       "routeLabel": "Jakarta → Bengkulu → Kab. Seluma",
-      "id": "r161"
+      "id": "r161",
+      "options": {
+        "adminCode": "1705"
+      }
     },
     {
       "type": "air_ground",
@@ -2034,7 +2576,10 @@
       "capital": "Pangkalpinang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Pangkalpinang → Kab. Bangka",
-      "id": "r162"
+      "id": "r162",
+      "options": {
+        "adminCode": "1901"
+      }
     },
     {
       "type": "air_ground",
@@ -2044,7 +2589,10 @@
       "capital": "Pangkalpinang",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Pangkalpinang → Kab. Bangka Barat",
-      "id": "r163"
+      "id": "r163",
+      "options": {
+        "adminCode": "1903"
+      }
     },
     {
       "type": "air_ground",
@@ -2054,7 +2602,10 @@
       "capital": "Pangkalpinang",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Pangkalpinang → Kab. Bangka Selatan",
-      "id": "r164"
+      "id": "r164",
+      "options": {
+        "adminCode": "1905"
+      }
     },
     {
       "type": "air_ground",
@@ -2064,7 +2615,10 @@
       "capital": "Pangkalpinang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Pangkalpinang → Kab. Bangka Tengah",
-      "id": "r165"
+      "id": "r165",
+      "options": {
+        "adminCode": "1904"
+      }
     },
     {
       "type": "manual_ground",
@@ -2074,7 +2628,11 @@
       "capital": "Serang",
       "groundRate": 208000,
       "routeLabel": "Jakarta → Serang → Kab. Lebak",
-      "id": "r166"
+      "id": "r166",
+      "options": {
+        "adminCode": "3602",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2084,7 +2642,11 @@
       "capital": "Serang",
       "groundRate": 138000,
       "routeLabel": "Jakarta → Serang → Kab. Pandeglang",
-      "id": "r167"
+      "id": "r167",
+      "options": {
+        "adminCode": "3601",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2094,7 +2656,11 @@
       "capital": "Serang",
       "groundRate": 160000,
       "routeLabel": "Jakarta → Serang → Kab. Serang",
-      "id": "r168"
+      "id": "r168",
+      "options": {
+        "adminCode": "3604",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2104,7 +2670,11 @@
       "capital": "Serang",
       "groundRate": 160000,
       "routeLabel": "Jakarta → Serang → Kota Cilegon",
-      "id": "r169"
+      "id": "r169",
+      "options": {
+        "adminCode": "3672",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2114,7 +2684,11 @@
       "capital": "Bandung",
       "groundRate": 183000,
       "routeLabel": "Jakarta → Bandung → Kab. Bandung",
-      "id": "r170"
+      "id": "r170",
+      "options": {
+        "adminCode": "3204",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2124,7 +2698,11 @@
       "capital": "Bandung",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Bandung → Kab. Bandung Barat",
-      "id": "r171"
+      "id": "r171",
+      "options": {
+        "adminCode": "3217",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2134,7 +2712,11 @@
       "capital": "Bandung",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Bandung → Kab. Ciamis",
-      "id": "r172"
+      "id": "r172",
+      "options": {
+        "adminCode": "3207",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2144,7 +2726,11 @@
       "capital": "Bandung",
       "groundRate": 215000,
       "routeLabel": "Jakarta → Bandung → Kab. Cianjur",
-      "id": "r173"
+      "id": "r173",
+      "options": {
+        "adminCode": "3203",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2154,7 +2740,11 @@
       "capital": "Bandung",
       "groundRate": 280000,
       "routeLabel": "Jakarta → Bandung → Kab. Cirebon",
-      "id": "r174"
+      "id": "r174",
+      "options": {
+        "adminCode": "3209",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2164,7 +2754,11 @@
       "capital": "Bandung",
       "groundRate": 243000,
       "routeLabel": "Jakarta → Bandung → Kab. Garut",
-      "id": "r175"
+      "id": "r175",
+      "options": {
+        "adminCode": "3205",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2174,7 +2768,11 @@
       "capital": "Bandung",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Bandung → Kab. Indramayu",
-      "id": "r176"
+      "id": "r176",
+      "options": {
+        "adminCode": "3212",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2184,7 +2782,11 @@
       "capital": "Bandung",
       "groundRate": 248000,
       "routeLabel": "Jakarta → Bandung → Kab. Karawang",
-      "id": "r177"
+      "id": "r177",
+      "options": {
+        "adminCode": "3215",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2194,7 +2796,11 @@
       "capital": "Bandung",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Bandung → Kab. Kuningan",
-      "id": "r178"
+      "id": "r178",
+      "options": {
+        "adminCode": "3208",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2204,17 +2810,28 @@
       "capital": "Bandung",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Bandung → Kab. Majalengka",
-      "id": "r179"
+      "id": "r179",
+      "options": {
+        "adminCode": "3210",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
-      "label": "Kab. Pangadaran",
+      "label": "Kab. Pangandaran",
       "province": "JAWA BARAT",
       "gateway": "BANDUNG",
       "capital": "Bandung",
       "groundRate": 283000,
-      "routeLabel": "Jakarta → Bandung → Kab. Pangadaran",
-      "id": "r180"
+      "routeLabel": "Jakarta → Bandung → Kab. Pangandaran",
+      "id": "r180",
+      "aliases": [
+        "Kab. Pangadaran"
+      ],
+      "options": {
+        "adminCode": "3218",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2224,7 +2841,11 @@
       "capital": "Bandung",
       "groundRate": 218000,
       "routeLabel": "Jakarta → Bandung → Kab. Purwakarta",
-      "id": "r181"
+      "id": "r181",
+      "options": {
+        "adminCode": "3214",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2234,7 +2855,11 @@
       "capital": "Bandung",
       "groundRate": 208000,
       "routeLabel": "Jakarta → Bandung → Kab. Subang",
-      "id": "r182"
+      "id": "r182",
+      "options": {
+        "adminCode": "3213",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2244,7 +2869,11 @@
       "capital": "Bandung",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Bandung → Kab. Sukabumi",
-      "id": "r183"
+      "id": "r183",
+      "options": {
+        "adminCode": "3202",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2254,7 +2883,11 @@
       "capital": "Bandung",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Bandung → Kab. Sumedang",
-      "id": "r184"
+      "id": "r184",
+      "options": {
+        "adminCode": "3211",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2264,7 +2897,11 @@
       "capital": "Bandung",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Bandung → Kab. Tasikmalaya",
-      "id": "r185"
+      "id": "r185",
+      "options": {
+        "adminCode": "3206",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2274,7 +2911,11 @@
       "capital": "Bandung",
       "groundRate": 283000,
       "routeLabel": "Jakarta → Bandung → Kota Banjar",
-      "id": "r186"
+      "id": "r186",
+      "options": {
+        "adminCode": "3279",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2284,7 +2925,11 @@
       "capital": "Bandung",
       "groundRate": 168000,
       "routeLabel": "Jakarta → Bandung → Kota Cimahi",
-      "id": "r187"
+      "id": "r187",
+      "options": {
+        "adminCode": "3277",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2294,7 +2939,11 @@
       "capital": "Bandung",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Bandung → Kota Cirebon",
-      "id": "r188"
+      "id": "r188",
+      "options": {
+        "adminCode": "3274",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2304,7 +2953,11 @@
       "capital": "Bandung",
       "groundRate": 226000,
       "routeLabel": "Jakarta → Bandung → Kota Sukabumi",
-      "id": "r189"
+      "id": "r189",
+      "options": {
+        "adminCode": "3272",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -2314,7 +2967,11 @@
       "capital": "Bandung",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Bandung → Kota Tasikmalaya",
-      "id": "r190"
+      "id": "r190",
+      "options": {
+        "adminCode": "3278",
+        "viaAvailable": true
+      }
     },
     {
       "type": "air_ground",
@@ -2324,7 +2981,10 @@
       "capital": "Semarang",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Semarang → Kab. Banjarnegara",
-      "id": "r191"
+      "id": "r191",
+      "options": {
+        "adminCode": "3304"
+      }
     },
     {
       "type": "air_ground",
@@ -2334,7 +2994,10 @@
       "capital": "Semarang",
       "groundRate": 257000,
       "routeLabel": "Jakarta → Semarang → Kab. Banyumas",
-      "id": "r192"
+      "id": "r192",
+      "options": {
+        "adminCode": "3302"
+      }
     },
     {
       "type": "air_ground",
@@ -2344,7 +3007,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Batang",
-      "id": "r193"
+      "id": "r193",
+      "options": {
+        "adminCode": "3325"
+      }
     },
     {
       "type": "air_ground",
@@ -2354,7 +3020,10 @@
       "capital": "Semarang",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Semarang → Kab. Blora",
-      "id": "r194"
+      "id": "r194",
+      "options": {
+        "adminCode": "3316"
+      }
     },
     {
       "type": "air_ground",
@@ -2364,7 +3033,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Boyolali",
-      "id": "r195"
+      "id": "r195",
+      "options": {
+        "adminCode": "3309"
+      }
     },
     {
       "type": "air_ground",
@@ -2374,7 +3046,10 @@
       "capital": "Semarang",
       "groundRate": 263000,
       "routeLabel": "Jakarta → Semarang → Kab. Brebes",
-      "id": "r196"
+      "id": "r196",
+      "options": {
+        "adminCode": "3329"
+      }
     },
     {
       "type": "air_ground",
@@ -2384,7 +3059,10 @@
       "capital": "Semarang",
       "groundRate": 280000,
       "routeLabel": "Jakarta → Semarang → Kab. Cilacap",
-      "id": "r197"
+      "id": "r197",
+      "options": {
+        "adminCode": "3301"
+      }
     },
     {
       "type": "air_ground",
@@ -2394,7 +3072,10 @@
       "capital": "Semarang",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Semarang → Kab. Demak",
-      "id": "r198"
+      "id": "r198",
+      "options": {
+        "adminCode": "3321"
+      }
     },
     {
       "type": "air_ground",
@@ -2404,7 +3085,10 @@
       "capital": "Semarang",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Semarang → Kab. Grobogan",
-      "id": "r199"
+      "id": "r199",
+      "options": {
+        "adminCode": "3315"
+      }
     },
     {
       "type": "air_ground",
@@ -2414,7 +3098,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Jepara",
-      "id": "r200"
+      "id": "r200",
+      "options": {
+        "adminCode": "3320"
+      }
     },
     {
       "type": "air_ground",
@@ -2424,7 +3111,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Karanganyar",
-      "id": "r201"
+      "id": "r201",
+      "options": {
+        "adminCode": "3313"
+      }
     },
     {
       "type": "air_ground",
@@ -2434,7 +3124,10 @@
       "capital": "Semarang",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Semarang → Kab. Kebumen",
-      "id": "r202"
+      "id": "r202",
+      "options": {
+        "adminCode": "3305"
+      }
     },
     {
       "type": "air_ground",
@@ -2444,7 +3137,10 @@
       "capital": "Semarang",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Semarang → Kab. Kendal",
-      "id": "r203"
+      "id": "r203",
+      "options": {
+        "adminCode": "3324"
+      }
     },
     {
       "type": "air_ground",
@@ -2454,7 +3150,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Klaten",
-      "id": "r204"
+      "id": "r204",
+      "options": {
+        "adminCode": "3310"
+      }
     },
     {
       "type": "air_ground",
@@ -2464,7 +3163,10 @@
       "capital": "Semarang",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Semarang → Kab. Kudus",
-      "id": "r205"
+      "id": "r205",
+      "options": {
+        "adminCode": "3319"
+      }
     },
     {
       "type": "air_ground",
@@ -2474,7 +3176,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Magelang",
-      "id": "r206"
+      "id": "r206",
+      "options": {
+        "adminCode": "3308"
+      }
     },
     {
       "type": "air_ground",
@@ -2484,7 +3189,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Pati",
-      "id": "r207"
+      "id": "r207",
+      "options": {
+        "adminCode": "3318"
+      }
     },
     {
       "type": "air_ground",
@@ -2494,7 +3202,10 @@
       "capital": "Semarang",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Semarang → Kab. Pekalongan",
-      "id": "r208"
+      "id": "r208",
+      "options": {
+        "adminCode": "3326"
+      }
     },
     {
       "type": "air_ground",
@@ -2504,7 +3215,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Pemalang",
-      "id": "r209"
+      "id": "r209",
+      "options": {
+        "adminCode": "3327"
+      }
     },
     {
       "type": "air_ground",
@@ -2514,7 +3228,10 @@
       "capital": "Semarang",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Semarang → Kab. Purbalingga",
-      "id": "r210"
+      "id": "r210",
+      "options": {
+        "adminCode": "3303"
+      }
     },
     {
       "type": "air_ground",
@@ -2524,7 +3241,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Purworejo",
-      "id": "r211"
+      "id": "r211",
+      "options": {
+        "adminCode": "3306"
+      }
     },
     {
       "type": "air_ground",
@@ -2534,7 +3254,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Rembang",
-      "id": "r212"
+      "id": "r212",
+      "options": {
+        "adminCode": "3317"
+      }
     },
     {
       "type": "air_ground",
@@ -2544,7 +3267,10 @@
       "capital": "Semarang",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Semarang → Kab. Semarang",
-      "id": "r213"
+      "id": "r213",
+      "options": {
+        "adminCode": "3322"
+      }
     },
     {
       "type": "air_ground",
@@ -2554,7 +3280,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Sragen",
-      "id": "r214"
+      "id": "r214",
+      "options": {
+        "adminCode": "3314"
+      }
     },
     {
       "type": "air_ground",
@@ -2564,7 +3293,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Sukoharjo",
-      "id": "r215"
+      "id": "r215",
+      "options": {
+        "adminCode": "3311"
+      }
     },
     {
       "type": "air_ground",
@@ -2574,7 +3306,10 @@
       "capital": "Semarang",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Semarang → Kab. Tegal",
-      "id": "r216"
+      "id": "r216",
+      "options": {
+        "adminCode": "3328"
+      }
     },
     {
       "type": "air_ground",
@@ -2584,7 +3319,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kab. Temanggung",
-      "id": "r217"
+      "id": "r217",
+      "options": {
+        "adminCode": "3323"
+      }
     },
     {
       "type": "air_ground",
@@ -2594,7 +3332,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Wonogiri",
-      "id": "r218"
+      "id": "r218",
+      "options": {
+        "adminCode": "3312"
+      }
     },
     {
       "type": "air_ground",
@@ -2604,7 +3345,10 @@
       "capital": "Semarang",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Semarang → Kab. Wonosobo",
-      "id": "r219"
+      "id": "r219",
+      "options": {
+        "adminCode": "3307"
+      }
     },
     {
       "type": "air_ground",
@@ -2614,7 +3358,10 @@
       "capital": "Semarang",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Semarang → Kota Magelang",
-      "id": "r220"
+      "id": "r220",
+      "options": {
+        "adminCode": "3371"
+      }
     },
     {
       "type": "air_ground",
@@ -2624,7 +3371,10 @@
       "capital": "Semarang",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Semarang → Kota Pekalongan",
-      "id": "r221"
+      "id": "r221",
+      "options": {
+        "adminCode": "3375"
+      }
     },
     {
       "type": "air_ground",
@@ -2634,7 +3384,10 @@
       "capital": "Semarang",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Semarang → Kota Salatiga",
-      "id": "r222"
+      "id": "r222",
+      "options": {
+        "adminCode": "3373"
+      }
     },
     {
       "type": "air_ground",
@@ -2644,7 +3397,10 @@
       "capital": "Semarang",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Semarang → Kota Tegal",
-      "id": "r223"
+      "id": "r223",
+      "options": {
+        "adminCode": "3376"
+      }
     },
     {
       "type": "air_ground",
@@ -2654,7 +3410,10 @@
       "capital": "Yogyakarta",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Yogyakarta → Kab. Bantul",
-      "id": "r224"
+      "id": "r224",
+      "options": {
+        "adminCode": "3402"
+      }
     },
     {
       "type": "air_ground",
@@ -2664,7 +3423,10 @@
       "capital": "Yogyakarta",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Yogyakarta → Kab. Gunung Kidul",
-      "id": "r225"
+      "id": "r225",
+      "options": {
+        "adminCode": "3403"
+      }
     },
     {
       "type": "air_ground",
@@ -2674,7 +3436,10 @@
       "capital": "Yogyakarta",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Yogyakarta → Kab. Kulon Progo",
-      "id": "r226"
+      "id": "r226",
+      "options": {
+        "adminCode": "3401"
+      }
     },
     {
       "type": "air_ground",
@@ -2684,7 +3449,10 @@
       "capital": "Yogyakarta",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Yogyakarta → Kab. Sleman",
-      "id": "r227"
+      "id": "r227",
+      "options": {
+        "adminCode": "3404"
+      }
     },
     {
       "type": "air_ground",
@@ -2694,7 +3462,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kab. Bangkalan",
-      "id": "r228"
+      "id": "r228",
+      "options": {
+        "adminCode": "3526"
+      }
     },
     {
       "type": "air_ground",
@@ -2704,7 +3475,10 @@
       "capital": "Surabaya",
       "groundRate": 285000,
       "routeLabel": "Jakarta → Surabaya → Kab. Banyuwangi",
-      "id": "r229"
+      "id": "r229",
+      "options": {
+        "adminCode": "3510"
+      }
     },
     {
       "type": "air_ground",
@@ -2714,7 +3488,10 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kab. Blitar",
-      "id": "r230"
+      "id": "r230",
+      "options": {
+        "adminCode": "3505"
+      }
     },
     {
       "type": "air_ground",
@@ -2724,7 +3501,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kab. Bojonegoro",
-      "id": "r231"
+      "id": "r231",
+      "options": {
+        "adminCode": "3522"
+      }
     },
     {
       "type": "air_ground",
@@ -2734,7 +3514,10 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kab. Bondowoso",
-      "id": "r232"
+      "id": "r232",
+      "options": {
+        "adminCode": "3511"
+      }
     },
     {
       "type": "air_ground",
@@ -2744,7 +3527,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kab. Gresik",
-      "id": "r233"
+      "id": "r233",
+      "options": {
+        "adminCode": "3525"
+      }
     },
     {
       "type": "air_ground",
@@ -2754,7 +3540,10 @@
       "capital": "Surabaya",
       "groundRate": 261000,
       "routeLabel": "Jakarta → Surabaya → Kab. Jember",
-      "id": "r234"
+      "id": "r234",
+      "options": {
+        "adminCode": "3509"
+      }
     },
     {
       "type": "air_ground",
@@ -2764,7 +3553,10 @@
       "capital": "Surabaya",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Surabaya → Kab. Jombang",
-      "id": "r235"
+      "id": "r235",
+      "options": {
+        "adminCode": "3517"
+      }
     },
     {
       "type": "air_ground",
@@ -2774,7 +3566,10 @@
       "capital": "Surabaya",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Surabaya → Kab. Kediri",
-      "id": "r236"
+      "id": "r236",
+      "options": {
+        "adminCode": "3506"
+      }
     },
     {
       "type": "air_ground",
@@ -2784,7 +3579,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kab. Lamongan",
-      "id": "r237"
+      "id": "r237",
+      "options": {
+        "adminCode": "3524"
+      }
     },
     {
       "type": "air_ground",
@@ -2794,7 +3592,10 @@
       "capital": "Surabaya",
       "groundRate": 261000,
       "routeLabel": "Jakarta → Surabaya → Kab. Lumajang",
-      "id": "r238"
+      "id": "r238",
+      "options": {
+        "adminCode": "3508"
+      }
     },
     {
       "type": "air_ground",
@@ -2804,7 +3605,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kab. Madiun",
-      "id": "r239"
+      "id": "r239",
+      "options": {
+        "adminCode": "3519"
+      }
     },
     {
       "type": "air_ground",
@@ -2814,7 +3618,10 @@
       "capital": "Surabaya",
       "groundRate": 253000,
       "routeLabel": "Jakarta → Surabaya → Kab. Magetan",
-      "id": "r240"
+      "id": "r240",
+      "options": {
+        "adminCode": "3520"
+      }
     },
     {
       "type": "air_ground",
@@ -2824,7 +3631,10 @@
       "capital": "Surabaya",
       "groundRate": 228000,
       "routeLabel": "Jakarta → Surabaya → Kab. Malang",
-      "id": "r241"
+      "id": "r241",
+      "options": {
+        "adminCode": "3507"
+      }
     },
     {
       "type": "air_ground",
@@ -2834,7 +3644,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kab. Mojokerto",
-      "id": "r242"
+      "id": "r242",
+      "options": {
+        "adminCode": "3516"
+      }
     },
     {
       "type": "air_ground",
@@ -2844,7 +3657,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kab. Nganjuk",
-      "id": "r243"
+      "id": "r243",
+      "options": {
+        "adminCode": "3518"
+      }
     },
     {
       "type": "air_ground",
@@ -2854,7 +3670,10 @@
       "capital": "Surabaya",
       "groundRate": 253000,
       "routeLabel": "Jakarta → Surabaya → Kab. Ngawi",
-      "id": "r244"
+      "id": "r244",
+      "options": {
+        "adminCode": "3521"
+      }
     },
     {
       "type": "air_ground",
@@ -2864,7 +3683,10 @@
       "capital": "Surabaya",
       "groundRate": 285000,
       "routeLabel": "Jakarta → Surabaya → Kab. Pacitan",
-      "id": "r245"
+      "id": "r245",
+      "options": {
+        "adminCode": "3501"
+      }
     },
     {
       "type": "air_ground",
@@ -2874,7 +3696,10 @@
       "capital": "Surabaya",
       "groundRate": 243000,
       "routeLabel": "Jakarta → Surabaya → Kab. Pamekasan",
-      "id": "r246"
+      "id": "r246",
+      "options": {
+        "adminCode": "3528"
+      }
     },
     {
       "type": "air_ground",
@@ -2884,7 +3709,10 @@
       "capital": "Surabaya",
       "groundRate": 228000,
       "routeLabel": "Jakarta → Surabaya → Kab. Pasuruan",
-      "id": "r247"
+      "id": "r247",
+      "options": {
+        "adminCode": "3514"
+      }
     },
     {
       "type": "air_ground",
@@ -2894,7 +3722,10 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kab. Ponorogo",
-      "id": "r248"
+      "id": "r248",
+      "options": {
+        "adminCode": "3502"
+      }
     },
     {
       "type": "air_ground",
@@ -2904,7 +3735,10 @@
       "capital": "Surabaya",
       "groundRate": 228000,
       "routeLabel": "Jakarta → Surabaya → Kab. Probolinggo",
-      "id": "r249"
+      "id": "r249",
+      "options": {
+        "adminCode": "3513"
+      }
     },
     {
       "type": "air_ground",
@@ -2914,7 +3748,10 @@
       "capital": "Surabaya",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Surabaya → Kab. Sampang",
-      "id": "r250"
+      "id": "r250",
+      "options": {
+        "adminCode": "3527"
+      }
     },
     {
       "type": "air_ground",
@@ -2924,7 +3761,10 @@
       "capital": "Surabaya",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Surabaya → Kab. Sidoarjo",
-      "id": "r251"
+      "id": "r251",
+      "options": {
+        "adminCode": "3515"
+      }
     },
     {
       "type": "air_ground",
@@ -2934,7 +3774,10 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kab. Situbondo",
-      "id": "r252"
+      "id": "r252",
+      "options": {
+        "adminCode": "3512"
+      }
     },
     {
       "type": "air_ground",
@@ -2944,7 +3787,10 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kab. Sumenep",
-      "id": "r253"
+      "id": "r253",
+      "options": {
+        "adminCode": "3529"
+      }
     },
     {
       "type": "air_ground",
@@ -2954,7 +3800,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kab. Trenggalek",
-      "id": "r254"
+      "id": "r254",
+      "options": {
+        "adminCode": "3503"
+      }
     },
     {
       "type": "air_ground",
@@ -2964,7 +3813,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kab. Tuban",
-      "id": "r255"
+      "id": "r255",
+      "options": {
+        "adminCode": "3523"
+      }
     },
     {
       "type": "air_ground",
@@ -2974,7 +3826,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kab. Tulungagung",
-      "id": "r256"
+      "id": "r256",
+      "options": {
+        "adminCode": "3504"
+      }
     },
     {
       "type": "air_ground",
@@ -2984,7 +3839,10 @@
       "capital": "Surabaya",
       "groundRate": 242000,
       "routeLabel": "Jakarta → Surabaya → Kota Batu",
-      "id": "r257"
+      "id": "r257",
+      "options": {
+        "adminCode": "3579"
+      }
     },
     {
       "type": "air_ground",
@@ -2994,17 +3852,23 @@
       "capital": "Surabaya",
       "groundRate": 255000,
       "routeLabel": "Jakarta → Surabaya → Kota Blitar",
-      "id": "r258"
+      "id": "r258",
+      "options": {
+        "adminCode": "3572"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kota Bojonegoro",
+      "label": "Bojonegoro (nama kota pada SBM)",
       "province": "JAWA TIMUR",
       "gateway": "SURABAYA",
       "capital": "Surabaya",
       "groundRate": 225000,
-      "routeLabel": "Jakarta → Surabaya → Kota Bojonegoro",
-      "id": "r259"
+      "routeLabel": "Jakarta → Surabaya → Bojonegoro (nama kota pada SBM)",
+      "id": "r259",
+      "aliases": [
+        "Kota Bojonegoro"
+      ]
     },
     {
       "type": "air_ground",
@@ -3014,7 +3878,10 @@
       "capital": "Surabaya",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Surabaya → Kota Kediri",
-      "id": "r260"
+      "id": "r260",
+      "options": {
+        "adminCode": "3571"
+      }
     },
     {
       "type": "air_ground",
@@ -3024,7 +3891,10 @@
       "capital": "Surabaya",
       "groundRate": 245000,
       "routeLabel": "Jakarta → Surabaya → Kota Madiun",
-      "id": "r261"
+      "id": "r261",
+      "options": {
+        "adminCode": "3577"
+      }
     },
     {
       "type": "air_ground",
@@ -3034,7 +3904,10 @@
       "capital": "Surabaya",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Surabaya → Kota Mojokerto",
-      "id": "r262"
+      "id": "r262",
+      "options": {
+        "adminCode": "3576"
+      }
     },
     {
       "type": "air_ground",
@@ -3044,7 +3917,10 @@
       "capital": "Surabaya",
       "groundRate": 228000,
       "routeLabel": "Jakarta → Surabaya → Kota Probolinggo",
-      "id": "r263"
+      "id": "r263",
+      "options": {
+        "adminCode": "3574"
+      }
     },
     {
       "type": "air_ground",
@@ -3054,7 +3930,10 @@
       "capital": "Denpasar",
       "groundRate": 188000,
       "routeLabel": "Jakarta → Denpasar → Kab. Badung",
-      "id": "r264"
+      "id": "r264",
+      "options": {
+        "adminCode": "5103"
+      }
     },
     {
       "type": "air_ground",
@@ -3064,7 +3943,10 @@
       "capital": "Denpasar",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Denpasar → Kab. Bangli",
-      "id": "r265"
+      "id": "r265",
+      "options": {
+        "adminCode": "5106"
+      }
     },
     {
       "type": "air_ground",
@@ -3074,7 +3956,10 @@
       "capital": "Denpasar",
       "groundRate": 265000,
       "routeLabel": "Jakarta → Denpasar → Kab. Buleleng",
-      "id": "r266"
+      "id": "r266",
+      "options": {
+        "adminCode": "5108"
+      }
     },
     {
       "type": "air_ground",
@@ -3084,7 +3969,10 @@
       "capital": "Denpasar",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Denpasar → Kab. Gianyar",
-      "id": "r267"
+      "id": "r267",
+      "options": {
+        "adminCode": "5104"
+      }
     },
     {
       "type": "air_ground",
@@ -3094,7 +3982,10 @@
       "capital": "Denpasar",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Denpasar → Kab. Jembrana",
-      "id": "r268"
+      "id": "r268",
+      "options": {
+        "adminCode": "5101"
+      }
     },
     {
       "type": "air_ground",
@@ -3104,7 +3995,10 @@
       "capital": "Denpasar",
       "groundRate": 263000,
       "routeLabel": "Jakarta → Denpasar → Kab. Karangasem",
-      "id": "r269"
+      "id": "r269",
+      "options": {
+        "adminCode": "5107"
+      }
     },
     {
       "type": "air_ground",
@@ -3114,7 +4008,10 @@
       "capital": "Denpasar",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Denpasar → Kab. Tabanan",
-      "id": "r270"
+      "id": "r270",
+      "options": {
+        "adminCode": "5102"
+      }
     },
     {
       "type": "air_ground",
@@ -3124,7 +4021,10 @@
       "capital": "Mataram",
       "groundRate": 325000,
       "routeLabel": "Jakarta → Mataram → Kab. Lombok Barat",
-      "id": "r271"
+      "id": "r271",
+      "options": {
+        "adminCode": "5201"
+      }
     },
     {
       "type": "air_ground",
@@ -3134,7 +4034,10 @@
       "capital": "Mataram",
       "groundRate": 450000,
       "routeLabel": "Jakarta → Mataram → Kab. Lombok Tengah",
-      "id": "r272"
+      "id": "r272",
+      "options": {
+        "adminCode": "5202"
+      }
     },
     {
       "type": "air_ground",
@@ -3144,7 +4047,10 @@
       "capital": "Mataram",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Mataram → Kab. Lombok Timur",
-      "id": "r273"
+      "id": "r273",
+      "options": {
+        "adminCode": "5203"
+      }
     },
     {
       "type": "air_ground",
@@ -3154,7 +4060,10 @@
       "capital": "Kupang",
       "groundRate": 325000,
       "routeLabel": "Jakarta → Kupang → Kab. Belu",
-      "id": "r274"
+      "id": "r274",
+      "options": {
+        "adminCode": "5306"
+      }
     },
     {
       "type": "air_ground",
@@ -3164,7 +4073,10 @@
       "capital": "Kupang",
       "groundRate": 175000,
       "routeLabel": "Jakarta → Kupang → Kab. Kupang",
-      "id": "r275"
+      "id": "r275",
+      "options": {
+        "adminCode": "5303"
+      }
     },
     {
       "type": "air_ground",
@@ -3174,7 +4086,10 @@
       "capital": "Kupang",
       "groundRate": 218000,
       "routeLabel": "Jakarta → Kupang → Kab. Timor Tengah Selatan",
-      "id": "r276"
+      "id": "r276",
+      "options": {
+        "adminCode": "5304"
+      }
     },
     {
       "type": "air_ground",
@@ -3184,7 +4099,10 @@
       "capital": "Kupang",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Kupang → Kab. Timor Tengah Utara",
-      "id": "r277"
+      "id": "r277",
+      "options": {
+        "adminCode": "5305"
+      }
     },
     {
       "type": "air_ground",
@@ -3194,7 +4112,10 @@
       "capital": "Pontianak",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Pontianak → Kab. Bengkayang",
-      "id": "r278"
+      "id": "r278",
+      "options": {
+        "adminCode": "6102"
+      }
     },
     {
       "type": "air_ground",
@@ -3204,7 +4125,10 @@
       "capital": "Pontianak",
       "groundRate": 550000,
       "routeLabel": "Jakarta → Pontianak → Kab. Kapuas Hulu",
-      "id": "r279"
+      "id": "r279",
+      "options": {
+        "adminCode": "6108"
+      }
     },
     {
       "type": "air_ground",
@@ -3214,7 +4138,10 @@
       "capital": "Pontianak",
       "groundRate": 550000,
       "routeLabel": "Jakarta → Pontianak → Kab. Kayong Utara",
-      "id": "r280"
+      "id": "r280",
+      "options": {
+        "adminCode": "6111"
+      }
     },
     {
       "type": "air_ground",
@@ -3224,7 +4151,10 @@
       "capital": "Pontianak",
       "groundRate": 550000,
       "routeLabel": "Jakarta → Pontianak → Kab. Ketapang",
-      "id": "r281"
+      "id": "r281",
+      "options": {
+        "adminCode": "6106"
+      }
     },
     {
       "type": "air_ground",
@@ -3234,7 +4164,10 @@
       "capital": "Pontianak",
       "groundRate": 185000,
       "routeLabel": "Jakarta → Pontianak → Kab. Kubu Raya",
-      "id": "r282"
+      "id": "r282",
+      "options": {
+        "adminCode": "6112"
+      }
     },
     {
       "type": "air_ground",
@@ -3244,7 +4177,10 @@
       "capital": "Pontianak",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Pontianak → Kab. Landak",
-      "id": "r283"
+      "id": "r283",
+      "options": {
+        "adminCode": "6103"
+      }
     },
     {
       "type": "air_ground",
@@ -3254,7 +4190,10 @@
       "capital": "Pontianak",
       "groundRate": 430000,
       "routeLabel": "Jakarta → Pontianak → Kab. Melawi",
-      "id": "r284"
+      "id": "r284",
+      "options": {
+        "adminCode": "6110"
+      }
     },
     {
       "type": "air_ground",
@@ -3264,7 +4203,10 @@
       "capital": "Pontianak",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Pontianak → Kab. Mempawah",
-      "id": "r285"
+      "id": "r285",
+      "options": {
+        "adminCode": "6104"
+      }
     },
     {
       "type": "air_ground",
@@ -3274,7 +4216,10 @@
       "capital": "Pontianak",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Pontianak → Kab. Sambas",
-      "id": "r286"
+      "id": "r286",
+      "options": {
+        "adminCode": "6101"
+      }
     },
     {
       "type": "air_ground",
@@ -3284,7 +4229,10 @@
       "capital": "Pontianak",
       "groundRate": 303000,
       "routeLabel": "Jakarta → Pontianak → Kab. Sanggau",
-      "id": "r287"
+      "id": "r287",
+      "options": {
+        "adminCode": "6105"
+      }
     },
     {
       "type": "air_ground",
@@ -3294,7 +4242,10 @@
       "capital": "Pontianak",
       "groundRate": 343000,
       "routeLabel": "Jakarta → Pontianak → Kab. Sekadau",
-      "id": "r288"
+      "id": "r288",
+      "options": {
+        "adminCode": "6109"
+      }
     },
     {
       "type": "air_ground",
@@ -3304,7 +4255,10 @@
       "capital": "Pontianak",
       "groundRate": 392000,
       "routeLabel": "Jakarta → Pontianak → Kab. Sintang",
-      "id": "r289"
+      "id": "r289",
+      "options": {
+        "adminCode": "6107"
+      }
     },
     {
       "type": "air_ground",
@@ -3314,7 +4268,10 @@
       "capital": "Pontianak",
       "groundRate": 257000,
       "routeLabel": "Jakarta → Pontianak → Kota Singkawang",
-      "id": "r290"
+      "id": "r290",
+      "options": {
+        "adminCode": "6172"
+      }
     },
     {
       "type": "air_ground",
@@ -3324,7 +4281,10 @@
       "capital": "Palangkaraya",
       "groundRate": 290000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Barito Selatan",
-      "id": "r291"
+      "id": "r291",
+      "options": {
+        "adminCode": "6204"
+      }
     },
     {
       "type": "air_ground",
@@ -3334,7 +4294,10 @@
       "capital": "Palangkaraya",
       "groundRate": 333000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Barito Timur",
-      "id": "r292"
+      "id": "r292",
+      "options": {
+        "adminCode": "6212"
+      }
     },
     {
       "type": "air_ground",
@@ -3344,7 +4307,10 @@
       "capital": "Palangkaraya",
       "groundRate": 425000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Barito Utara",
-      "id": "r293"
+      "id": "r293",
+      "options": {
+        "adminCode": "6205"
+      }
     },
     {
       "type": "air_ground",
@@ -3354,7 +4320,10 @@
       "capital": "Palangkaraya",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Gunung Mas",
-      "id": "r294"
+      "id": "r294",
+      "options": {
+        "adminCode": "6211"
+      }
     },
     {
       "type": "air_ground",
@@ -3364,7 +4333,10 @@
       "capital": "Palangkaraya",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Kapuas",
-      "id": "r295"
+      "id": "r295",
+      "options": {
+        "adminCode": "6203"
+      }
     },
     {
       "type": "air_ground",
@@ -3374,7 +4346,10 @@
       "capital": "Palangkaraya",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Katingan",
-      "id": "r296"
+      "id": "r296",
+      "options": {
+        "adminCode": "6209"
+      }
     },
     {
       "type": "air_ground",
@@ -3384,7 +4359,10 @@
       "capital": "Palangkaraya",
       "groundRate": 425000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Kotawaringin Barat",
-      "id": "r297"
+      "id": "r297",
+      "options": {
+        "adminCode": "6201"
+      }
     },
     {
       "type": "air_ground",
@@ -3394,7 +4372,10 @@
       "capital": "Palangkaraya",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Kotawaringin Timur",
-      "id": "r298"
+      "id": "r298",
+      "options": {
+        "adminCode": "6202"
+      }
     },
     {
       "type": "air_ground",
@@ -3404,7 +4385,10 @@
       "capital": "Palangkaraya",
       "groundRate": 525000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Lamandau",
-      "id": "r299"
+      "id": "r299",
+      "options": {
+        "adminCode": "6207"
+      }
     },
     {
       "type": "air_ground",
@@ -3414,17 +4398,27 @@
       "capital": "Palangkaraya",
       "groundRate": 448000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Murung Raya",
-      "id": "r300"
+      "id": "r300",
+      "options": {
+        "adminCode": "6213"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Pulau Pisau",
+      "label": "Kab. Pulang Pisau",
       "province": "KALIMANTAN TENGAH",
       "gateway": "PALANGKARAYA",
       "capital": "Palangkaraya",
       "groundRate": 250000,
-      "routeLabel": "Jakarta → Palangkaraya → Kab. Pulau Pisau",
-      "id": "r301"
+      "routeLabel": "Jakarta → Palangkaraya → Kab. Pulang Pisau",
+      "id": "r301",
+      "options": {
+        "adminCode": "6210"
+      },
+      "aliases": [
+        "Kab. Pulau Pisau",
+        "Kab. Pulang Pisau"
+      ]
     },
     {
       "type": "air_ground",
@@ -3434,7 +4428,10 @@
       "capital": "Palangkaraya",
       "groundRate": 328000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Seruyan",
-      "id": "r302"
+      "id": "r302",
+      "options": {
+        "adminCode": "6208"
+      }
     },
     {
       "type": "air_ground",
@@ -3444,7 +4441,10 @@
       "capital": "Palangkaraya",
       "groundRate": 525000,
       "routeLabel": "Jakarta → Palangkaraya → Kab. Sukamara",
-      "id": "r303"
+      "id": "r303",
+      "options": {
+        "adminCode": "6206"
+      }
     },
     {
       "type": "air_ground",
@@ -3454,7 +4454,10 @@
       "capital": "Banjarmasin",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Balangan",
-      "id": "r304"
+      "id": "r304",
+      "options": {
+        "adminCode": "6311"
+      }
     },
     {
       "type": "air_ground",
@@ -3464,7 +4467,10 @@
       "capital": "Banjarmasin",
       "groundRate": 170000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Banjar",
-      "id": "r305"
+      "id": "r305",
+      "options": {
+        "adminCode": "6303"
+      }
     },
     {
       "type": "air_ground",
@@ -3474,7 +4480,10 @@
       "capital": "Banjarmasin",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Barito Kuala",
-      "id": "r306"
+      "id": "r306",
+      "options": {
+        "adminCode": "6304"
+      }
     },
     {
       "type": "air_ground",
@@ -3484,7 +4493,10 @@
       "capital": "Banjarmasin",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Hulu Sungai Selatan",
-      "id": "r307"
+      "id": "r307",
+      "options": {
+        "adminCode": "6306"
+      }
     },
     {
       "type": "air_ground",
@@ -3494,7 +4506,10 @@
       "capital": "Banjarmasin",
       "groundRate": 212000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Hulu Sungai Tengah",
-      "id": "r308"
+      "id": "r308",
+      "options": {
+        "adminCode": "6307"
+      }
     },
     {
       "type": "air_ground",
@@ -3504,7 +4519,10 @@
       "capital": "Banjarmasin",
       "groundRate": 218000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Hulu Sungai Utara",
-      "id": "r309"
+      "id": "r309",
+      "options": {
+        "adminCode": "6308"
+      }
     },
     {
       "type": "air_ground",
@@ -3514,7 +4532,10 @@
       "capital": "Banjarmasin",
       "groundRate": 290000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Kota Baru",
-      "id": "r310"
+      "id": "r310",
+      "options": {
+        "adminCode": "6302"
+      }
     },
     {
       "type": "air_ground",
@@ -3524,7 +4545,10 @@
       "capital": "Banjarmasin",
       "groundRate": 234000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Tabalong",
-      "id": "r311"
+      "id": "r311",
+      "options": {
+        "adminCode": "6309"
+      }
     },
     {
       "type": "air_ground",
@@ -3534,7 +4558,10 @@
       "capital": "Banjarmasin",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Tanah Bumbu",
-      "id": "r312"
+      "id": "r312",
+      "options": {
+        "adminCode": "6310"
+      }
     },
     {
       "type": "air_ground",
@@ -3544,7 +4571,10 @@
       "capital": "Banjarmasin",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Tanah Laut",
-      "id": "r313"
+      "id": "r313",
+      "options": {
+        "adminCode": "6301"
+      }
     },
     {
       "type": "air_ground",
@@ -3554,7 +4584,10 @@
       "capital": "Banjarmasin",
       "groundRate": 189000,
       "routeLabel": "Jakarta → Banjarmasin → Kab. Tapin",
-      "id": "r314"
+      "id": "r314",
+      "options": {
+        "adminCode": "6305"
+      }
     },
     {
       "type": "air_ground",
@@ -3564,7 +4597,10 @@
       "capital": "Banjarmasin",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Banjarmasin → Kota Banjarbaru",
-      "id": "r315"
+      "id": "r315",
+      "options": {
+        "adminCode": "6372"
+      }
     },
     {
       "type": "manual_ground",
@@ -3574,7 +4610,11 @@
       "capital": "Samarinda",
       "groundRate": 1500000,
       "routeLabel": "Jakarta → Samarinda → Kab. Kutai Barat",
-      "id": "r316"
+      "id": "r316",
+      "options": {
+        "adminCode": "6402",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -3584,7 +4624,11 @@
       "capital": "Samarinda",
       "groundRate": 500000,
       "routeLabel": "Jakarta → Samarinda → Kab. Kutai Kartanegara",
-      "id": "r317"
+      "id": "r317",
+      "options": {
+        "adminCode": "6403",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -3594,7 +4638,11 @@
       "capital": "Samarinda",
       "groundRate": 1350000,
       "routeLabel": "Jakarta → Samarinda → Kab. Kutai Timur",
-      "id": "r318"
+      "id": "r318",
+      "options": {
+        "adminCode": "6404",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -3604,7 +4652,11 @@
       "capital": "Samarinda",
       "groundRate": 1650000,
       "routeLabel": "Jakarta → Samarinda → Kab. Paser",
-      "id": "r319"
+      "id": "r319",
+      "options": {
+        "adminCode": "6401",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -3614,7 +4666,11 @@
       "capital": "Samarinda",
       "groundRate": 650000,
       "routeLabel": "Jakarta → Samarinda → Kab. Penajam Paser Utara",
-      "id": "r320"
+      "id": "r320",
+      "options": {
+        "adminCode": "6409",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -3624,7 +4680,11 @@
       "capital": "Samarinda",
       "groundRate": 600000,
       "routeLabel": "Jakarta → Samarinda → Kota Bontang",
-      "id": "r321"
+      "id": "r321",
+      "options": {
+        "adminCode": "6474",
+        "viaAvailable": true
+      }
     },
     {
       "type": "air_ground",
@@ -3634,7 +4694,10 @@
       "capital": "Manado",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Manado → Kab. Bolaang Mongondow",
-      "id": "r322"
+      "id": "r322",
+      "options": {
+        "adminCode": "7101"
+      }
     },
     {
       "type": "air_ground",
@@ -3644,7 +4707,10 @@
       "capital": "Manado",
       "groundRate": 275000,
       "routeLabel": "Jakarta → Manado → Kab. Bolaang Mongondow Selatan",
-      "id": "r323"
+      "id": "r323",
+      "options": {
+        "adminCode": "7110"
+      }
     },
     {
       "type": "air_ground",
@@ -3654,7 +4720,10 @@
       "capital": "Manado",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Manado → Kab. Bolaang Mongondow Timur",
-      "id": "r324"
+      "id": "r324",
+      "options": {
+        "adminCode": "7111"
+      }
     },
     {
       "type": "air_ground",
@@ -3664,7 +4733,10 @@
       "capital": "Manado",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Manado → Kab. Bolaang Mongondow Utara",
-      "id": "r325"
+      "id": "r325",
+      "options": {
+        "adminCode": "7107"
+      }
     },
     {
       "type": "air_ground",
@@ -3674,7 +4746,10 @@
       "capital": "Manado",
       "groundRate": 180000,
       "routeLabel": "Jakarta → Manado → Kab. Minahasa",
-      "id": "r326"
+      "id": "r326",
+      "options": {
+        "adminCode": "7102"
+      }
     },
     {
       "type": "air_ground",
@@ -3684,7 +4759,10 @@
       "capital": "Manado",
       "groundRate": 180000,
       "routeLabel": "Jakarta → Manado → Kab. Minahasa Selatan",
-      "id": "r327"
+      "id": "r327",
+      "options": {
+        "adminCode": "7105"
+      }
     },
     {
       "type": "air_ground",
@@ -3694,7 +4772,10 @@
       "capital": "Manado",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Manado → Kab. Minahasa Tenggara",
-      "id": "r328"
+      "id": "r328",
+      "options": {
+        "adminCode": "7109"
+      }
     },
     {
       "type": "air_ground",
@@ -3704,7 +4785,10 @@
       "capital": "Manado",
       "groundRate": 175000,
       "routeLabel": "Jakarta → Manado → Kab. Minahasa Utara",
-      "id": "r329"
+      "id": "r329",
+      "options": {
+        "adminCode": "7106"
+      }
     },
     {
       "type": "air_ground",
@@ -3714,7 +4798,10 @@
       "capital": "Manado",
       "groundRate": 175000,
       "routeLabel": "Jakarta → Manado → Kota Bitung",
-      "id": "r330"
+      "id": "r330",
+      "options": {
+        "adminCode": "7172"
+      }
     },
     {
       "type": "air_ground",
@@ -3724,7 +4811,10 @@
       "capital": "Manado",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Manado → Kota Kotamobagu",
-      "id": "r331"
+      "id": "r331",
+      "options": {
+        "adminCode": "7174"
+      }
     },
     {
       "type": "air_ground",
@@ -3734,7 +4824,10 @@
       "capital": "Manado",
       "groundRate": 170000,
       "routeLabel": "Jakarta → Manado → Kota Tomohon",
-      "id": "r332"
+      "id": "r332",
+      "options": {
+        "adminCode": "7173"
+      }
     },
     {
       "type": "air_ground",
@@ -3744,7 +4837,10 @@
       "capital": "Gorontalo",
       "groundRate": 400000,
       "routeLabel": "Jakarta → Gorontalo → Kab. Boalemo",
-      "id": "r333"
+      "id": "r333",
+      "options": {
+        "adminCode": "7501"
+      }
     },
     {
       "type": "air_ground",
@@ -3754,7 +4850,10 @@
       "capital": "Gorontalo",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Gorontalo → Kab. Gorontalo",
-      "id": "r334"
+      "id": "r334",
+      "options": {
+        "adminCode": "7502"
+      }
     },
     {
       "type": "air_ground",
@@ -3764,17 +4863,26 @@
       "capital": "Gorontalo",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Gorontalo → Kab. Gorontalo Utara",
-      "id": "r335"
+      "id": "r335",
+      "options": {
+        "adminCode": "7505"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Pahuwato",
+      "label": "Kab. Pohuwato",
       "province": "GORONTALO",
       "gateway": "GORONTALO",
       "capital": "Gorontalo",
       "groundRate": 650000,
-      "routeLabel": "Jakarta → Gorontalo → Kab. Pahuwato",
-      "id": "r336"
+      "routeLabel": "Jakarta → Gorontalo → Kab. Pohuwato",
+      "id": "r336",
+      "aliases": [
+        "Kab. Pahuwato"
+      ],
+      "options": {
+        "adminCode": "7503"
+      }
     },
     {
       "type": "air_ground",
@@ -3784,7 +4892,10 @@
       "capital": "Mamuju",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Mamuju → Kab. Majene",
-      "id": "r337"
+      "id": "r337",
+      "options": {
+        "adminCode": "7601"
+      }
     },
     {
       "type": "air_ground",
@@ -3794,7 +4905,10 @@
       "capital": "Mamuju",
       "groundRate": 359000,
       "routeLabel": "Jakarta → Mamuju → Kab. Mamasa",
-      "id": "r338"
+      "id": "r338",
+      "options": {
+        "adminCode": "7603"
+      }
     },
     {
       "type": "air_ground",
@@ -3804,17 +4918,27 @@
       "capital": "Mamuju",
       "groundRate": 200000,
       "routeLabel": "Jakarta → Mamuju → Kab. Mamuju Tengah",
-      "id": "r339"
+      "id": "r339",
+      "options": {
+        "adminCode": "7606"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Mamuju utara",
+      "label": "Kab. Pasangkayu",
       "province": "SULAWESI BARAT",
       "gateway": "MAMUJU",
       "capital": "Mamuju",
       "groundRate": 270000,
-      "routeLabel": "Jakarta → Mamuju → Kab. Mamuju utara",
-      "id": "r340"
+      "routeLabel": "Jakarta → Mamuju → Kab. Pasangkayu",
+      "id": "r340",
+      "options": {
+        "adminCode": "7605"
+      },
+      "aliases": [
+        "Kab. Mamuju utara",
+        "Kab. Pasangkayu"
+      ]
     },
     {
       "type": "air_ground",
@@ -3824,7 +4948,10 @@
       "capital": "Mamuju",
       "groundRate": 260000,
       "routeLabel": "Jakarta → Mamuju → Kab. Polewali Mandar",
-      "id": "r341"
+      "id": "r341",
+      "options": {
+        "adminCode": "7602"
+      }
     },
     {
       "type": "air_ground",
@@ -3834,7 +4961,10 @@
       "capital": "Makassar",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Makassar → Kab. Bantaeng",
-      "id": "r342"
+      "id": "r342",
+      "options": {
+        "adminCode": "7303"
+      }
     },
     {
       "type": "air_ground",
@@ -3844,7 +4974,10 @@
       "capital": "Makassar",
       "groundRate": 210000,
       "routeLabel": "Jakarta → Makassar → Kab. Barru",
-      "id": "r343"
+      "id": "r343",
+      "options": {
+        "adminCode": "7310"
+      }
     },
     {
       "type": "air_ground",
@@ -3854,7 +4987,10 @@
       "capital": "Makassar",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Makassar → Kab. Bone",
-      "id": "r344"
+      "id": "r344",
+      "options": {
+        "adminCode": "7311"
+      }
     },
     {
       "type": "air_ground",
@@ -3864,7 +5000,10 @@
       "capital": "Makassar",
       "groundRate": 240000,
       "routeLabel": "Jakarta → Makassar → Kab. Bulukumba",
-      "id": "r345"
+      "id": "r345",
+      "options": {
+        "adminCode": "7302"
+      }
     },
     {
       "type": "air_ground",
@@ -3874,7 +5013,10 @@
       "capital": "Makassar",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Makassar → Kab. Enrekang",
-      "id": "r346"
+      "id": "r346",
+      "options": {
+        "adminCode": "7316"
+      }
     },
     {
       "type": "air_ground",
@@ -3884,7 +5026,10 @@
       "capital": "Makassar",
       "groundRate": 175000,
       "routeLabel": "Jakarta → Makassar → Kab. Gowa",
-      "id": "r347"
+      "id": "r347",
+      "options": {
+        "adminCode": "7306"
+      }
     },
     {
       "type": "air_ground",
@@ -3894,7 +5039,10 @@
       "capital": "Makassar",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Makassar → Kab. Jeneponto",
-      "id": "r348"
+      "id": "r348",
+      "options": {
+        "adminCode": "7304"
+      }
     },
     {
       "type": "air_ground",
@@ -3904,7 +5052,10 @@
       "capital": "Makassar",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Makassar → Kab. Luwu",
-      "id": "r349"
+      "id": "r349",
+      "options": {
+        "adminCode": "7317"
+      }
     },
     {
       "type": "air_ground",
@@ -3914,7 +5065,10 @@
       "capital": "Makassar",
       "groundRate": 375000,
       "routeLabel": "Jakarta → Makassar → Kab. Luwu Timur",
-      "id": "r350"
+      "id": "r350",
+      "options": {
+        "adminCode": "7325"
+      }
     },
     {
       "type": "air_ground",
@@ -3924,7 +5078,10 @@
       "capital": "Makassar",
       "groundRate": 365000,
       "routeLabel": "Jakarta → Makassar → Kab. Luwu Utara",
-      "id": "r351"
+      "id": "r351",
+      "options": {
+        "adminCode": "7322"
+      }
     },
     {
       "type": "air_ground",
@@ -3934,7 +5091,10 @@
       "capital": "Makassar",
       "groundRate": 170000,
       "routeLabel": "Jakarta → Makassar → Kab. Maros",
-      "id": "r352"
+      "id": "r352",
+      "options": {
+        "adminCode": "7308"
+      }
     },
     {
       "type": "air_ground",
@@ -3944,7 +5104,10 @@
       "capital": "Makassar",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Makassar → Kab. Pinrang",
-      "id": "r353"
+      "id": "r353",
+      "options": {
+        "adminCode": "7315"
+      }
     },
     {
       "type": "air_ground",
@@ -3954,7 +5117,10 @@
       "capital": "Makassar",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Makassar → Kab. Sidenreng Rappang",
-      "id": "r354"
+      "id": "r354",
+      "options": {
+        "adminCode": "7314"
+      }
     },
     {
       "type": "air_ground",
@@ -3964,7 +5130,10 @@
       "capital": "Makassar",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Makassar → Kab. Sinjai",
-      "id": "r355"
+      "id": "r355",
+      "options": {
+        "adminCode": "7307"
+      }
     },
     {
       "type": "air_ground",
@@ -3974,7 +5143,10 @@
       "capital": "Makassar",
       "groundRate": 235000,
       "routeLabel": "Jakarta → Makassar → Kab. Soppeng",
-      "id": "r356"
+      "id": "r356",
+      "options": {
+        "adminCode": "7312"
+      }
     },
     {
       "type": "air_ground",
@@ -3984,17 +5156,26 @@
       "capital": "Makassar",
       "groundRate": 190000,
       "routeLabel": "Jakarta → Makassar → Kab. Takalar",
-      "id": "r357"
+      "id": "r357",
+      "options": {
+        "adminCode": "7305"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Tanatoraja",
+      "label": "Kab. Tana Toraja",
       "province": "SULAWESI SELATAN",
       "gateway": "MAKASSAR",
       "capital": "Makassar",
       "groundRate": 350000,
-      "routeLabel": "Jakarta → Makassar → Kab. Tanatoraja",
-      "id": "r358"
+      "routeLabel": "Jakarta → Makassar → Kab. Tana Toraja",
+      "id": "r358",
+      "aliases": [
+        "Kab. Tanatoraja"
+      ],
+      "options": {
+        "adminCode": "7318"
+      }
     },
     {
       "type": "air_ground",
@@ -4004,7 +5185,10 @@
       "capital": "Makassar",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Makassar → Kab. Toraja Utara",
-      "id": "r359"
+      "id": "r359",
+      "options": {
+        "adminCode": "7326"
+      }
     },
     {
       "type": "air_ground",
@@ -4014,7 +5198,10 @@
       "capital": "Makassar",
       "groundRate": 230000,
       "routeLabel": "Jakarta → Makassar → Kab. Wajo",
-      "id": "r360"
+      "id": "r360",
+      "options": {
+        "adminCode": "7313"
+      }
     },
     {
       "type": "air_ground",
@@ -4024,7 +5211,10 @@
       "capital": "Makassar",
       "groundRate": 350000,
       "routeLabel": "Jakarta → Makassar → Kota Palopo",
-      "id": "r361"
+      "id": "r361",
+      "options": {
+        "adminCode": "7373"
+      }
     },
     {
       "type": "air_ground",
@@ -4034,17 +5224,23 @@
       "capital": "Makassar",
       "groundRate": 225000,
       "routeLabel": "Jakarta → Makassar → Kota Pare-Pare",
-      "id": "r362"
+      "id": "r362",
+      "options": {
+        "adminCode": "7372"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Luwuk",
+      "label": "Luwuk (nama tujuan pada SBM)",
       "province": "SULAWESI TENGAH",
       "gateway": "PALU",
       "capital": "Palu",
       "groundRate": 400000,
-      "routeLabel": "Jakarta → Palu → Kab. Luwuk",
-      "id": "r363"
+      "routeLabel": "Jakarta → Palu → Luwuk (nama tujuan pada SBM)",
+      "id": "r363",
+      "aliases": [
+        "Kab. Luwuk"
+      ]
     },
     {
       "type": "air_ground",
@@ -4054,7 +5250,10 @@
       "capital": "Palu",
       "groundRate": 472000,
       "routeLabel": "Jakarta → Palu → Kab. Buol",
-      "id": "r364"
+      "id": "r364",
+      "options": {
+        "adminCode": "7207"
+      }
     },
     {
       "type": "air_ground",
@@ -4064,7 +5263,10 @@
       "capital": "Palu",
       "groundRate": 130000,
       "routeLabel": "Jakarta → Palu → Kab. Donggala",
-      "id": "r365"
+      "id": "r365",
+      "options": {
+        "adminCode": "7205"
+      }
     },
     {
       "type": "air_ground",
@@ -4074,7 +5276,10 @@
       "capital": "Palu",
       "groundRate": 400000,
       "routeLabel": "Jakarta → Palu → Kab. Morowali",
-      "id": "r366"
+      "id": "r366",
+      "options": {
+        "adminCode": "7203"
+      }
     },
     {
       "type": "air_ground",
@@ -4084,7 +5289,10 @@
       "capital": "Palu",
       "groundRate": 400000,
       "routeLabel": "Jakarta → Palu → Kab. Morowali Utara",
-      "id": "r367"
+      "id": "r367",
+      "options": {
+        "adminCode": "7212"
+      }
     },
     {
       "type": "air_ground",
@@ -4094,7 +5302,10 @@
       "capital": "Palu",
       "groundRate": 250000,
       "routeLabel": "Jakarta → Palu → Kab. Parigi Moutong",
-      "id": "r368"
+      "id": "r368",
+      "options": {
+        "adminCode": "7208"
+      }
     },
     {
       "type": "air_ground",
@@ -4104,7 +5315,10 @@
       "capital": "Palu",
       "groundRate": 280000,
       "routeLabel": "Jakarta → Palu → Kab. Poso",
-      "id": "r369"
+      "id": "r369",
+      "options": {
+        "adminCode": "7204"
+      }
     },
     {
       "type": "air_ground",
@@ -4114,17 +5328,26 @@
       "capital": "Palu",
       "groundRate": 219000,
       "routeLabel": "Jakarta → Palu → Kab. Sigi",
-      "id": "r370"
+      "id": "r370",
+      "options": {
+        "adminCode": "7210"
+      }
     },
     {
       "type": "air_ground",
-      "label": "Kab. Tojouna-Una",
+      "label": "Kab. Tojo Una-Una",
       "province": "SULAWESI TENGAH",
       "gateway": "PALU",
       "capital": "Palu",
       "groundRate": 350000,
-      "routeLabel": "Jakarta → Palu → Kab. Tojouna-Una",
-      "id": "r371"
+      "routeLabel": "Jakarta → Palu → Kab. Tojo Una-Una",
+      "id": "r371",
+      "aliases": [
+        "Kab. Tojouna-Una"
+      ],
+      "options": {
+        "adminCode": "7209"
+      }
     },
     {
       "type": "air_ground",
@@ -4134,7 +5357,10 @@
       "capital": "Palu",
       "groundRate": 412000,
       "routeLabel": "Jakarta → Palu → Kab. Toli-Toli",
-      "id": "r372"
+      "id": "r372",
+      "options": {
+        "adminCode": "7206"
+      }
     },
     {
       "type": "air_ground",
@@ -4144,7 +5370,10 @@
       "capital": "Kendari",
       "groundRate": 355000,
       "routeLabel": "Jakarta → Kendari → Kab. Bombana",
-      "id": "r373"
+      "id": "r373",
+      "options": {
+        "adminCode": "7406"
+      }
     },
     {
       "type": "air_ground",
@@ -4154,7 +5383,10 @@
       "capital": "Kendari",
       "groundRate": 370000,
       "routeLabel": "Jakarta → Kendari → Kab. Kolaka",
-      "id": "r374"
+      "id": "r374",
+      "options": {
+        "adminCode": "7404"
+      }
     },
     {
       "type": "air_ground",
@@ -4164,7 +5396,10 @@
       "capital": "Kendari",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Kendari → Kab. Kolaka Timur",
-      "id": "r375"
+      "id": "r375",
+      "options": {
+        "adminCode": "7411"
+      }
     },
     {
       "type": "air_ground",
@@ -4174,7 +5409,10 @@
       "capital": "Kendari",
       "groundRate": 425000,
       "routeLabel": "Jakarta → Kendari → Kab. Kolaka Utara",
-      "id": "r376"
+      "id": "r376",
+      "options": {
+        "adminCode": "7408"
+      }
     },
     {
       "type": "air_ground",
@@ -4184,7 +5422,10 @@
       "capital": "Kendari",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Kendari → Kab. Konawe",
-      "id": "r377"
+      "id": "r377",
+      "options": {
+        "adminCode": "7403"
+      }
     },
     {
       "type": "air_ground",
@@ -4194,7 +5435,10 @@
       "capital": "Kendari",
       "groundRate": 305000,
       "routeLabel": "Jakarta → Kendari → Kab. Konawe Selatan",
-      "id": "r378"
+      "id": "r378",
+      "options": {
+        "adminCode": "7405"
+      }
     },
     {
       "type": "air_ground",
@@ -4204,7 +5448,10 @@
       "capital": "Kendari",
       "groundRate": 300000,
       "routeLabel": "Jakarta → Kendari → Kab. Konawe Utara",
-      "id": "r379"
+      "id": "r379",
+      "options": {
+        "adminCode": "7410"
+      }
     },
     {
       "type": "manual_ground",
@@ -4214,7 +5461,11 @@
       "capital": "Sofifi",
       "groundRate": 850000,
       "routeLabel": "Jakarta → Sofifi → Kab. Halmahera Barat",
-      "id": "r380"
+      "id": "r380",
+      "options": {
+        "adminCode": "8201",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -4224,7 +5475,11 @@
       "capital": "Sofifi",
       "groundRate": 1000000,
       "routeLabel": "Jakarta → Sofifi → Kab. Halmahera Tengah",
-      "id": "r381"
+      "id": "r381",
+      "options": {
+        "adminCode": "8202",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -4234,7 +5489,11 @@
       "capital": "Sofifi",
       "groundRate": 1250000,
       "routeLabel": "Jakarta → Sofifi → Kab. Halmahera Timur",
-      "id": "r382"
+      "id": "r382",
+      "options": {
+        "adminCode": "8206",
+        "viaAvailable": true
+      }
     },
     {
       "type": "manual_ground",
@@ -4244,7 +5503,11 @@
       "capital": "Sofifi",
       "groundRate": 900000,
       "routeLabel": "Jakarta → Sofifi → Kab. Halmahera Utara",
-      "id": "r383"
+      "id": "r383",
+      "options": {
+        "adminCode": "8205",
+        "viaAvailable": true
+      }
     },
     {
       "type": "air_ground",
@@ -4254,7 +5517,10 @@
       "capital": "Jayapura",
       "groundRate": 600000,
       "routeLabel": "Jakarta → Jayapura → Kab. Jayapura",
-      "id": "r384"
+      "id": "r384",
+      "options": {
+        "adminCode": "9403"
+      }
     },
     {
       "type": "air_ground",
@@ -4264,7 +5530,10 @@
       "capital": "Jayapura",
       "groundRate": 900000,
       "routeLabel": "Jakarta → Jayapura → Kab. Keerom",
-      "id": "r385"
+      "id": "r385",
+      "options": {
+        "adminCode": "9420"
+      }
     },
     {
       "type": "air_ground",
@@ -4274,7 +5543,10 @@
       "capital": "Jayapura",
       "groundRate": 2700000,
       "routeLabel": "Jakarta → Jayapura → Kab. Sarmi",
-      "id": "r386"
+      "id": "r386",
+      "options": {
+        "adminCode": "9419"
+      }
     },
     {
       "type": "air_ground",
@@ -4284,7 +5556,10 @@
       "capital": "Manokwari",
       "groundRate": 900000,
       "routeLabel": "Jakarta → Manokwari → Kab. Teluk Bintuni",
-      "id": "r387"
+      "id": "r387",
+      "options": {
+        "adminCode": "9104"
+      }
     },
     {
       "type": "air_ground",
@@ -4294,7 +5569,10 @@
       "capital": "Manokwari",
       "groundRate": 750000,
       "routeLabel": "Jakarta → Manokwari → Kab. Manokwari Selatan",
-      "id": "r388"
+      "id": "r388",
+      "options": {
+        "adminCode": "9111"
+      }
     },
     {
       "type": "air_ground",
@@ -4304,7 +5582,10 @@
       "capital": "Manokwari",
       "groundRate": 2650000,
       "routeLabel": "Jakarta → Manokwari → Kab. Pegunungan Arfak",
-      "id": "r389"
+      "id": "r389",
+      "options": {
+        "adminCode": "9112"
+      }
     },
     {
       "type": "direct_ground",
@@ -4313,7 +5594,10 @@
       "capital": "Jakarta",
       "groundRate": 256000,
       "routeLabel": "Jakarta → Kota Bekasi",
-      "id": "r390"
+      "id": "r390",
+      "options": {
+        "adminCode": "3275"
+      }
     },
     {
       "type": "direct_ground",
@@ -4322,7 +5606,10 @@
       "capital": "Jakarta",
       "groundRate": 256000,
       "routeLabel": "Jakarta → Kab. Bekasi",
-      "id": "r391"
+      "id": "r391",
+      "options": {
+        "adminCode": "3216"
+      }
     },
     {
       "type": "direct_ground",
@@ -4331,7 +5618,10 @@
       "capital": "Jakarta",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Kab. Bogor",
-      "id": "r392"
+      "id": "r392",
+      "options": {
+        "adminCode": "3201"
+      }
     },
     {
       "type": "direct_ground",
@@ -4340,7 +5630,10 @@
       "capital": "Jakarta",
       "groundRate": 270000,
       "routeLabel": "Jakarta → Kota Bogor",
-      "id": "r393"
+      "id": "r393",
+      "options": {
+        "adminCode": "3271"
+      }
     },
     {
       "type": "direct_ground",
@@ -4349,7 +5642,10 @@
       "capital": "Jakarta",
       "groundRate": 248000,
       "routeLabel": "Jakarta → Kota Depok",
-      "id": "r394"
+      "id": "r394",
+      "options": {
+        "adminCode": "3276"
+      }
     },
     {
       "type": "direct_ground",
@@ -4358,7 +5654,10 @@
       "capital": "Jakarta",
       "groundRate": 258000,
       "routeLabel": "Jakarta → Kota Tangerang",
-      "id": "r395"
+      "id": "r395",
+      "options": {
+        "adminCode": "3671"
+      }
     },
     {
       "type": "direct_ground",
@@ -4367,7 +5666,10 @@
       "capital": "Jakarta",
       "groundRate": 258000,
       "routeLabel": "Jakarta → Kota Tangerang Selatan",
-      "id": "r396"
+      "id": "r396",
+      "options": {
+        "adminCode": "3674"
+      }
     },
     {
       "type": "direct_ground",
@@ -4376,7 +5678,10 @@
       "capital": "Jakarta",
       "groundRate": 279000,
       "routeLabel": "Jakarta → Kab. Tangerang",
-      "id": "r397"
+      "id": "r397",
+      "options": {
+        "adminCode": "3603"
+      }
     },
     {
       "type": "direct_ground",
@@ -4385,7 +5690,1263 @@
       "capital": "Jakarta",
       "groundRate": 386000,
       "routeLabel": "Jakarta → Kepulauan Seribu",
-      "id": "r398"
+      "id": "r398",
+      "options": {
+        "adminCode": "3101"
+      },
+      "aliases": [
+        "Kepulauan Seribu",
+        "Kab. Kepulauan Seribu"
+      ]
+    },
+    {
+      "id": "bps1101",
+      "type": "manual_direct",
+      "label": "Kab. Simeulue",
+      "province": "ACEH",
+      "routeLabel": "Jakarta → Kab. Simeulue",
+      "options": {
+        "adminCode": "1101"
+      }
+    },
+    {
+      "id": "bps1172",
+      "type": "manual_direct",
+      "label": "Kota Sabang",
+      "province": "ACEH",
+      "routeLabel": "Jakarta → Kota Sabang",
+      "options": {
+        "adminCode": "1172"
+      }
+    },
+    {
+      "id": "bps1201",
+      "type": "manual_direct",
+      "label": "Kab. Nias",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kab. Nias",
+      "options": {
+        "adminCode": "1201"
+      }
+    },
+    {
+      "id": "bps1214",
+      "type": "manual_direct",
+      "label": "Kab. Nias Selatan",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kab. Nias Selatan",
+      "options": {
+        "adminCode": "1214"
+      }
+    },
+    {
+      "id": "bps1224",
+      "type": "manual_direct",
+      "label": "Kab. Nias Utara",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kab. Nias Utara",
+      "options": {
+        "adminCode": "1224"
+      }
+    },
+    {
+      "id": "bps1225",
+      "type": "manual_direct",
+      "label": "Kab. Nias Barat",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kab. Nias Barat",
+      "options": {
+        "adminCode": "1225"
+      }
+    },
+    {
+      "id": "bps1277",
+      "type": "manual_direct",
+      "label": "Kota Padangsidimpuan",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kota Padangsidimpuan",
+      "options": {
+        "adminCode": "1277"
+      }
+    },
+    {
+      "id": "bps1278",
+      "type": "manual_direct",
+      "label": "Kota Gunungsitoli",
+      "province": "SUMATRA UTARA",
+      "routeLabel": "Jakarta → Kota Gunungsitoli",
+      "options": {
+        "adminCode": "1278"
+      }
+    },
+    {
+      "id": "bps1301",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Mentawai",
+      "province": "SUMATRA BARAT",
+      "routeLabel": "Jakarta → Kab. Kepulauan Mentawai",
+      "options": {
+        "adminCode": "1301"
+      }
+    },
+    {
+      "id": "bps1408",
+      "type": "manual_direct",
+      "label": "Kab. Bengkalis",
+      "province": "RIAU",
+      "routeLabel": "Jakarta → Kab. Bengkalis",
+      "options": {
+        "adminCode": "1408"
+      }
+    },
+    {
+      "id": "bps1410",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Meranti",
+      "province": "RIAU",
+      "routeLabel": "Jakarta → Kab. Kepulauan Meranti",
+      "options": {
+        "adminCode": "1410"
+      }
+    },
+    {
+      "id": "bps1902",
+      "type": "manual_direct",
+      "label": "Kab. Belitung",
+      "province": "BANGKA BELITUNG",
+      "routeLabel": "Jakarta → Kab. Belitung",
+      "options": {
+        "adminCode": "1902"
+      }
+    },
+    {
+      "id": "bps1906",
+      "type": "manual_direct",
+      "label": "Kab. Belitung Timur",
+      "province": "BANGKA BELITUNG",
+      "routeLabel": "Jakarta → Kab. Belitung Timur",
+      "options": {
+        "adminCode": "1906"
+      }
+    },
+    {
+      "id": "bps2101",
+      "type": "manual_direct",
+      "label": "Kab. Karimun",
+      "province": "KEPULAUAN RIAU",
+      "routeLabel": "Jakarta → Kab. Karimun",
+      "options": {
+        "adminCode": "2101"
+      }
+    },
+    {
+      "id": "bps2103",
+      "type": "manual_direct",
+      "label": "Kab. Natuna",
+      "province": "KEPULAUAN RIAU",
+      "routeLabel": "Jakarta → Kab. Natuna",
+      "options": {
+        "adminCode": "2103"
+      }
+    },
+    {
+      "id": "bps2104",
+      "type": "manual_direct",
+      "label": "Kab. Lingga",
+      "province": "KEPULAUAN RIAU",
+      "routeLabel": "Jakarta → Kab. Lingga",
+      "options": {
+        "adminCode": "2104"
+      }
+    },
+    {
+      "id": "bps2105",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Anambas",
+      "province": "KEPULAUAN RIAU",
+      "routeLabel": "Jakarta → Kab. Kepulauan Anambas",
+      "options": {
+        "adminCode": "2105"
+      }
+    },
+    {
+      "id": "bps3171",
+      "type": "manual_direct",
+      "label": "Kota Jakarta Selatan",
+      "province": "DKI JAKARTA",
+      "routeLabel": "Jakarta → Kota Jakarta Selatan",
+      "options": {
+        "adminCode": "3171",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "bps3172",
+      "type": "manual_direct",
+      "label": "Kota Jakarta Timur",
+      "province": "DKI JAKARTA",
+      "routeLabel": "Jakarta → Kota Jakarta Timur",
+      "options": {
+        "adminCode": "3172",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "bps3173",
+      "type": "manual_direct",
+      "label": "Kota Jakarta Pusat",
+      "province": "DKI JAKARTA",
+      "routeLabel": "Jakarta → Kota Jakarta Pusat",
+      "options": {
+        "adminCode": "3173",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "bps3174",
+      "type": "manual_direct",
+      "label": "Kota Jakarta Barat",
+      "province": "DKI JAKARTA",
+      "routeLabel": "Jakarta → Kota Jakarta Barat",
+      "options": {
+        "adminCode": "3174",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "bps3175",
+      "type": "manual_direct",
+      "label": "Kota Jakarta Utara",
+      "province": "DKI JAKARTA",
+      "routeLabel": "Jakarta → Kota Jakarta Utara",
+      "options": {
+        "adminCode": "3175",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "bps3575",
+      "type": "manual_direct",
+      "label": "Kota Pasuruan",
+      "province": "JAWA TIMUR",
+      "routeLabel": "Jakarta → Kota Pasuruan",
+      "options": {
+        "adminCode": "3575"
+      }
+    },
+    {
+      "id": "bps5105",
+      "type": "manual_direct",
+      "label": "Kab. Klungkung",
+      "province": "BALI",
+      "routeLabel": "Jakarta → Kab. Klungkung",
+      "options": {
+        "adminCode": "5105"
+      }
+    },
+    {
+      "id": "bps5204",
+      "type": "manual_direct",
+      "label": "Kab. Sumbawa",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kab. Sumbawa",
+      "options": {
+        "adminCode": "5204"
+      }
+    },
+    {
+      "id": "bps5205",
+      "type": "manual_direct",
+      "label": "Kab. Dompu",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kab. Dompu",
+      "options": {
+        "adminCode": "5205"
+      }
+    },
+    {
+      "id": "bps5206",
+      "type": "manual_direct",
+      "label": "Kab. Bima",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kab. Bima",
+      "options": {
+        "adminCode": "5206"
+      }
+    },
+    {
+      "id": "bps5207",
+      "type": "manual_direct",
+      "label": "Kab. Sumbawa Barat",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kab. Sumbawa Barat",
+      "options": {
+        "adminCode": "5207"
+      }
+    },
+    {
+      "id": "bps5208",
+      "type": "manual_direct",
+      "label": "Kab. Lombok Utara",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kab. Lombok Utara",
+      "options": {
+        "adminCode": "5208"
+      }
+    },
+    {
+      "id": "bps5272",
+      "type": "manual_direct",
+      "label": "Kota Bima",
+      "province": "NUSA TENGGARA BARAT",
+      "routeLabel": "Jakarta → Kota Bima",
+      "options": {
+        "adminCode": "5272"
+      }
+    },
+    {
+      "id": "bps5301",
+      "type": "manual_direct",
+      "label": "Kab. Sumba Barat",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sumba Barat",
+      "options": {
+        "adminCode": "5301"
+      }
+    },
+    {
+      "id": "bps5302",
+      "type": "manual_direct",
+      "label": "Kab. Sumba Timur",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sumba Timur",
+      "options": {
+        "adminCode": "5302"
+      }
+    },
+    {
+      "id": "bps5307",
+      "type": "manual_direct",
+      "label": "Kab. Alor",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Alor",
+      "options": {
+        "adminCode": "5307"
+      }
+    },
+    {
+      "id": "bps5308",
+      "type": "manual_direct",
+      "label": "Kab. Lembata",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Lembata",
+      "options": {
+        "adminCode": "5308"
+      }
+    },
+    {
+      "id": "bps5309",
+      "type": "manual_direct",
+      "label": "Kab. Flores Timur",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Flores Timur",
+      "options": {
+        "adminCode": "5309"
+      }
+    },
+    {
+      "id": "bps5310",
+      "type": "manual_direct",
+      "label": "Kab. Sikka",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sikka",
+      "options": {
+        "adminCode": "5310"
+      }
+    },
+    {
+      "id": "bps5311",
+      "type": "manual_direct",
+      "label": "Kab. Ende",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Ende",
+      "options": {
+        "adminCode": "5311"
+      }
+    },
+    {
+      "id": "bps5312",
+      "type": "manual_direct",
+      "label": "Kab. Ngada",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Ngada",
+      "options": {
+        "adminCode": "5312"
+      }
+    },
+    {
+      "id": "bps5313",
+      "type": "manual_direct",
+      "label": "Kab. Manggarai",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Manggarai",
+      "options": {
+        "adminCode": "5313"
+      }
+    },
+    {
+      "id": "bps5314",
+      "type": "manual_direct",
+      "label": "Kab. Rote Ndao",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Rote Ndao",
+      "options": {
+        "adminCode": "5314"
+      }
+    },
+    {
+      "id": "bps5315",
+      "type": "manual_direct",
+      "label": "Kab. Manggarai Barat",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Manggarai Barat",
+      "options": {
+        "adminCode": "5315"
+      }
+    },
+    {
+      "id": "bps5316",
+      "type": "manual_direct",
+      "label": "Kab. Sumba Tengah",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sumba Tengah",
+      "options": {
+        "adminCode": "5316"
+      }
+    },
+    {
+      "id": "bps5317",
+      "type": "manual_direct",
+      "label": "Kab. Sumba Barat Daya",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sumba Barat Daya",
+      "options": {
+        "adminCode": "5317"
+      }
+    },
+    {
+      "id": "bps5318",
+      "type": "manual_direct",
+      "label": "Kab. Nagekeo",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Nagekeo",
+      "options": {
+        "adminCode": "5318"
+      }
+    },
+    {
+      "id": "bps5319",
+      "type": "manual_direct",
+      "label": "Kab. Manggarai Timur",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Manggarai Timur",
+      "options": {
+        "adminCode": "5319"
+      }
+    },
+    {
+      "id": "bps5320",
+      "type": "manual_direct",
+      "label": "Kab. Sabu Raijua",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Sabu Raijua",
+      "options": {
+        "adminCode": "5320"
+      }
+    },
+    {
+      "id": "bps5321",
+      "type": "manual_direct",
+      "label": "Kab. Malaka",
+      "province": "NUSA TENGGARA TIMUR",
+      "routeLabel": "Jakarta → Kab. Malaka",
+      "options": {
+        "adminCode": "5321"
+      }
+    },
+    {
+      "id": "bps6405",
+      "type": "manual_direct",
+      "label": "Kab. Berau",
+      "province": "KALIMANTAN TIMUR",
+      "routeLabel": "Jakarta → Kab. Berau",
+      "options": {
+        "adminCode": "6405"
+      }
+    },
+    {
+      "id": "bps6411",
+      "type": "manual_direct",
+      "label": "Kab. Mahakam Ulu",
+      "province": "KALIMANTAN TIMUR",
+      "routeLabel": "Jakarta → Kab. Mahakam Ulu",
+      "options": {
+        "adminCode": "6411"
+      }
+    },
+    {
+      "id": "bps6501",
+      "type": "manual_direct",
+      "label": "Kab. Malinau",
+      "province": "KALIMANTAN UTARA",
+      "routeLabel": "Jakarta → Kab. Malinau",
+      "options": {
+        "adminCode": "6501"
+      }
+    },
+    {
+      "id": "bps6502",
+      "type": "manual_direct",
+      "label": "Kab. Bulungan",
+      "province": "KALIMANTAN UTARA",
+      "routeLabel": "Jakarta → Kab. Bulungan",
+      "options": {
+        "adminCode": "6502"
+      }
+    },
+    {
+      "id": "bps6503",
+      "type": "manual_direct",
+      "label": "Kab. Tana Tidung",
+      "province": "KALIMANTAN UTARA",
+      "routeLabel": "Jakarta → Kab. Tana Tidung",
+      "options": {
+        "adminCode": "6503"
+      }
+    },
+    {
+      "id": "bps6504",
+      "type": "manual_direct",
+      "label": "Kab. Nunukan",
+      "province": "KALIMANTAN UTARA",
+      "routeLabel": "Jakarta → Kab. Nunukan",
+      "options": {
+        "adminCode": "6504"
+      }
+    },
+    {
+      "id": "bps6571",
+      "type": "manual_direct",
+      "label": "Kota Tarakan",
+      "province": "KALIMANTAN UTARA",
+      "routeLabel": "Jakarta → Kota Tarakan",
+      "options": {
+        "adminCode": "6571"
+      }
+    },
+    {
+      "id": "bps7103",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Sangihe",
+      "province": "SULAWESI UTARA",
+      "routeLabel": "Jakarta → Kab. Kepulauan Sangihe",
+      "options": {
+        "adminCode": "7103"
+      }
+    },
+    {
+      "id": "bps7104",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Talaud",
+      "province": "SULAWESI UTARA",
+      "routeLabel": "Jakarta → Kab. Kepulauan Talaud",
+      "options": {
+        "adminCode": "7104"
+      }
+    },
+    {
+      "id": "bps7108",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Siau Tagulandang Biaro",
+      "province": "SULAWESI UTARA",
+      "routeLabel": "Jakarta → Kab. Kepulauan Siau Tagulandang Biaro",
+      "options": {
+        "adminCode": "7108"
+      }
+    },
+    {
+      "id": "bps7201",
+      "type": "manual_direct",
+      "label": "Kab. Banggai Kepulauan",
+      "province": "SULAWESI TENGAH",
+      "routeLabel": "Jakarta → Kab. Banggai Kepulauan",
+      "options": {
+        "adminCode": "7201"
+      }
+    },
+    {
+      "id": "bps7202",
+      "type": "manual_direct",
+      "label": "Kab. Banggai",
+      "province": "SULAWESI TENGAH",
+      "routeLabel": "Jakarta → Kab. Banggai",
+      "options": {
+        "adminCode": "7202"
+      }
+    },
+    {
+      "id": "bps7211",
+      "type": "manual_direct",
+      "label": "Kab. Banggai Laut",
+      "province": "SULAWESI TENGAH",
+      "routeLabel": "Jakarta → Kab. Banggai Laut",
+      "options": {
+        "adminCode": "7211"
+      }
+    },
+    {
+      "id": "bps7301",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Selayar",
+      "province": "SULAWESI SELATAN",
+      "routeLabel": "Jakarta → Kab. Kepulauan Selayar",
+      "options": {
+        "adminCode": "7301"
+      }
+    },
+    {
+      "id": "bps7309",
+      "type": "manual_direct",
+      "label": "Kab. Pangkajene Dan Kepulauan",
+      "province": "SULAWESI SELATAN",
+      "routeLabel": "Jakarta → Kab. Pangkajene Dan Kepulauan",
+      "options": {
+        "adminCode": "7309"
+      }
+    },
+    {
+      "id": "bps7401",
+      "type": "manual_direct",
+      "label": "Kab. Buton",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Buton",
+      "options": {
+        "adminCode": "7401"
+      }
+    },
+    {
+      "id": "bps7402",
+      "type": "manual_direct",
+      "label": "Kab. Muna",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Muna",
+      "options": {
+        "adminCode": "7402"
+      }
+    },
+    {
+      "id": "bps7407",
+      "type": "manual_direct",
+      "label": "Kab. Wakatobi",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Wakatobi",
+      "options": {
+        "adminCode": "7407"
+      }
+    },
+    {
+      "id": "bps7409",
+      "type": "manual_direct",
+      "label": "Kab. Buton Utara",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Buton Utara",
+      "options": {
+        "adminCode": "7409"
+      }
+    },
+    {
+      "id": "bps7412",
+      "type": "manual_direct",
+      "label": "Kab. Konawe Kepulauan",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Konawe Kepulauan",
+      "options": {
+        "adminCode": "7412"
+      }
+    },
+    {
+      "id": "bps7413",
+      "type": "manual_direct",
+      "label": "Kab. Muna Barat",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Muna Barat",
+      "options": {
+        "adminCode": "7413"
+      }
+    },
+    {
+      "id": "bps7414",
+      "type": "manual_direct",
+      "label": "Kab. Buton Tengah",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Buton Tengah",
+      "options": {
+        "adminCode": "7414"
+      }
+    },
+    {
+      "id": "bps7415",
+      "type": "manual_direct",
+      "label": "Kab. Buton Selatan",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kab. Buton Selatan",
+      "options": {
+        "adminCode": "7415"
+      }
+    },
+    {
+      "id": "bps7472",
+      "type": "manual_direct",
+      "label": "Kota Baubau",
+      "province": "SULAWESI TENGGARA",
+      "routeLabel": "Jakarta → Kota Baubau",
+      "options": {
+        "adminCode": "7472"
+      }
+    },
+    {
+      "id": "bps7504",
+      "type": "manual_direct",
+      "label": "Kab. Bone Bolango",
+      "province": "GORONTALO",
+      "routeLabel": "Jakarta → Kab. Bone Bolango",
+      "options": {
+        "adminCode": "7504"
+      }
+    },
+    {
+      "id": "bps7604",
+      "type": "manual_direct",
+      "label": "Kab. Mamuju",
+      "province": "SULAWESI BARAT",
+      "routeLabel": "Jakarta → Kab. Mamuju",
+      "options": {
+        "adminCode": "7604"
+      }
+    },
+    {
+      "id": "bps8101",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Tanimbar",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Kepulauan Tanimbar",
+      "options": {
+        "adminCode": "8101"
+      }
+    },
+    {
+      "id": "bps8102",
+      "type": "manual_direct",
+      "label": "Kab. Maluku Tenggara",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Maluku Tenggara",
+      "options": {
+        "adminCode": "8102"
+      }
+    },
+    {
+      "id": "bps8103",
+      "type": "manual_direct",
+      "label": "Kab. Maluku Tengah",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Maluku Tengah",
+      "options": {
+        "adminCode": "8103"
+      }
+    },
+    {
+      "id": "bps8104",
+      "type": "manual_direct",
+      "label": "Kab. Buru",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Buru",
+      "options": {
+        "adminCode": "8104"
+      }
+    },
+    {
+      "id": "bps8105",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Aru",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Kepulauan Aru",
+      "options": {
+        "adminCode": "8105"
+      }
+    },
+    {
+      "id": "bps8106",
+      "type": "manual_direct",
+      "label": "Kab. Seram Bagian Barat",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Seram Bagian Barat",
+      "options": {
+        "adminCode": "8106"
+      }
+    },
+    {
+      "id": "bps8107",
+      "type": "manual_direct",
+      "label": "Kab. Seram Bagian Timur",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Seram Bagian Timur",
+      "options": {
+        "adminCode": "8107"
+      }
+    },
+    {
+      "id": "bps8108",
+      "type": "manual_direct",
+      "label": "Kab. Maluku Barat Daya",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Maluku Barat Daya",
+      "options": {
+        "adminCode": "8108"
+      }
+    },
+    {
+      "id": "bps8109",
+      "type": "manual_direct",
+      "label": "Kab. Buru Selatan",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kab. Buru Selatan",
+      "options": {
+        "adminCode": "8109"
+      }
+    },
+    {
+      "id": "bps8172",
+      "type": "manual_direct",
+      "label": "Kota Tual",
+      "province": "MALUKU",
+      "routeLabel": "Jakarta → Kota Tual",
+      "options": {
+        "adminCode": "8172"
+      }
+    },
+    {
+      "id": "bps8203",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Sula",
+      "province": "MALUKU UTARA",
+      "routeLabel": "Jakarta → Kab. Kepulauan Sula",
+      "options": {
+        "adminCode": "8203"
+      }
+    },
+    {
+      "id": "bps8204",
+      "type": "manual_direct",
+      "label": "Kab. Halmahera Selatan",
+      "province": "MALUKU UTARA",
+      "routeLabel": "Jakarta → Kab. Halmahera Selatan",
+      "options": {
+        "adminCode": "8204"
+      }
+    },
+    {
+      "id": "bps8207",
+      "type": "manual_direct",
+      "label": "Kab. Pulau Morotai",
+      "province": "MALUKU UTARA",
+      "routeLabel": "Jakarta → Kab. Pulau Morotai",
+      "options": {
+        "adminCode": "8207"
+      }
+    },
+    {
+      "id": "bps8208",
+      "type": "manual_direct",
+      "label": "Kab. Pulau Taliabu",
+      "province": "MALUKU UTARA",
+      "routeLabel": "Jakarta → Kab. Pulau Taliabu",
+      "options": {
+        "adminCode": "8208"
+      }
+    },
+    {
+      "id": "bps8272",
+      "type": "manual_direct",
+      "label": "Kota Tidore Kepulauan",
+      "province": "MALUKU UTARA",
+      "routeLabel": "Jakarta → Kota Tidore Kepulauan",
+      "options": {
+        "adminCode": "8272"
+      }
+    },
+    {
+      "id": "bps9101",
+      "type": "manual_direct",
+      "label": "Kab. Fakfak",
+      "province": "PAPUA BARAT",
+      "routeLabel": "Jakarta → Kab. Fakfak",
+      "options": {
+        "adminCode": "9101"
+      }
+    },
+    {
+      "id": "bps9102",
+      "type": "manual_direct",
+      "label": "Kab. Kaimana",
+      "province": "PAPUA BARAT",
+      "routeLabel": "Jakarta → Kab. Kaimana",
+      "options": {
+        "adminCode": "9102"
+      }
+    },
+    {
+      "id": "bps9103",
+      "type": "manual_direct",
+      "label": "Kab. Teluk Wondama",
+      "province": "PAPUA BARAT",
+      "routeLabel": "Jakarta → Kab. Teluk Wondama",
+      "options": {
+        "adminCode": "9103"
+      }
+    },
+    {
+      "id": "bps9105",
+      "type": "manual_direct",
+      "label": "Kab. Manokwari",
+      "province": "PAPUA BARAT",
+      "routeLabel": "Jakarta → Kab. Manokwari",
+      "options": {
+        "adminCode": "9105"
+      }
+    },
+    {
+      "id": "bps9201",
+      "type": "manual_direct",
+      "label": "Kab. Raja Ampat",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kab. Raja Ampat",
+      "options": {
+        "adminCode": "9201"
+      }
+    },
+    {
+      "id": "bps9202",
+      "type": "manual_direct",
+      "label": "Kab. Sorong",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kab. Sorong",
+      "options": {
+        "adminCode": "9202"
+      }
+    },
+    {
+      "id": "bps9203",
+      "type": "manual_direct",
+      "label": "Kab. Sorong Selatan",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kab. Sorong Selatan",
+      "options": {
+        "adminCode": "9203"
+      }
+    },
+    {
+      "id": "bps9204",
+      "type": "manual_direct",
+      "label": "Kab. Maybrat",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kab. Maybrat",
+      "options": {
+        "adminCode": "9204"
+      }
+    },
+    {
+      "id": "bps9205",
+      "type": "manual_direct",
+      "label": "Kab. Tambrauw",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kab. Tambrauw",
+      "options": {
+        "adminCode": "9205"
+      }
+    },
+    {
+      "id": "bps9271",
+      "type": "manual_direct",
+      "label": "Kota Sorong",
+      "province": "PAPUA BARAT DAYA",
+      "routeLabel": "Jakarta → Kota Sorong",
+      "options": {
+        "adminCode": "9271"
+      }
+    },
+    {
+      "id": "bps9408",
+      "type": "manual_direct",
+      "label": "Kab. Kepulauan Yapen",
+      "province": "PAPUA",
+      "routeLabel": "Jakarta → Kab. Kepulauan Yapen",
+      "options": {
+        "adminCode": "9408"
+      }
+    },
+    {
+      "id": "bps9409",
+      "type": "manual_direct",
+      "label": "Kab. Biak Numfor",
+      "province": "PAPUA",
+      "routeLabel": "Jakarta → Kab. Biak Numfor",
+      "options": {
+        "adminCode": "9409"
+      }
+    },
+    {
+      "id": "bps9426",
+      "type": "manual_direct",
+      "label": "Kab. Waropen",
+      "province": "PAPUA",
+      "routeLabel": "Jakarta → Kab. Waropen",
+      "options": {
+        "adminCode": "9426"
+      }
+    },
+    {
+      "id": "bps9427",
+      "type": "manual_direct",
+      "label": "Kab. Supiori",
+      "province": "PAPUA",
+      "routeLabel": "Jakarta → Kab. Supiori",
+      "options": {
+        "adminCode": "9427"
+      }
+    },
+    {
+      "id": "bps9428",
+      "type": "manual_direct",
+      "label": "Kab. Mamberamo Raya",
+      "province": "PAPUA",
+      "routeLabel": "Jakarta → Kab. Mamberamo Raya",
+      "options": {
+        "adminCode": "9428"
+      }
+    },
+    {
+      "id": "bps9501",
+      "type": "manual_direct",
+      "label": "Kab. Merauke",
+      "province": "PAPUA SELATAN",
+      "routeLabel": "Jakarta → Kab. Merauke",
+      "options": {
+        "adminCode": "9501"
+      }
+    },
+    {
+      "id": "bps9502",
+      "type": "manual_direct",
+      "label": "Kab. Boven Digoel",
+      "province": "PAPUA SELATAN",
+      "routeLabel": "Jakarta → Kab. Boven Digoel",
+      "options": {
+        "adminCode": "9502"
+      }
+    },
+    {
+      "id": "bps9503",
+      "type": "manual_direct",
+      "label": "Kab. Mappi",
+      "province": "PAPUA SELATAN",
+      "routeLabel": "Jakarta → Kab. Mappi",
+      "options": {
+        "adminCode": "9503"
+      }
+    },
+    {
+      "id": "bps9504",
+      "type": "manual_direct",
+      "label": "Kab. Asmat",
+      "province": "PAPUA SELATAN",
+      "routeLabel": "Jakarta → Kab. Asmat",
+      "options": {
+        "adminCode": "9504"
+      }
+    },
+    {
+      "id": "bps9601",
+      "type": "manual_direct",
+      "label": "Kab. Mimika",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Mimika",
+      "options": {
+        "adminCode": "9601"
+      }
+    },
+    {
+      "id": "bps9602",
+      "type": "manual_direct",
+      "label": "Kab. Dogiyai",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Dogiyai",
+      "options": {
+        "adminCode": "9602"
+      }
+    },
+    {
+      "id": "bps9603",
+      "type": "manual_direct",
+      "label": "Kab. Deiyai",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Deiyai",
+      "options": {
+        "adminCode": "9603"
+      }
+    },
+    {
+      "id": "bps9604",
+      "type": "manual_direct",
+      "label": "Kab. Nabire",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Nabire",
+      "options": {
+        "adminCode": "9604"
+      }
+    },
+    {
+      "id": "bps9605",
+      "type": "manual_direct",
+      "label": "Kab. Paniai",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Paniai",
+      "options": {
+        "adminCode": "9605"
+      }
+    },
+    {
+      "id": "bps9606",
+      "type": "manual_direct",
+      "label": "Kab. Intan Jaya",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Intan Jaya",
+      "options": {
+        "adminCode": "9606"
+      }
+    },
+    {
+      "id": "bps9607",
+      "type": "manual_direct",
+      "label": "Kab. Puncak",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Puncak",
+      "options": {
+        "adminCode": "9607"
+      }
+    },
+    {
+      "id": "bps9608",
+      "type": "manual_direct",
+      "label": "Kab. Puncak Jaya",
+      "province": "PAPUA TENGAH",
+      "routeLabel": "Jakarta → Kab. Puncak Jaya",
+      "options": {
+        "adminCode": "9608"
+      }
+    },
+    {
+      "id": "bps9701",
+      "type": "manual_direct",
+      "label": "Kab. Nduga",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Nduga",
+      "options": {
+        "adminCode": "9701"
+      }
+    },
+    {
+      "id": "bps9702",
+      "type": "manual_direct",
+      "label": "Kab. Jayawijaya",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Jayawijaya",
+      "options": {
+        "adminCode": "9702"
+      }
+    },
+    {
+      "id": "bps9703",
+      "type": "manual_direct",
+      "label": "Kab. Lanny Jaya",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Lanny Jaya",
+      "options": {
+        "adminCode": "9703"
+      }
+    },
+    {
+      "id": "bps9704",
+      "type": "manual_direct",
+      "label": "Kab. Tolikara",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Tolikara",
+      "options": {
+        "adminCode": "9704"
+      }
+    },
+    {
+      "id": "bps9705",
+      "type": "manual_direct",
+      "label": "Kab. Mamberamo Tengah",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Mamberamo Tengah",
+      "options": {
+        "adminCode": "9705"
+      }
+    },
+    {
+      "id": "bps9706",
+      "type": "manual_direct",
+      "label": "Kab. Yalimo",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Yalimo",
+      "options": {
+        "adminCode": "9706"
+      }
+    },
+    {
+      "id": "bps9707",
+      "type": "manual_direct",
+      "label": "Kab. Yahukimo",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Yahukimo",
+      "options": {
+        "adminCode": "9707"
+      }
+    },
+    {
+      "id": "bps9708",
+      "type": "manual_direct",
+      "label": "Kab. Pegunungan Bintang",
+      "province": "PAPUA PEGUNUNGAN",
+      "routeLabel": "Jakarta → Kab. Pegunungan Bintang",
+      "options": {
+        "adminCode": "9708"
+      }
+    },
+    {
+      "id": "timika",
+      "type": "direct_air",
+      "label": "Timika",
+      "aliases": [
+        "Timika, Kab. Mimika"
+      ],
+      "province": "PAPUA TENGAH",
+      "gateway": "TIMIKA",
+      "routeLabel": "Jakarta → Timika",
+      "options": {
+        "airportTransfer": "missing"
+      }
     }
   ]
 }
