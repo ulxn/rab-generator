@@ -22,6 +22,10 @@ const SECURITY_HEADERS = {
   'X-Permitted-Cross-Domain-Policies': 'none'
 };
 
+// Cache schema and published dataset revisions are independent.
+const CACHE_SCHEMA_VERSION = '1';
+const SBM_DATA_REVISION = '2027-r2';
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const isLocal = url.hostname === 'localhost' || url.hostname === '127.0.0.1';
@@ -33,8 +37,9 @@ export async function onRequest(context) {
   const inactiveSbm = requestedYear !== undefined && requestedYear !== "2027";
   const cacheable = !inactiveSbm && context.request.method === 'GET' && /^\/api\/(years|sbm\/20\d{2})\/?$/.test(url.pathname);
   const cache = globalThis.caches?.default;
-  const cacheUrl = new URL(url.origin + url.pathname);
-  cacheUrl.search = '?release=2.1.0-sbm2027';
+  const cachePath = cacheable ? url.pathname.replace(/\/$/, '') : url.pathname;
+  const cacheUrl = new URL(url.origin + cachePath);
+  cacheUrl.search = new URLSearchParams({ release: CACHE_SCHEMA_VERSION, dataset: SBM_DATA_REVISION }).toString();
   const cacheKey = new Request(cacheUrl, { method: 'GET' });
   if (cacheable && cache) {
     try {
