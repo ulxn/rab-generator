@@ -26,7 +26,7 @@
     "seed": "node scripts/generate-seed.mjs data/sbm-2026.json seed/2026.sql && node scripts/generate-seed.mjs data/sbm-2027.json seed/2027.sql"
   },
   "devDependencies": {
-    "wrangler": "4.151.3"
+    "wrangler": "4.171.0"
   },
   "overrides": {
     "undici@>=7.0.0 <7.30.1": "7.30.1",
